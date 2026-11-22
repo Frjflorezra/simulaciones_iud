@@ -1,0 +1,3361 @@
+﻿mode,replica,scenario,action,category,arrivals,completed,pending
+categorias,1,3M,retiro,Rápido,43,43,0
+categorias,1,3M,retiro,Normal,70,70,0
+categorias,1,3M,retiro,Lento,17,17,0
+categorias,1,3M,retiro,Muy lento,26,26,0
+categorias,1,3M,pago,Rápido,3,3,0
+categorias,1,3M,pago,Normal,17,17,0
+categorias,1,3M,pago,Lento,15,15,0
+categorias,1,3M,pago,Muy lento,17,17,0
+categorias,1,1R2P,retiro,Rápido,43,43,0
+categorias,1,1R2P,retiro,Normal,70,70,0
+categorias,1,1R2P,retiro,Lento,17,17,0
+categorias,1,1R2P,retiro,Muy lento,26,26,0
+categorias,1,1R2P,pago,Rápido,3,3,0
+categorias,1,1R2P,pago,Normal,17,17,0
+categorias,1,1R2P,pago,Lento,15,15,0
+categorias,1,1R2P,pago,Muy lento,17,17,0
+categorias,1,2R1P,retiro,Rápido,43,43,0
+categorias,1,2R1P,retiro,Normal,70,70,0
+categorias,1,2R1P,retiro,Lento,17,17,0
+categorias,1,2R1P,retiro,Muy lento,26,26,0
+categorias,1,2R1P,pago,Rápido,3,3,0
+categorias,1,2R1P,pago,Normal,17,17,0
+categorias,1,2R1P,pago,Lento,15,15,0
+categorias,1,2R1P,pago,Muy lento,17,17,0
+categorias,1,4M,retiro,Rápido,43,43,0
+categorias,1,4M,retiro,Normal,70,70,0
+categorias,1,4M,retiro,Lento,17,17,0
+categorias,1,4M,retiro,Muy lento,26,26,0
+categorias,1,4M,pago,Rápido,3,3,0
+categorias,1,4M,pago,Normal,17,17,0
+categorias,1,4M,pago,Lento,15,15,0
+categorias,1,4M,pago,Muy lento,17,17,0
+categorias,1,1R3P,retiro,Rápido,43,43,0
+categorias,1,1R3P,retiro,Normal,70,70,0
+categorias,1,1R3P,retiro,Lento,17,17,0
+categorias,1,1R3P,retiro,Muy lento,26,26,0
+categorias,1,1R3P,pago,Rápido,3,3,0
+categorias,1,1R3P,pago,Normal,17,17,0
+categorias,1,1R3P,pago,Lento,15,15,0
+categorias,1,1R3P,pago,Muy lento,17,17,0
+categorias,1,2R2P,retiro,Rápido,43,43,0
+categorias,1,2R2P,retiro,Normal,70,70,0
+categorias,1,2R2P,retiro,Lento,17,17,0
+categorias,1,2R2P,retiro,Muy lento,26,26,0
+categorias,1,2R2P,pago,Rápido,3,3,0
+categorias,1,2R2P,pago,Normal,17,17,0
+categorias,1,2R2P,pago,Lento,15,15,0
+categorias,1,2R2P,pago,Muy lento,17,17,0
+categorias,1,3R1P,retiro,Rápido,43,43,0
+categorias,1,3R1P,retiro,Normal,70,70,0
+categorias,1,3R1P,retiro,Lento,17,17,0
+categorias,1,3R1P,retiro,Muy lento,26,26,0
+categorias,1,3R1P,pago,Rápido,3,3,0
+categorias,1,3R1P,pago,Normal,17,17,0
+categorias,1,3R1P,pago,Lento,15,15,0
+categorias,1,3R1P,pago,Muy lento,17,17,0
+categorias,2,3M,retiro,Rápido,26,26,0
+categorias,2,3M,retiro,Normal,48,48,0
+categorias,2,3M,retiro,Lento,23,23,0
+categorias,2,3M,retiro,Muy lento,23,23,0
+categorias,2,3M,pago,Rápido,4,4,0
+categorias,2,3M,pago,Normal,8,8,0
+categorias,2,3M,pago,Lento,21,20,1
+categorias,2,3M,pago,Muy lento,23,23,0
+categorias,2,1R2P,retiro,Rápido,26,26,0
+categorias,2,1R2P,retiro,Normal,48,48,0
+categorias,2,1R2P,retiro,Lento,23,23,0
+categorias,2,1R2P,retiro,Muy lento,23,23,0
+categorias,2,1R2P,pago,Rápido,4,4,0
+categorias,2,1R2P,pago,Normal,8,8,0
+categorias,2,1R2P,pago,Lento,21,20,1
+categorias,2,1R2P,pago,Muy lento,23,23,0
+categorias,2,2R1P,retiro,Rápido,26,26,0
+categorias,2,2R1P,retiro,Normal,48,48,0
+categorias,2,2R1P,retiro,Lento,23,23,0
+categorias,2,2R1P,retiro,Muy lento,23,23,0
+categorias,2,2R1P,pago,Rápido,4,4,0
+categorias,2,2R1P,pago,Normal,8,8,0
+categorias,2,2R1P,pago,Lento,21,17,4
+categorias,2,2R1P,pago,Muy lento,23,23,0
+categorias,2,4M,retiro,Rápido,26,25,1
+categorias,2,4M,retiro,Normal,48,47,1
+categorias,2,4M,retiro,Lento,23,23,0
+categorias,2,4M,retiro,Muy lento,23,22,1
+categorias,2,4M,pago,Rápido,4,4,0
+categorias,2,4M,pago,Normal,8,8,0
+categorias,2,4M,pago,Lento,21,20,1
+categorias,2,4M,pago,Muy lento,23,23,0
+categorias,2,1R3P,retiro,Rápido,26,26,0
+categorias,2,1R3P,retiro,Normal,48,48,0
+categorias,2,1R3P,retiro,Lento,23,23,0
+categorias,2,1R3P,retiro,Muy lento,23,23,0
+categorias,2,1R3P,pago,Rápido,4,4,0
+categorias,2,1R3P,pago,Normal,8,8,0
+categorias,2,1R3P,pago,Lento,21,20,1
+categorias,2,1R3P,pago,Muy lento,23,23,0
+categorias,2,2R2P,retiro,Rápido,26,26,0
+categorias,2,2R2P,retiro,Normal,48,48,0
+categorias,2,2R2P,retiro,Lento,23,23,0
+categorias,2,2R2P,retiro,Muy lento,23,23,0
+categorias,2,2R2P,pago,Rápido,4,4,0
+categorias,2,2R2P,pago,Normal,8,8,0
+categorias,2,2R2P,pago,Lento,21,20,1
+categorias,2,2R2P,pago,Muy lento,23,23,0
+categorias,2,3R1P,retiro,Rápido,26,26,0
+categorias,2,3R1P,retiro,Normal,48,48,0
+categorias,2,3R1P,retiro,Lento,23,23,0
+categorias,2,3R1P,retiro,Muy lento,23,23,0
+categorias,2,3R1P,pago,Rápido,4,4,0
+categorias,2,3R1P,pago,Normal,8,8,0
+categorias,2,3R1P,pago,Lento,21,17,4
+categorias,2,3R1P,pago,Muy lento,23,23,0
+categorias,3,3M,retiro,Rápido,36,36,0
+categorias,3,3M,retiro,Normal,65,64,1
+categorias,3,3M,retiro,Lento,20,20,0
+categorias,3,3M,retiro,Muy lento,22,22,0
+categorias,3,3M,pago,Rápido,10,10,0
+categorias,3,3M,pago,Normal,16,15,1
+categorias,3,3M,pago,Lento,18,17,1
+categorias,3,3M,pago,Muy lento,28,26,2
+categorias,3,1R2P,retiro,Rápido,36,36,0
+categorias,3,1R2P,retiro,Normal,65,63,2
+categorias,3,1R2P,retiro,Lento,20,20,0
+categorias,3,1R2P,retiro,Muy lento,22,22,0
+categorias,3,1R2P,pago,Rápido,10,10,0
+categorias,3,1R2P,pago,Normal,16,15,1
+categorias,3,1R2P,pago,Lento,18,17,1
+categorias,3,1R2P,pago,Muy lento,28,28,0
+categorias,3,2R1P,retiro,Rápido,36,36,0
+categorias,3,2R1P,retiro,Normal,65,64,1
+categorias,3,2R1P,retiro,Lento,20,20,0
+categorias,3,2R1P,retiro,Muy lento,22,22,0
+categorias,3,2R1P,pago,Rápido,10,10,0
+categorias,3,2R1P,pago,Normal,16,15,1
+categorias,3,2R1P,pago,Lento,18,17,1
+categorias,3,2R1P,pago,Muy lento,28,28,0
+categorias,3,4M,retiro,Rápido,36,36,0
+categorias,3,4M,retiro,Normal,65,64,1
+categorias,3,4M,retiro,Lento,20,20,0
+categorias,3,4M,retiro,Muy lento,22,22,0
+categorias,3,4M,pago,Rápido,10,10,0
+categorias,3,4M,pago,Normal,16,15,1
+categorias,3,4M,pago,Lento,18,17,1
+categorias,3,4M,pago,Muy lento,28,28,0
+categorias,3,1R3P,retiro,Rápido,36,36,0
+categorias,3,1R3P,retiro,Normal,65,63,2
+categorias,3,1R3P,retiro,Lento,20,20,0
+categorias,3,1R3P,retiro,Muy lento,22,22,0
+categorias,3,1R3P,pago,Rápido,10,10,0
+categorias,3,1R3P,pago,Normal,16,15,1
+categorias,3,1R3P,pago,Lento,18,17,1
+categorias,3,1R3P,pago,Muy lento,28,28,0
+categorias,3,2R2P,retiro,Rápido,36,36,0
+categorias,3,2R2P,retiro,Normal,65,64,1
+categorias,3,2R2P,retiro,Lento,20,20,0
+categorias,3,2R2P,retiro,Muy lento,22,22,0
+categorias,3,2R2P,pago,Rápido,10,10,0
+categorias,3,2R2P,pago,Normal,16,15,1
+categorias,3,2R2P,pago,Lento,18,17,1
+categorias,3,2R2P,pago,Muy lento,28,28,0
+categorias,3,3R1P,retiro,Rápido,36,36,0
+categorias,3,3R1P,retiro,Normal,65,64,1
+categorias,3,3R1P,retiro,Lento,20,20,0
+categorias,3,3R1P,retiro,Muy lento,22,22,0
+categorias,3,3R1P,pago,Rápido,10,10,0
+categorias,3,3R1P,pago,Normal,16,15,1
+categorias,3,3R1P,pago,Lento,18,17,1
+categorias,3,3R1P,pago,Muy lento,28,28,0
+categorias,4,3M,retiro,Rápido,36,36,0
+categorias,4,3M,retiro,Normal,63,63,0
+categorias,4,3M,retiro,Lento,26,25,1
+categorias,4,3M,retiro,Muy lento,32,32,0
+categorias,4,3M,pago,Rápido,5,5,0
+categorias,4,3M,pago,Normal,15,14,1
+categorias,4,3M,pago,Lento,21,21,0
+categorias,4,3M,pago,Muy lento,25,25,0
+categorias,4,1R2P,retiro,Rápido,36,36,0
+categorias,4,1R2P,retiro,Normal,63,62,1
+categorias,4,1R2P,retiro,Lento,26,25,1
+categorias,4,1R2P,retiro,Muy lento,32,32,0
+categorias,4,1R2P,pago,Rápido,5,5,0
+categorias,4,1R2P,pago,Normal,15,14,1
+categorias,4,1R2P,pago,Lento,21,21,0
+categorias,4,1R2P,pago,Muy lento,25,25,0
+categorias,4,2R1P,retiro,Rápido,36,36,0
+categorias,4,2R1P,retiro,Normal,63,63,0
+categorias,4,2R1P,retiro,Lento,26,25,1
+categorias,4,2R1P,retiro,Muy lento,32,32,0
+categorias,4,2R1P,pago,Rápido,5,5,0
+categorias,4,2R1P,pago,Normal,15,14,1
+categorias,4,2R1P,pago,Lento,21,21,0
+categorias,4,2R1P,pago,Muy lento,25,25,0
+categorias,4,4M,retiro,Rápido,36,36,0
+categorias,4,4M,retiro,Normal,63,63,0
+categorias,4,4M,retiro,Lento,26,25,1
+categorias,4,4M,retiro,Muy lento,32,32,0
+categorias,4,4M,pago,Rápido,5,5,0
+categorias,4,4M,pago,Normal,15,14,1
+categorias,4,4M,pago,Lento,21,21,0
+categorias,4,4M,pago,Muy lento,25,25,0
+categorias,4,1R3P,retiro,Rápido,36,36,0
+categorias,4,1R3P,retiro,Normal,63,62,1
+categorias,4,1R3P,retiro,Lento,26,25,1
+categorias,4,1R3P,retiro,Muy lento,32,32,0
+categorias,4,1R3P,pago,Rápido,5,5,0
+categorias,4,1R3P,pago,Normal,15,14,1
+categorias,4,1R3P,pago,Lento,21,21,0
+categorias,4,1R3P,pago,Muy lento,25,25,0
+categorias,4,2R2P,retiro,Rápido,36,36,0
+categorias,4,2R2P,retiro,Normal,63,63,0
+categorias,4,2R2P,retiro,Lento,26,25,1
+categorias,4,2R2P,retiro,Muy lento,32,32,0
+categorias,4,2R2P,pago,Rápido,5,5,0
+categorias,4,2R2P,pago,Normal,15,14,1
+categorias,4,2R2P,pago,Lento,21,21,0
+categorias,4,2R2P,pago,Muy lento,25,25,0
+categorias,4,3R1P,retiro,Rápido,36,36,0
+categorias,4,3R1P,retiro,Normal,63,63,0
+categorias,4,3R1P,retiro,Lento,26,25,1
+categorias,4,3R1P,retiro,Muy lento,32,32,0
+categorias,4,3R1P,pago,Rápido,5,5,0
+categorias,4,3R1P,pago,Normal,15,14,1
+categorias,4,3R1P,pago,Lento,21,21,0
+categorias,4,3R1P,pago,Muy lento,25,25,0
+categorias,5,3M,retiro,Rápido,27,27,0
+categorias,5,3M,retiro,Normal,63,63,0
+categorias,5,3M,retiro,Lento,26,26,0
+categorias,5,3M,retiro,Muy lento,35,35,0
+categorias,5,3M,pago,Rápido,5,5,0
+categorias,5,3M,pago,Normal,14,14,0
+categorias,5,3M,pago,Lento,22,22,0
+categorias,5,3M,pago,Muy lento,23,22,1
+categorias,5,1R2P,retiro,Rápido,27,21,6
+categorias,5,1R2P,retiro,Normal,63,52,11
+categorias,5,1R2P,retiro,Lento,26,24,2
+categorias,5,1R2P,retiro,Muy lento,35,32,3
+categorias,5,1R2P,pago,Rápido,5,5,0
+categorias,5,1R2P,pago,Normal,14,13,1
+categorias,5,1R2P,pago,Lento,22,21,1
+categorias,5,1R2P,pago,Muy lento,23,22,1
+categorias,5,2R1P,retiro,Rápido,27,27,0
+categorias,5,2R1P,retiro,Normal,63,63,0
+categorias,5,2R1P,retiro,Lento,26,26,0
+categorias,5,2R1P,retiro,Muy lento,35,35,0
+categorias,5,2R1P,pago,Rápido,5,5,0
+categorias,5,2R1P,pago,Normal,14,13,1
+categorias,5,2R1P,pago,Lento,22,21,1
+categorias,5,2R1P,pago,Muy lento,23,22,1
+categorias,5,4M,retiro,Rápido,27,27,0
+categorias,5,4M,retiro,Normal,63,63,0
+categorias,5,4M,retiro,Lento,26,26,0
+categorias,5,4M,retiro,Muy lento,35,35,0
+categorias,5,4M,pago,Rápido,5,5,0
+categorias,5,4M,pago,Normal,14,14,0
+categorias,5,4M,pago,Lento,22,22,0
+categorias,5,4M,pago,Muy lento,23,22,1
+categorias,5,1R3P,retiro,Rápido,27,21,6
+categorias,5,1R3P,retiro,Normal,63,52,11
+categorias,5,1R3P,retiro,Lento,26,24,2
+categorias,5,1R3P,retiro,Muy lento,35,32,3
+categorias,5,1R3P,pago,Rápido,5,5,0
+categorias,5,1R3P,pago,Normal,14,14,0
+categorias,5,1R3P,pago,Lento,22,22,0
+categorias,5,1R3P,pago,Muy lento,23,22,1
+categorias,5,2R2P,retiro,Rápido,27,27,0
+categorias,5,2R2P,retiro,Normal,63,63,0
+categorias,5,2R2P,retiro,Lento,26,26,0
+categorias,5,2R2P,retiro,Muy lento,35,35,0
+categorias,5,2R2P,pago,Rápido,5,5,0
+categorias,5,2R2P,pago,Normal,14,13,1
+categorias,5,2R2P,pago,Lento,22,21,1
+categorias,5,2R2P,pago,Muy lento,23,22,1
+categorias,5,3R1P,retiro,Rápido,27,27,0
+categorias,5,3R1P,retiro,Normal,63,63,0
+categorias,5,3R1P,retiro,Lento,26,26,0
+categorias,5,3R1P,retiro,Muy lento,35,35,0
+categorias,5,3R1P,pago,Rápido,5,5,0
+categorias,5,3R1P,pago,Normal,14,13,1
+categorias,5,3R1P,pago,Lento,22,21,1
+categorias,5,3R1P,pago,Muy lento,23,22,1
+categorias,6,3M,retiro,Rápido,25,25,0
+categorias,6,3M,retiro,Normal,49,49,0
+categorias,6,3M,retiro,Lento,28,28,0
+categorias,6,3M,retiro,Muy lento,21,21,0
+categorias,6,3M,pago,Rápido,6,6,0
+categorias,6,3M,pago,Normal,11,11,0
+categorias,6,3M,pago,Lento,29,29,0
+categorias,6,3M,pago,Muy lento,15,15,0
+categorias,6,1R2P,retiro,Rápido,25,25,0
+categorias,6,1R2P,retiro,Normal,49,49,0
+categorias,6,1R2P,retiro,Lento,28,28,0
+categorias,6,1R2P,retiro,Muy lento,21,21,0
+categorias,6,1R2P,pago,Rápido,6,6,0
+categorias,6,1R2P,pago,Normal,11,11,0
+categorias,6,1R2P,pago,Lento,29,27,2
+categorias,6,1R2P,pago,Muy lento,15,15,0
+categorias,6,2R1P,retiro,Rápido,25,25,0
+categorias,6,2R1P,retiro,Normal,49,49,0
+categorias,6,2R1P,retiro,Lento,28,28,0
+categorias,6,2R1P,retiro,Muy lento,21,21,0
+categorias,6,2R1P,pago,Rápido,6,5,1
+categorias,6,2R1P,pago,Normal,11,11,0
+categorias,6,2R1P,pago,Lento,29,26,3
+categorias,6,2R1P,pago,Muy lento,15,15,0
+categorias,6,4M,retiro,Rápido,25,25,0
+categorias,6,4M,retiro,Normal,49,49,0
+categorias,6,4M,retiro,Lento,28,28,0
+categorias,6,4M,retiro,Muy lento,21,21,0
+categorias,6,4M,pago,Rápido,6,6,0
+categorias,6,4M,pago,Normal,11,11,0
+categorias,6,4M,pago,Lento,29,29,0
+categorias,6,4M,pago,Muy lento,15,15,0
+categorias,6,1R3P,retiro,Rápido,25,25,0
+categorias,6,1R3P,retiro,Normal,49,49,0
+categorias,6,1R3P,retiro,Lento,28,28,0
+categorias,6,1R3P,retiro,Muy lento,21,21,0
+categorias,6,1R3P,pago,Rápido,6,6,0
+categorias,6,1R3P,pago,Normal,11,11,0
+categorias,6,1R3P,pago,Lento,29,29,0
+categorias,6,1R3P,pago,Muy lento,15,15,0
+categorias,6,2R2P,retiro,Rápido,25,25,0
+categorias,6,2R2P,retiro,Normal,49,49,0
+categorias,6,2R2P,retiro,Lento,28,28,0
+categorias,6,2R2P,retiro,Muy lento,21,21,0
+categorias,6,2R2P,pago,Rápido,6,6,0
+categorias,6,2R2P,pago,Normal,11,11,0
+categorias,6,2R2P,pago,Lento,29,27,2
+categorias,6,2R2P,pago,Muy lento,15,15,0
+categorias,6,3R1P,retiro,Rápido,25,25,0
+categorias,6,3R1P,retiro,Normal,49,49,0
+categorias,6,3R1P,retiro,Lento,28,28,0
+categorias,6,3R1P,retiro,Muy lento,21,21,0
+categorias,6,3R1P,pago,Rápido,6,5,1
+categorias,6,3R1P,pago,Normal,11,11,0
+categorias,6,3R1P,pago,Lento,29,26,3
+categorias,6,3R1P,pago,Muy lento,15,15,0
+categorias,7,3M,retiro,Rápido,30,30,0
+categorias,7,3M,retiro,Normal,55,53,2
+categorias,7,3M,retiro,Lento,28,26,2
+categorias,7,3M,retiro,Muy lento,32,32,0
+categorias,7,3M,pago,Rápido,9,8,1
+categorias,7,3M,pago,Normal,8,7,1
+categorias,7,3M,pago,Lento,21,21,0
+categorias,7,3M,pago,Muy lento,16,16,0
+categorias,7,1R2P,retiro,Rápido,30,30,0
+categorias,7,1R2P,retiro,Normal,55,55,0
+categorias,7,1R2P,retiro,Lento,28,28,0
+categorias,7,1R2P,retiro,Muy lento,32,32,0
+categorias,7,1R2P,pago,Rápido,9,9,0
+categorias,7,1R2P,pago,Normal,8,7,1
+categorias,7,1R2P,pago,Lento,21,21,0
+categorias,7,1R2P,pago,Muy lento,16,16,0
+categorias,7,2R1P,retiro,Rápido,30,30,0
+categorias,7,2R1P,retiro,Normal,55,55,0
+categorias,7,2R1P,retiro,Lento,28,28,0
+categorias,7,2R1P,retiro,Muy lento,32,32,0
+categorias,7,2R1P,pago,Rápido,9,8,1
+categorias,7,2R1P,pago,Normal,8,7,1
+categorias,7,2R1P,pago,Lento,21,21,0
+categorias,7,2R1P,pago,Muy lento,16,16,0
+categorias,7,4M,retiro,Rápido,30,30,0
+categorias,7,4M,retiro,Normal,55,55,0
+categorias,7,4M,retiro,Lento,28,27,1
+categorias,7,4M,retiro,Muy lento,32,32,0
+categorias,7,4M,pago,Rápido,9,9,0
+categorias,7,4M,pago,Normal,8,7,1
+categorias,7,4M,pago,Lento,21,21,0
+categorias,7,4M,pago,Muy lento,16,16,0
+categorias,7,1R3P,retiro,Rápido,30,30,0
+categorias,7,1R3P,retiro,Normal,55,55,0
+categorias,7,1R3P,retiro,Lento,28,28,0
+categorias,7,1R3P,retiro,Muy lento,32,32,0
+categorias,7,1R3P,pago,Rápido,9,9,0
+categorias,7,1R3P,pago,Normal,8,7,1
+categorias,7,1R3P,pago,Lento,21,21,0
+categorias,7,1R3P,pago,Muy lento,16,16,0
+categorias,7,2R2P,retiro,Rápido,30,30,0
+categorias,7,2R2P,retiro,Normal,55,55,0
+categorias,7,2R2P,retiro,Lento,28,28,0
+categorias,7,2R2P,retiro,Muy lento,32,32,0
+categorias,7,2R2P,pago,Rápido,9,9,0
+categorias,7,2R2P,pago,Normal,8,7,1
+categorias,7,2R2P,pago,Lento,21,21,0
+categorias,7,2R2P,pago,Muy lento,16,16,0
+categorias,7,3R1P,retiro,Rápido,30,30,0
+categorias,7,3R1P,retiro,Normal,55,55,0
+categorias,7,3R1P,retiro,Lento,28,28,0
+categorias,7,3R1P,retiro,Muy lento,32,32,0
+categorias,7,3R1P,pago,Rápido,9,8,1
+categorias,7,3R1P,pago,Normal,8,7,1
+categorias,7,3R1P,pago,Lento,21,21,0
+categorias,7,3R1P,pago,Muy lento,16,16,0
+categorias,8,3M,retiro,Rápido,28,28,0
+categorias,8,3M,retiro,Normal,54,52,2
+categorias,8,3M,retiro,Lento,21,21,0
+categorias,8,3M,retiro,Muy lento,33,32,1
+categorias,8,3M,pago,Rápido,5,5,0
+categorias,8,3M,pago,Normal,6,6,0
+categorias,8,3M,pago,Lento,17,17,0
+categorias,8,3M,pago,Muy lento,28,28,0
+categorias,8,1R2P,retiro,Rápido,28,27,1
+categorias,8,1R2P,retiro,Normal,54,50,4
+categorias,8,1R2P,retiro,Lento,21,21,0
+categorias,8,1R2P,retiro,Muy lento,33,31,2
+categorias,8,1R2P,pago,Rápido,5,5,0
+categorias,8,1R2P,pago,Normal,6,6,0
+categorias,8,1R2P,pago,Lento,17,17,0
+categorias,8,1R2P,pago,Muy lento,28,28,0
+categorias,8,2R1P,retiro,Rápido,28,28,0
+categorias,8,2R1P,retiro,Normal,54,52,2
+categorias,8,2R1P,retiro,Lento,21,21,0
+categorias,8,2R1P,retiro,Muy lento,33,32,1
+categorias,8,2R1P,pago,Rápido,5,5,0
+categorias,8,2R1P,pago,Normal,6,6,0
+categorias,8,2R1P,pago,Lento,17,17,0
+categorias,8,2R1P,pago,Muy lento,28,28,0
+categorias,8,4M,retiro,Rápido,28,28,0
+categorias,8,4M,retiro,Normal,54,52,2
+categorias,8,4M,retiro,Lento,21,21,0
+categorias,8,4M,retiro,Muy lento,33,32,1
+categorias,8,4M,pago,Rápido,5,5,0
+categorias,8,4M,pago,Normal,6,6,0
+categorias,8,4M,pago,Lento,17,17,0
+categorias,8,4M,pago,Muy lento,28,28,0
+categorias,8,1R3P,retiro,Rápido,28,27,1
+categorias,8,1R3P,retiro,Normal,54,50,4
+categorias,8,1R3P,retiro,Lento,21,21,0
+categorias,8,1R3P,retiro,Muy lento,33,31,2
+categorias,8,1R3P,pago,Rápido,5,5,0
+categorias,8,1R3P,pago,Normal,6,6,0
+categorias,8,1R3P,pago,Lento,17,17,0
+categorias,8,1R3P,pago,Muy lento,28,28,0
+categorias,8,2R2P,retiro,Rápido,28,28,0
+categorias,8,2R2P,retiro,Normal,54,52,2
+categorias,8,2R2P,retiro,Lento,21,21,0
+categorias,8,2R2P,retiro,Muy lento,33,32,1
+categorias,8,2R2P,pago,Rápido,5,5,0
+categorias,8,2R2P,pago,Normal,6,6,0
+categorias,8,2R2P,pago,Lento,17,17,0
+categorias,8,2R2P,pago,Muy lento,28,28,0
+categorias,8,3R1P,retiro,Rápido,28,28,0
+categorias,8,3R1P,retiro,Normal,54,52,2
+categorias,8,3R1P,retiro,Lento,21,21,0
+categorias,8,3R1P,retiro,Muy lento,33,32,1
+categorias,8,3R1P,pago,Rápido,5,5,0
+categorias,8,3R1P,pago,Normal,6,6,0
+categorias,8,3R1P,pago,Lento,17,17,0
+categorias,8,3R1P,pago,Muy lento,28,28,0
+categorias,9,3M,retiro,Rápido,29,28,1
+categorias,9,3M,retiro,Normal,45,43,2
+categorias,9,3M,retiro,Lento,23,22,1
+categorias,9,3M,retiro,Muy lento,34,34,0
+categorias,9,3M,pago,Rápido,5,5,0
+categorias,9,3M,pago,Normal,15,15,0
+categorias,9,3M,pago,Lento,21,21,0
+categorias,9,3M,pago,Muy lento,19,15,4
+categorias,9,1R2P,retiro,Rápido,29,29,0
+categorias,9,1R2P,retiro,Normal,45,45,0
+categorias,9,1R2P,retiro,Lento,23,23,0
+categorias,9,1R2P,retiro,Muy lento,34,34,0
+categorias,9,1R2P,pago,Rápido,5,5,0
+categorias,9,1R2P,pago,Normal,15,15,0
+categorias,9,1R2P,pago,Lento,21,20,1
+categorias,9,1R2P,pago,Muy lento,19,15,4
+categorias,9,2R1P,retiro,Rápido,29,29,0
+categorias,9,2R1P,retiro,Normal,45,45,0
+categorias,9,2R1P,retiro,Lento,23,23,0
+categorias,9,2R1P,retiro,Muy lento,34,34,0
+categorias,9,2R1P,pago,Rápido,5,5,0
+categorias,9,2R1P,pago,Normal,15,14,1
+categorias,9,2R1P,pago,Lento,21,18,3
+categorias,9,2R1P,pago,Muy lento,19,15,4
+categorias,9,4M,retiro,Rápido,29,28,1
+categorias,9,4M,retiro,Normal,45,43,2
+categorias,9,4M,retiro,Lento,23,22,1
+categorias,9,4M,retiro,Muy lento,34,34,0
+categorias,9,4M,pago,Rápido,5,5,0
+categorias,9,4M,pago,Normal,15,15,0
+categorias,9,4M,pago,Lento,21,21,0
+categorias,9,4M,pago,Muy lento,19,16,3
+categorias,9,1R3P,retiro,Rápido,29,29,0
+categorias,9,1R3P,retiro,Normal,45,45,0
+categorias,9,1R3P,retiro,Lento,23,23,0
+categorias,9,1R3P,retiro,Muy lento,34,34,0
+categorias,9,1R3P,pago,Rápido,5,5,0
+categorias,9,1R3P,pago,Normal,15,15,0
+categorias,9,1R3P,pago,Lento,21,21,0
+categorias,9,1R3P,pago,Muy lento,19,16,3
+categorias,9,2R2P,retiro,Rápido,29,29,0
+categorias,9,2R2P,retiro,Normal,45,45,0
+categorias,9,2R2P,retiro,Lento,23,23,0
+categorias,9,2R2P,retiro,Muy lento,34,34,0
+categorias,9,2R2P,pago,Rápido,5,5,0
+categorias,9,2R2P,pago,Normal,15,15,0
+categorias,9,2R2P,pago,Lento,21,20,1
+categorias,9,2R2P,pago,Muy lento,19,15,4
+categorias,9,3R1P,retiro,Rápido,29,29,0
+categorias,9,3R1P,retiro,Normal,45,45,0
+categorias,9,3R1P,retiro,Lento,23,23,0
+categorias,9,3R1P,retiro,Muy lento,34,34,0
+categorias,9,3R1P,pago,Rápido,5,5,0
+categorias,9,3R1P,pago,Normal,15,14,1
+categorias,9,3R1P,pago,Lento,21,18,3
+categorias,9,3R1P,pago,Muy lento,19,15,4
+categorias,10,3M,retiro,Rápido,28,28,0
+categorias,10,3M,retiro,Normal,61,61,0
+categorias,10,3M,retiro,Lento,20,20,0
+categorias,10,3M,retiro,Muy lento,34,33,1
+categorias,10,3M,pago,Rápido,8,8,0
+categorias,10,3M,pago,Normal,10,10,0
+categorias,10,3M,pago,Lento,18,18,0
+categorias,10,3M,pago,Muy lento,30,30,0
+categorias,10,1R2P,retiro,Rápido,28,28,0
+categorias,10,1R2P,retiro,Normal,61,61,0
+categorias,10,1R2P,retiro,Lento,20,20,0
+categorias,10,1R2P,retiro,Muy lento,34,33,1
+categorias,10,1R2P,pago,Rápido,8,8,0
+categorias,10,1R2P,pago,Normal,10,10,0
+categorias,10,1R2P,pago,Lento,18,18,0
+categorias,10,1R2P,pago,Muy lento,30,30,0
+categorias,10,2R1P,retiro,Rápido,28,28,0
+categorias,10,2R1P,retiro,Normal,61,61,0
+categorias,10,2R1P,retiro,Lento,20,20,0
+categorias,10,2R1P,retiro,Muy lento,34,33,1
+categorias,10,2R1P,pago,Rápido,8,8,0
+categorias,10,2R1P,pago,Normal,10,10,0
+categorias,10,2R1P,pago,Lento,18,18,0
+categorias,10,2R1P,pago,Muy lento,30,30,0
+categorias,10,4M,retiro,Rápido,28,28,0
+categorias,10,4M,retiro,Normal,61,61,0
+categorias,10,4M,retiro,Lento,20,20,0
+categorias,10,4M,retiro,Muy lento,34,33,1
+categorias,10,4M,pago,Rápido,8,8,0
+categorias,10,4M,pago,Normal,10,10,0
+categorias,10,4M,pago,Lento,18,18,0
+categorias,10,4M,pago,Muy lento,30,30,0
+categorias,10,1R3P,retiro,Rápido,28,28,0
+categorias,10,1R3P,retiro,Normal,61,61,0
+categorias,10,1R3P,retiro,Lento,20,20,0
+categorias,10,1R3P,retiro,Muy lento,34,33,1
+categorias,10,1R3P,pago,Rápido,8,8,0
+categorias,10,1R3P,pago,Normal,10,10,0
+categorias,10,1R3P,pago,Lento,18,18,0
+categorias,10,1R3P,pago,Muy lento,30,30,0
+categorias,10,2R2P,retiro,Rápido,28,28,0
+categorias,10,2R2P,retiro,Normal,61,61,0
+categorias,10,2R2P,retiro,Lento,20,20,0
+categorias,10,2R2P,retiro,Muy lento,34,33,1
+categorias,10,2R2P,pago,Rápido,8,8,0
+categorias,10,2R2P,pago,Normal,10,10,0
+categorias,10,2R2P,pago,Lento,18,18,0
+categorias,10,2R2P,pago,Muy lento,30,30,0
+categorias,10,3R1P,retiro,Rápido,28,28,0
+categorias,10,3R1P,retiro,Normal,61,61,0
+categorias,10,3R1P,retiro,Lento,20,20,0
+categorias,10,3R1P,retiro,Muy lento,34,34,0
+categorias,10,3R1P,pago,Rápido,8,8,0
+categorias,10,3R1P,pago,Normal,10,10,0
+categorias,10,3R1P,pago,Lento,18,18,0
+categorias,10,3R1P,pago,Muy lento,30,30,0
+categorias,11,3M,retiro,Rápido,38,37,1
+categorias,11,3M,retiro,Normal,53,53,0
+categorias,11,3M,retiro,Lento,19,18,1
+categorias,11,3M,retiro,Muy lento,24,23,1
+categorias,11,3M,pago,Rápido,7,7,0
+categorias,11,3M,pago,Normal,15,15,0
+categorias,11,3M,pago,Lento,33,33,0
+categorias,11,3M,pago,Muy lento,23,22,1
+categorias,11,1R2P,retiro,Rápido,38,38,0
+categorias,11,1R2P,retiro,Normal,53,53,0
+categorias,11,1R2P,retiro,Lento,19,18,1
+categorias,11,1R2P,retiro,Muy lento,24,24,0
+categorias,11,1R2P,pago,Rápido,7,7,0
+categorias,11,1R2P,pago,Normal,15,14,1
+categorias,11,1R2P,pago,Lento,33,33,0
+categorias,11,1R2P,pago,Muy lento,23,22,1
+categorias,11,2R1P,retiro,Rápido,38,38,0
+categorias,11,2R1P,retiro,Normal,53,53,0
+categorias,11,2R1P,retiro,Lento,19,18,1
+categorias,11,2R1P,retiro,Muy lento,24,24,0
+categorias,11,2R1P,pago,Rápido,7,7,0
+categorias,11,2R1P,pago,Normal,15,14,1
+categorias,11,2R1P,pago,Lento,33,32,1
+categorias,11,2R1P,pago,Muy lento,23,22,1
+categorias,11,4M,retiro,Rápido,38,37,1
+categorias,11,4M,retiro,Normal,53,52,1
+categorias,11,4M,retiro,Lento,19,18,1
+categorias,11,4M,retiro,Muy lento,24,24,0
+categorias,11,4M,pago,Rápido,7,7,0
+categorias,11,4M,pago,Normal,15,15,0
+categorias,11,4M,pago,Lento,33,33,0
+categorias,11,4M,pago,Muy lento,23,22,1
+categorias,11,1R3P,retiro,Rápido,38,38,0
+categorias,11,1R3P,retiro,Normal,53,53,0
+categorias,11,1R3P,retiro,Lento,19,18,1
+categorias,11,1R3P,retiro,Muy lento,24,24,0
+categorias,11,1R3P,pago,Rápido,7,7,0
+categorias,11,1R3P,pago,Normal,15,15,0
+categorias,11,1R3P,pago,Lento,33,33,0
+categorias,11,1R3P,pago,Muy lento,23,22,1
+categorias,11,2R2P,retiro,Rápido,38,38,0
+categorias,11,2R2P,retiro,Normal,53,53,0
+categorias,11,2R2P,retiro,Lento,19,18,1
+categorias,11,2R2P,retiro,Muy lento,24,24,0
+categorias,11,2R2P,pago,Rápido,7,7,0
+categorias,11,2R2P,pago,Normal,15,14,1
+categorias,11,2R2P,pago,Lento,33,33,0
+categorias,11,2R2P,pago,Muy lento,23,22,1
+categorias,11,3R1P,retiro,Rápido,38,38,0
+categorias,11,3R1P,retiro,Normal,53,53,0
+categorias,11,3R1P,retiro,Lento,19,18,1
+categorias,11,3R1P,retiro,Muy lento,24,24,0
+categorias,11,3R1P,pago,Rápido,7,7,0
+categorias,11,3R1P,pago,Normal,15,14,1
+categorias,11,3R1P,pago,Lento,33,32,1
+categorias,11,3R1P,pago,Muy lento,23,22,1
+categorias,12,3M,retiro,Rápido,29,29,0
+categorias,12,3M,retiro,Normal,47,46,1
+categorias,12,3M,retiro,Lento,24,24,0
+categorias,12,3M,retiro,Muy lento,29,28,1
+categorias,12,3M,pago,Rápido,7,7,0
+categorias,12,3M,pago,Normal,9,9,0
+categorias,12,3M,pago,Lento,16,16,0
+categorias,12,3M,pago,Muy lento,30,29,1
+categorias,12,1R2P,retiro,Rápido,29,29,0
+categorias,12,1R2P,retiro,Normal,47,46,1
+categorias,12,1R2P,retiro,Lento,24,24,0
+categorias,12,1R2P,retiro,Muy lento,29,29,0
+categorias,12,1R2P,pago,Rápido,7,7,0
+categorias,12,1R2P,pago,Normal,9,9,0
+categorias,12,1R2P,pago,Lento,16,15,1
+categorias,12,1R2P,pago,Muy lento,30,29,1
+categorias,12,2R1P,retiro,Rápido,29,29,0
+categorias,12,2R1P,retiro,Normal,47,47,0
+categorias,12,2R1P,retiro,Lento,24,24,0
+categorias,12,2R1P,retiro,Muy lento,29,29,0
+categorias,12,2R1P,pago,Rápido,7,7,0
+categorias,12,2R1P,pago,Normal,9,9,0
+categorias,12,2R1P,pago,Lento,16,14,2
+categorias,12,2R1P,pago,Muy lento,30,29,1
+categorias,12,4M,retiro,Rápido,29,29,0
+categorias,12,4M,retiro,Normal,47,47,0
+categorias,12,4M,retiro,Lento,24,24,0
+categorias,12,4M,retiro,Muy lento,29,28,1
+categorias,12,4M,pago,Rápido,7,7,0
+categorias,12,4M,pago,Normal,9,9,0
+categorias,12,4M,pago,Lento,16,16,0
+categorias,12,4M,pago,Muy lento,30,29,1
+categorias,12,1R3P,retiro,Rápido,29,29,0
+categorias,12,1R3P,retiro,Normal,47,46,1
+categorias,12,1R3P,retiro,Lento,24,24,0
+categorias,12,1R3P,retiro,Muy lento,29,29,0
+categorias,12,1R3P,pago,Rápido,7,7,0
+categorias,12,1R3P,pago,Normal,9,9,0
+categorias,12,1R3P,pago,Lento,16,16,0
+categorias,12,1R3P,pago,Muy lento,30,29,1
+categorias,12,2R2P,retiro,Rápido,29,29,0
+categorias,12,2R2P,retiro,Normal,47,47,0
+categorias,12,2R2P,retiro,Lento,24,24,0
+categorias,12,2R2P,retiro,Muy lento,29,29,0
+categorias,12,2R2P,pago,Rápido,7,7,0
+categorias,12,2R2P,pago,Normal,9,9,0
+categorias,12,2R2P,pago,Lento,16,15,1
+categorias,12,2R2P,pago,Muy lento,30,29,1
+categorias,12,3R1P,retiro,Rápido,29,29,0
+categorias,12,3R1P,retiro,Normal,47,47,0
+categorias,12,3R1P,retiro,Lento,24,24,0
+categorias,12,3R1P,retiro,Muy lento,29,29,0
+categorias,12,3R1P,pago,Rápido,7,7,0
+categorias,12,3R1P,pago,Normal,9,9,0
+categorias,12,3R1P,pago,Lento,16,14,2
+categorias,12,3R1P,pago,Muy lento,30,29,1
+categorias,13,3M,retiro,Rápido,26,26,0
+categorias,13,3M,retiro,Normal,62,62,0
+categorias,13,3M,retiro,Lento,24,24,0
+categorias,13,3M,retiro,Muy lento,34,34,0
+categorias,13,3M,pago,Rápido,11,11,0
+categorias,13,3M,pago,Normal,16,16,0
+categorias,13,3M,pago,Lento,19,19,0
+categorias,13,3M,pago,Muy lento,19,19,0
+categorias,13,1R2P,retiro,Rápido,26,26,0
+categorias,13,1R2P,retiro,Normal,62,62,0
+categorias,13,1R2P,retiro,Lento,24,23,1
+categorias,13,1R2P,retiro,Muy lento,34,33,1
+categorias,13,1R2P,pago,Rápido,11,11,0
+categorias,13,1R2P,pago,Normal,16,16,0
+categorias,13,1R2P,pago,Lento,19,19,0
+categorias,13,1R2P,pago,Muy lento,19,19,0
+categorias,13,2R1P,retiro,Rápido,26,26,0
+categorias,13,2R1P,retiro,Normal,62,62,0
+categorias,13,2R1P,retiro,Lento,24,24,0
+categorias,13,2R1P,retiro,Muy lento,34,34,0
+categorias,13,2R1P,pago,Rápido,11,11,0
+categorias,13,2R1P,pago,Normal,16,16,0
+categorias,13,2R1P,pago,Lento,19,19,0
+categorias,13,2R1P,pago,Muy lento,19,19,0
+categorias,13,4M,retiro,Rápido,26,26,0
+categorias,13,4M,retiro,Normal,62,62,0
+categorias,13,4M,retiro,Lento,24,24,0
+categorias,13,4M,retiro,Muy lento,34,34,0
+categorias,13,4M,pago,Rápido,11,11,0
+categorias,13,4M,pago,Normal,16,16,0
+categorias,13,4M,pago,Lento,19,19,0
+categorias,13,4M,pago,Muy lento,19,19,0
+categorias,13,1R3P,retiro,Rápido,26,26,0
+categorias,13,1R3P,retiro,Normal,62,62,0
+categorias,13,1R3P,retiro,Lento,24,23,1
+categorias,13,1R3P,retiro,Muy lento,34,33,1
+categorias,13,1R3P,pago,Rápido,11,11,0
+categorias,13,1R3P,pago,Normal,16,16,0
+categorias,13,1R3P,pago,Lento,19,19,0
+categorias,13,1R3P,pago,Muy lento,19,19,0
+categorias,13,2R2P,retiro,Rápido,26,26,0
+categorias,13,2R2P,retiro,Normal,62,62,0
+categorias,13,2R2P,retiro,Lento,24,24,0
+categorias,13,2R2P,retiro,Muy lento,34,34,0
+categorias,13,2R2P,pago,Rápido,11,11,0
+categorias,13,2R2P,pago,Normal,16,16,0
+categorias,13,2R2P,pago,Lento,19,19,0
+categorias,13,2R2P,pago,Muy lento,19,19,0
+categorias,13,3R1P,retiro,Rápido,26,26,0
+categorias,13,3R1P,retiro,Normal,62,62,0
+categorias,13,3R1P,retiro,Lento,24,24,0
+categorias,13,3R1P,retiro,Muy lento,34,34,0
+categorias,13,3R1P,pago,Rápido,11,11,0
+categorias,13,3R1P,pago,Normal,16,16,0
+categorias,13,3R1P,pago,Lento,19,19,0
+categorias,13,3R1P,pago,Muy lento,19,19,0
+categorias,14,3M,retiro,Rápido,37,37,0
+categorias,14,3M,retiro,Normal,59,57,2
+categorias,14,3M,retiro,Lento,24,24,0
+categorias,14,3M,retiro,Muy lento,28,28,0
+categorias,14,3M,pago,Rápido,6,6,0
+categorias,14,3M,pago,Normal,14,14,0
+categorias,14,3M,pago,Lento,18,18,0
+categorias,14,3M,pago,Muy lento,20,19,1
+categorias,14,1R2P,retiro,Rápido,37,35,2
+categorias,14,1R2P,retiro,Normal,59,56,3
+categorias,14,1R2P,retiro,Lento,24,24,0
+categorias,14,1R2P,retiro,Muy lento,28,27,1
+categorias,14,1R2P,pago,Rápido,6,6,0
+categorias,14,1R2P,pago,Normal,14,14,0
+categorias,14,1R2P,pago,Lento,18,18,0
+categorias,14,1R2P,pago,Muy lento,20,19,1
+categorias,14,2R1P,retiro,Rápido,37,36,1
+categorias,14,2R1P,retiro,Normal,59,57,2
+categorias,14,2R1P,retiro,Lento,24,24,0
+categorias,14,2R1P,retiro,Muy lento,28,28,0
+categorias,14,2R1P,pago,Rápido,6,6,0
+categorias,14,2R1P,pago,Normal,14,14,0
+categorias,14,2R1P,pago,Lento,18,18,0
+categorias,14,2R1P,pago,Muy lento,20,19,1
+categorias,14,4M,retiro,Rápido,37,37,0
+categorias,14,4M,retiro,Normal,59,57,2
+categorias,14,4M,retiro,Lento,24,24,0
+categorias,14,4M,retiro,Muy lento,28,28,0
+categorias,14,4M,pago,Rápido,6,6,0
+categorias,14,4M,pago,Normal,14,14,0
+categorias,14,4M,pago,Lento,18,18,0
+categorias,14,4M,pago,Muy lento,20,19,1
+categorias,14,1R3P,retiro,Rápido,37,35,2
+categorias,14,1R3P,retiro,Normal,59,56,3
+categorias,14,1R3P,retiro,Lento,24,24,0
+categorias,14,1R3P,retiro,Muy lento,28,27,1
+categorias,14,1R3P,pago,Rápido,6,6,0
+categorias,14,1R3P,pago,Normal,14,14,0
+categorias,14,1R3P,pago,Lento,18,18,0
+categorias,14,1R3P,pago,Muy lento,20,19,1
+categorias,14,2R2P,retiro,Rápido,37,36,1
+categorias,14,2R2P,retiro,Normal,59,57,2
+categorias,14,2R2P,retiro,Lento,24,24,0
+categorias,14,2R2P,retiro,Muy lento,28,28,0
+categorias,14,2R2P,pago,Rápido,6,6,0
+categorias,14,2R2P,pago,Normal,14,14,0
+categorias,14,2R2P,pago,Lento,18,18,0
+categorias,14,2R2P,pago,Muy lento,20,19,1
+categorias,14,3R1P,retiro,Rápido,37,37,0
+categorias,14,3R1P,retiro,Normal,59,57,2
+categorias,14,3R1P,retiro,Lento,24,24,0
+categorias,14,3R1P,retiro,Muy lento,28,28,0
+categorias,14,3R1P,pago,Rápido,6,6,0
+categorias,14,3R1P,pago,Normal,14,14,0
+categorias,14,3R1P,pago,Lento,18,18,0
+categorias,14,3R1P,pago,Muy lento,20,19,1
+categorias,15,3M,retiro,Rápido,26,26,0
+categorias,15,3M,retiro,Normal,58,58,0
+categorias,15,3M,retiro,Lento,32,32,0
+categorias,15,3M,retiro,Muy lento,16,16,0
+categorias,15,3M,pago,Rápido,4,4,0
+categorias,15,3M,pago,Normal,5,5,0
+categorias,15,3M,pago,Lento,13,13,0
+categorias,15,3M,pago,Muy lento,28,28,0
+categorias,15,1R2P,retiro,Rápido,26,26,0
+categorias,15,1R2P,retiro,Normal,58,58,0
+categorias,15,1R2P,retiro,Lento,32,32,0
+categorias,15,1R2P,retiro,Muy lento,16,16,0
+categorias,15,1R2P,pago,Rápido,4,3,1
+categorias,15,1R2P,pago,Normal,5,5,0
+categorias,15,1R2P,pago,Lento,13,13,0
+categorias,15,1R2P,pago,Muy lento,28,28,0
+categorias,15,2R1P,retiro,Rápido,26,26,0
+categorias,15,2R1P,retiro,Normal,58,58,0
+categorias,15,2R1P,retiro,Lento,32,32,0
+categorias,15,2R1P,retiro,Muy lento,16,16,0
+categorias,15,2R1P,pago,Rápido,4,3,1
+categorias,15,2R1P,pago,Normal,5,5,0
+categorias,15,2R1P,pago,Lento,13,13,0
+categorias,15,2R1P,pago,Muy lento,28,28,0
+categorias,15,4M,retiro,Rápido,26,26,0
+categorias,15,4M,retiro,Normal,58,58,0
+categorias,15,4M,retiro,Lento,32,32,0
+categorias,15,4M,retiro,Muy lento,16,16,0
+categorias,15,4M,pago,Rápido,4,4,0
+categorias,15,4M,pago,Normal,5,5,0
+categorias,15,4M,pago,Lento,13,13,0
+categorias,15,4M,pago,Muy lento,28,28,0
+categorias,15,1R3P,retiro,Rápido,26,26,0
+categorias,15,1R3P,retiro,Normal,58,58,0
+categorias,15,1R3P,retiro,Lento,32,32,0
+categorias,15,1R3P,retiro,Muy lento,16,16,0
+categorias,15,1R3P,pago,Rápido,4,4,0
+categorias,15,1R3P,pago,Normal,5,5,0
+categorias,15,1R3P,pago,Lento,13,13,0
+categorias,15,1R3P,pago,Muy lento,28,28,0
+categorias,15,2R2P,retiro,Rápido,26,26,0
+categorias,15,2R2P,retiro,Normal,58,58,0
+categorias,15,2R2P,retiro,Lento,32,32,0
+categorias,15,2R2P,retiro,Muy lento,16,16,0
+categorias,15,2R2P,pago,Rápido,4,3,1
+categorias,15,2R2P,pago,Normal,5,5,0
+categorias,15,2R2P,pago,Lento,13,13,0
+categorias,15,2R2P,pago,Muy lento,28,28,0
+categorias,15,3R1P,retiro,Rápido,26,26,0
+categorias,15,3R1P,retiro,Normal,58,58,0
+categorias,15,3R1P,retiro,Lento,32,32,0
+categorias,15,3R1P,retiro,Muy lento,16,16,0
+categorias,15,3R1P,pago,Rápido,4,3,1
+categorias,15,3R1P,pago,Normal,5,5,0
+categorias,15,3R1P,pago,Lento,13,13,0
+categorias,15,3R1P,pago,Muy lento,28,28,0
+categorias,16,3M,retiro,Rápido,31,30,1
+categorias,16,3M,retiro,Normal,46,46,0
+categorias,16,3M,retiro,Lento,26,26,0
+categorias,16,3M,retiro,Muy lento,32,32,0
+categorias,16,3M,pago,Rápido,4,4,0
+categorias,16,3M,pago,Normal,16,15,1
+categorias,16,3M,pago,Lento,13,13,0
+categorias,16,3M,pago,Muy lento,23,21,2
+categorias,16,1R2P,retiro,Rápido,31,30,1
+categorias,16,1R2P,retiro,Normal,46,44,2
+categorias,16,1R2P,retiro,Lento,26,24,2
+categorias,16,1R2P,retiro,Muy lento,32,29,3
+categorias,16,1R2P,pago,Rápido,4,4,0
+categorias,16,1R2P,pago,Normal,16,16,0
+categorias,16,1R2P,pago,Lento,13,13,0
+categorias,16,1R2P,pago,Muy lento,23,22,1
+categorias,16,2R1P,retiro,Rápido,31,31,0
+categorias,16,2R1P,retiro,Normal,46,46,0
+categorias,16,2R1P,retiro,Lento,26,26,0
+categorias,16,2R1P,retiro,Muy lento,32,32,0
+categorias,16,2R1P,pago,Rápido,4,4,0
+categorias,16,2R1P,pago,Normal,16,15,1
+categorias,16,2R1P,pago,Lento,13,13,0
+categorias,16,2R1P,pago,Muy lento,23,21,2
+categorias,16,4M,retiro,Rápido,31,31,0
+categorias,16,4M,retiro,Normal,46,45,1
+categorias,16,4M,retiro,Lento,26,26,0
+categorias,16,4M,retiro,Muy lento,32,32,0
+categorias,16,4M,pago,Rápido,4,4,0
+categorias,16,4M,pago,Normal,16,16,0
+categorias,16,4M,pago,Lento,13,13,0
+categorias,16,4M,pago,Muy lento,23,22,1
+categorias,16,1R3P,retiro,Rápido,31,30,1
+categorias,16,1R3P,retiro,Normal,46,44,2
+categorias,16,1R3P,retiro,Lento,26,24,2
+categorias,16,1R3P,retiro,Muy lento,32,29,3
+categorias,16,1R3P,pago,Rápido,4,4,0
+categorias,16,1R3P,pago,Normal,16,15,1
+categorias,16,1R3P,pago,Lento,13,13,0
+categorias,16,1R3P,pago,Muy lento,23,22,1
+categorias,16,2R2P,retiro,Rápido,31,31,0
+categorias,16,2R2P,retiro,Normal,46,46,0
+categorias,16,2R2P,retiro,Lento,26,26,0
+categorias,16,2R2P,retiro,Muy lento,32,32,0
+categorias,16,2R2P,pago,Rápido,4,4,0
+categorias,16,2R2P,pago,Normal,16,16,0
+categorias,16,2R2P,pago,Lento,13,13,0
+categorias,16,2R2P,pago,Muy lento,23,22,1
+categorias,16,3R1P,retiro,Rápido,31,31,0
+categorias,16,3R1P,retiro,Normal,46,46,0
+categorias,16,3R1P,retiro,Lento,26,26,0
+categorias,16,3R1P,retiro,Muy lento,32,32,0
+categorias,16,3R1P,pago,Rápido,4,4,0
+categorias,16,3R1P,pago,Normal,16,15,1
+categorias,16,3R1P,pago,Lento,13,13,0
+categorias,16,3R1P,pago,Muy lento,23,21,2
+categorias,17,3M,retiro,Rápido,27,27,0
+categorias,17,3M,retiro,Normal,51,50,1
+categorias,17,3M,retiro,Lento,30,30,0
+categorias,17,3M,retiro,Muy lento,29,29,0
+categorias,17,3M,pago,Rápido,2,2,0
+categorias,17,3M,pago,Normal,10,10,0
+categorias,17,3M,pago,Lento,10,10,0
+categorias,17,3M,pago,Muy lento,20,20,0
+categorias,17,1R2P,retiro,Rápido,27,27,0
+categorias,17,1R2P,retiro,Normal,51,50,1
+categorias,17,1R2P,retiro,Lento,30,30,0
+categorias,17,1R2P,retiro,Muy lento,29,29,0
+categorias,17,1R2P,pago,Rápido,2,2,0
+categorias,17,1R2P,pago,Normal,10,10,0
+categorias,17,1R2P,pago,Lento,10,10,0
+categorias,17,1R2P,pago,Muy lento,20,20,0
+categorias,17,2R1P,retiro,Rápido,27,27,0
+categorias,17,2R1P,retiro,Normal,51,50,1
+categorias,17,2R1P,retiro,Lento,30,30,0
+categorias,17,2R1P,retiro,Muy lento,29,29,0
+categorias,17,2R1P,pago,Rápido,2,2,0
+categorias,17,2R1P,pago,Normal,10,10,0
+categorias,17,2R1P,pago,Lento,10,10,0
+categorias,17,2R1P,pago,Muy lento,20,20,0
+categorias,17,4M,retiro,Rápido,27,27,0
+categorias,17,4M,retiro,Normal,51,50,1
+categorias,17,4M,retiro,Lento,30,30,0
+categorias,17,4M,retiro,Muy lento,29,29,0
+categorias,17,4M,pago,Rápido,2,2,0
+categorias,17,4M,pago,Normal,10,10,0
+categorias,17,4M,pago,Lento,10,10,0
+categorias,17,4M,pago,Muy lento,20,20,0
+categorias,17,1R3P,retiro,Rápido,27,27,0
+categorias,17,1R3P,retiro,Normal,51,50,1
+categorias,17,1R3P,retiro,Lento,30,30,0
+categorias,17,1R3P,retiro,Muy lento,29,29,0
+categorias,17,1R3P,pago,Rápido,2,2,0
+categorias,17,1R3P,pago,Normal,10,10,0
+categorias,17,1R3P,pago,Lento,10,10,0
+categorias,17,1R3P,pago,Muy lento,20,20,0
+categorias,17,2R2P,retiro,Rápido,27,27,0
+categorias,17,2R2P,retiro,Normal,51,50,1
+categorias,17,2R2P,retiro,Lento,30,30,0
+categorias,17,2R2P,retiro,Muy lento,29,29,0
+categorias,17,2R2P,pago,Rápido,2,2,0
+categorias,17,2R2P,pago,Normal,10,10,0
+categorias,17,2R2P,pago,Lento,10,10,0
+categorias,17,2R2P,pago,Muy lento,20,20,0
+categorias,17,3R1P,retiro,Rápido,27,27,0
+categorias,17,3R1P,retiro,Normal,51,50,1
+categorias,17,3R1P,retiro,Lento,30,30,0
+categorias,17,3R1P,retiro,Muy lento,29,29,0
+categorias,17,3R1P,pago,Rápido,2,2,0
+categorias,17,3R1P,pago,Normal,10,10,0
+categorias,17,3R1P,pago,Lento,10,10,0
+categorias,17,3R1P,pago,Muy lento,20,20,0
+categorias,18,3M,retiro,Rápido,43,43,0
+categorias,18,3M,retiro,Normal,51,50,1
+categorias,18,3M,retiro,Lento,25,25,0
+categorias,18,3M,retiro,Muy lento,25,25,0
+categorias,18,3M,pago,Rápido,5,4,1
+categorias,18,3M,pago,Normal,21,21,0
+categorias,18,3M,pago,Lento,20,20,0
+categorias,18,3M,pago,Muy lento,23,22,1
+categorias,18,1R2P,retiro,Rápido,43,43,0
+categorias,18,1R2P,retiro,Normal,51,50,1
+categorias,18,1R2P,retiro,Lento,25,24,1
+categorias,18,1R2P,retiro,Muy lento,25,25,0
+categorias,18,1R2P,pago,Rápido,5,4,1
+categorias,18,1R2P,pago,Normal,21,21,0
+categorias,18,1R2P,pago,Lento,20,20,0
+categorias,18,1R2P,pago,Muy lento,23,22,1
+categorias,18,2R1P,retiro,Rápido,43,43,0
+categorias,18,2R1P,retiro,Normal,51,50,1
+categorias,18,2R1P,retiro,Lento,25,25,0
+categorias,18,2R1P,retiro,Muy lento,25,25,0
+categorias,18,2R1P,pago,Rápido,5,4,1
+categorias,18,2R1P,pago,Normal,21,21,0
+categorias,18,2R1P,pago,Lento,20,20,0
+categorias,18,2R1P,pago,Muy lento,23,22,1
+categorias,18,4M,retiro,Rápido,43,43,0
+categorias,18,4M,retiro,Normal,51,50,1
+categorias,18,4M,retiro,Lento,25,25,0
+categorias,18,4M,retiro,Muy lento,25,25,0
+categorias,18,4M,pago,Rápido,5,4,1
+categorias,18,4M,pago,Normal,21,21,0
+categorias,18,4M,pago,Lento,20,20,0
+categorias,18,4M,pago,Muy lento,23,22,1
+categorias,18,1R3P,retiro,Rápido,43,43,0
+categorias,18,1R3P,retiro,Normal,51,50,1
+categorias,18,1R3P,retiro,Lento,25,24,1
+categorias,18,1R3P,retiro,Muy lento,25,25,0
+categorias,18,1R3P,pago,Rápido,5,4,1
+categorias,18,1R3P,pago,Normal,21,21,0
+categorias,18,1R3P,pago,Lento,20,20,0
+categorias,18,1R3P,pago,Muy lento,23,22,1
+categorias,18,2R2P,retiro,Rápido,43,43,0
+categorias,18,2R2P,retiro,Normal,51,50,1
+categorias,18,2R2P,retiro,Lento,25,25,0
+categorias,18,2R2P,retiro,Muy lento,25,25,0
+categorias,18,2R2P,pago,Rápido,5,4,1
+categorias,18,2R2P,pago,Normal,21,21,0
+categorias,18,2R2P,pago,Lento,20,20,0
+categorias,18,2R2P,pago,Muy lento,23,22,1
+categorias,18,3R1P,retiro,Rápido,43,43,0
+categorias,18,3R1P,retiro,Normal,51,50,1
+categorias,18,3R1P,retiro,Lento,25,25,0
+categorias,18,3R1P,retiro,Muy lento,25,25,0
+categorias,18,3R1P,pago,Rápido,5,4,1
+categorias,18,3R1P,pago,Normal,21,21,0
+categorias,18,3R1P,pago,Lento,20,20,0
+categorias,18,3R1P,pago,Muy lento,23,22,1
+categorias,19,3M,retiro,Rápido,33,33,0
+categorias,19,3M,retiro,Normal,56,56,0
+categorias,19,3M,retiro,Lento,25,25,0
+categorias,19,3M,retiro,Muy lento,27,27,0
+categorias,19,3M,pago,Rápido,6,6,0
+categorias,19,3M,pago,Normal,11,11,0
+categorias,19,3M,pago,Lento,30,30,0
+categorias,19,3M,pago,Muy lento,13,13,0
+categorias,19,1R2P,retiro,Rápido,33,33,0
+categorias,19,1R2P,retiro,Normal,56,56,0
+categorias,19,1R2P,retiro,Lento,25,25,0
+categorias,19,1R2P,retiro,Muy lento,27,27,0
+categorias,19,1R2P,pago,Rápido,6,6,0
+categorias,19,1R2P,pago,Normal,11,11,0
+categorias,19,1R2P,pago,Lento,30,30,0
+categorias,19,1R2P,pago,Muy lento,13,13,0
+categorias,19,2R1P,retiro,Rápido,33,33,0
+categorias,19,2R1P,retiro,Normal,56,56,0
+categorias,19,2R1P,retiro,Lento,25,25,0
+categorias,19,2R1P,retiro,Muy lento,27,27,0
+categorias,19,2R1P,pago,Rápido,6,6,0
+categorias,19,2R1P,pago,Normal,11,11,0
+categorias,19,2R1P,pago,Lento,30,30,0
+categorias,19,2R1P,pago,Muy lento,13,13,0
+categorias,19,4M,retiro,Rápido,33,33,0
+categorias,19,4M,retiro,Normal,56,56,0
+categorias,19,4M,retiro,Lento,25,25,0
+categorias,19,4M,retiro,Muy lento,27,27,0
+categorias,19,4M,pago,Rápido,6,6,0
+categorias,19,4M,pago,Normal,11,11,0
+categorias,19,4M,pago,Lento,30,30,0
+categorias,19,4M,pago,Muy lento,13,13,0
+categorias,19,1R3P,retiro,Rápido,33,33,0
+categorias,19,1R3P,retiro,Normal,56,56,0
+categorias,19,1R3P,retiro,Lento,25,25,0
+categorias,19,1R3P,retiro,Muy lento,27,27,0
+categorias,19,1R3P,pago,Rápido,6,6,0
+categorias,19,1R3P,pago,Normal,11,11,0
+categorias,19,1R3P,pago,Lento,30,30,0
+categorias,19,1R3P,pago,Muy lento,13,13,0
+categorias,19,2R2P,retiro,Rápido,33,33,0
+categorias,19,2R2P,retiro,Normal,56,56,0
+categorias,19,2R2P,retiro,Lento,25,25,0
+categorias,19,2R2P,retiro,Muy lento,27,27,0
+categorias,19,2R2P,pago,Rápido,6,6,0
+categorias,19,2R2P,pago,Normal,11,11,0
+categorias,19,2R2P,pago,Lento,30,30,0
+categorias,19,2R2P,pago,Muy lento,13,13,0
+categorias,19,3R1P,retiro,Rápido,33,33,0
+categorias,19,3R1P,retiro,Normal,56,56,0
+categorias,19,3R1P,retiro,Lento,25,25,0
+categorias,19,3R1P,retiro,Muy lento,27,27,0
+categorias,19,3R1P,pago,Rápido,6,6,0
+categorias,19,3R1P,pago,Normal,11,11,0
+categorias,19,3R1P,pago,Lento,30,30,0
+categorias,19,3R1P,pago,Muy lento,13,13,0
+categorias,20,3M,retiro,Rápido,38,38,0
+categorias,20,3M,retiro,Normal,55,55,0
+categorias,20,3M,retiro,Lento,28,28,0
+categorias,20,3M,retiro,Muy lento,34,33,1
+categorias,20,3M,pago,Rápido,5,5,0
+categorias,20,3M,pago,Normal,10,10,0
+categorias,20,3M,pago,Lento,14,14,0
+categorias,20,3M,pago,Muy lento,21,20,1
+categorias,20,1R2P,retiro,Rápido,38,38,0
+categorias,20,1R2P,retiro,Normal,55,55,0
+categorias,20,1R2P,retiro,Lento,28,28,0
+categorias,20,1R2P,retiro,Muy lento,34,33,1
+categorias,20,1R2P,pago,Rápido,5,5,0
+categorias,20,1R2P,pago,Normal,10,10,0
+categorias,20,1R2P,pago,Lento,14,14,0
+categorias,20,1R2P,pago,Muy lento,21,20,1
+categorias,20,2R1P,retiro,Rápido,38,38,0
+categorias,20,2R1P,retiro,Normal,55,55,0
+categorias,20,2R1P,retiro,Lento,28,28,0
+categorias,20,2R1P,retiro,Muy lento,34,33,1
+categorias,20,2R1P,pago,Rápido,5,5,0
+categorias,20,2R1P,pago,Normal,10,10,0
+categorias,20,2R1P,pago,Lento,14,14,0
+categorias,20,2R1P,pago,Muy lento,21,20,1
+categorias,20,4M,retiro,Rápido,38,38,0
+categorias,20,4M,retiro,Normal,55,55,0
+categorias,20,4M,retiro,Lento,28,28,0
+categorias,20,4M,retiro,Muy lento,34,33,1
+categorias,20,4M,pago,Rápido,5,5,0
+categorias,20,4M,pago,Normal,10,10,0
+categorias,20,4M,pago,Lento,14,14,0
+categorias,20,4M,pago,Muy lento,21,20,1
+categorias,20,1R3P,retiro,Rápido,38,38,0
+categorias,20,1R3P,retiro,Normal,55,55,0
+categorias,20,1R3P,retiro,Lento,28,28,0
+categorias,20,1R3P,retiro,Muy lento,34,33,1
+categorias,20,1R3P,pago,Rápido,5,5,0
+categorias,20,1R3P,pago,Normal,10,10,0
+categorias,20,1R3P,pago,Lento,14,14,0
+categorias,20,1R3P,pago,Muy lento,21,20,1
+categorias,20,2R2P,retiro,Rápido,38,38,0
+categorias,20,2R2P,retiro,Normal,55,55,0
+categorias,20,2R2P,retiro,Lento,28,28,0
+categorias,20,2R2P,retiro,Muy lento,34,33,1
+categorias,20,2R2P,pago,Rápido,5,5,0
+categorias,20,2R2P,pago,Normal,10,10,0
+categorias,20,2R2P,pago,Lento,14,14,0
+categorias,20,2R2P,pago,Muy lento,21,20,1
+categorias,20,3R1P,retiro,Rápido,38,38,0
+categorias,20,3R1P,retiro,Normal,55,55,0
+categorias,20,3R1P,retiro,Lento,28,28,0
+categorias,20,3R1P,retiro,Muy lento,34,33,1
+categorias,20,3R1P,pago,Rápido,5,5,0
+categorias,20,3R1P,pago,Normal,10,10,0
+categorias,20,3R1P,pago,Lento,14,14,0
+categorias,20,3R1P,pago,Muy lento,21,20,1
+categorias,21,3M,retiro,Rápido,33,32,1
+categorias,21,3M,retiro,Normal,49,45,4
+categorias,21,3M,retiro,Lento,19,18,1
+categorias,21,3M,retiro,Muy lento,22,22,0
+categorias,21,3M,pago,Rápido,4,4,0
+categorias,21,3M,pago,Normal,11,11,0
+categorias,21,3M,pago,Lento,16,16,0
+categorias,21,3M,pago,Muy lento,30,29,1
+categorias,21,1R2P,retiro,Rápido,33,33,0
+categorias,21,1R2P,retiro,Normal,49,49,0
+categorias,21,1R2P,retiro,Lento,19,19,0
+categorias,21,1R2P,retiro,Muy lento,22,22,0
+categorias,21,1R2P,pago,Rápido,4,4,0
+categorias,21,1R2P,pago,Normal,11,11,0
+categorias,21,1R2P,pago,Lento,16,16,0
+categorias,21,1R2P,pago,Muy lento,30,30,0
+categorias,21,2R1P,retiro,Rápido,33,33,0
+categorias,21,2R1P,retiro,Normal,49,49,0
+categorias,21,2R1P,retiro,Lento,19,19,0
+categorias,21,2R1P,retiro,Muy lento,22,22,0
+categorias,21,2R1P,pago,Rápido,4,4,0
+categorias,21,2R1P,pago,Normal,11,11,0
+categorias,21,2R1P,pago,Lento,16,15,1
+categorias,21,2R1P,pago,Muy lento,30,25,5
+categorias,21,4M,retiro,Rápido,33,32,1
+categorias,21,4M,retiro,Normal,49,49,0
+categorias,21,4M,retiro,Lento,19,19,0
+categorias,21,4M,retiro,Muy lento,22,22,0
+categorias,21,4M,pago,Rápido,4,4,0
+categorias,21,4M,pago,Normal,11,11,0
+categorias,21,4M,pago,Lento,16,16,0
+categorias,21,4M,pago,Muy lento,30,30,0
+categorias,21,1R3P,retiro,Rápido,33,33,0
+categorias,21,1R3P,retiro,Normal,49,49,0
+categorias,21,1R3P,retiro,Lento,19,19,0
+categorias,21,1R3P,retiro,Muy lento,22,22,0
+categorias,21,1R3P,pago,Rápido,4,4,0
+categorias,21,1R3P,pago,Normal,11,11,0
+categorias,21,1R3P,pago,Lento,16,16,0
+categorias,21,1R3P,pago,Muy lento,30,29,1
+categorias,21,2R2P,retiro,Rápido,33,33,0
+categorias,21,2R2P,retiro,Normal,49,49,0
+categorias,21,2R2P,retiro,Lento,19,19,0
+categorias,21,2R2P,retiro,Muy lento,22,22,0
+categorias,21,2R2P,pago,Rápido,4,4,0
+categorias,21,2R2P,pago,Normal,11,11,0
+categorias,21,2R2P,pago,Lento,16,16,0
+categorias,21,2R2P,pago,Muy lento,30,30,0
+categorias,21,3R1P,retiro,Rápido,33,33,0
+categorias,21,3R1P,retiro,Normal,49,49,0
+categorias,21,3R1P,retiro,Lento,19,19,0
+categorias,21,3R1P,retiro,Muy lento,22,22,0
+categorias,21,3R1P,pago,Rápido,4,4,0
+categorias,21,3R1P,pago,Normal,11,11,0
+categorias,21,3R1P,pago,Lento,16,15,1
+categorias,21,3R1P,pago,Muy lento,30,25,5
+categorias,22,3M,retiro,Rápido,22,21,1
+categorias,22,3M,retiro,Normal,49,48,1
+categorias,22,3M,retiro,Lento,23,23,0
+categorias,22,3M,retiro,Muy lento,34,32,2
+categorias,22,3M,pago,Rápido,6,6,0
+categorias,22,3M,pago,Normal,12,12,0
+categorias,22,3M,pago,Lento,14,14,0
+categorias,22,3M,pago,Muy lento,27,27,0
+categorias,22,1R2P,retiro,Rápido,22,21,1
+categorias,22,1R2P,retiro,Normal,49,47,2
+categorias,22,1R2P,retiro,Lento,23,23,0
+categorias,22,1R2P,retiro,Muy lento,34,32,2
+categorias,22,1R2P,pago,Rápido,6,6,0
+categorias,22,1R2P,pago,Normal,12,12,0
+categorias,22,1R2P,pago,Lento,14,14,0
+categorias,22,1R2P,pago,Muy lento,27,27,0
+categorias,22,2R1P,retiro,Rápido,22,21,1
+categorias,22,2R1P,retiro,Normal,49,47,2
+categorias,22,2R1P,retiro,Lento,23,23,0
+categorias,22,2R1P,retiro,Muy lento,34,32,2
+categorias,22,2R1P,pago,Rápido,6,6,0
+categorias,22,2R1P,pago,Normal,12,12,0
+categorias,22,2R1P,pago,Lento,14,14,0
+categorias,22,2R1P,pago,Muy lento,27,27,0
+categorias,22,4M,retiro,Rápido,22,22,0
+categorias,22,4M,retiro,Normal,49,48,1
+categorias,22,4M,retiro,Lento,23,23,0
+categorias,22,4M,retiro,Muy lento,34,33,1
+categorias,22,4M,pago,Rápido,6,6,0
+categorias,22,4M,pago,Normal,12,12,0
+categorias,22,4M,pago,Lento,14,14,0
+categorias,22,4M,pago,Muy lento,27,27,0
+categorias,22,1R3P,retiro,Rápido,22,21,1
+categorias,22,1R3P,retiro,Normal,49,47,2
+categorias,22,1R3P,retiro,Lento,23,23,0
+categorias,22,1R3P,retiro,Muy lento,34,32,2
+categorias,22,1R3P,pago,Rápido,6,6,0
+categorias,22,1R3P,pago,Normal,12,12,0
+categorias,22,1R3P,pago,Lento,14,14,0
+categorias,22,1R3P,pago,Muy lento,27,27,0
+categorias,22,2R2P,retiro,Rápido,22,21,1
+categorias,22,2R2P,retiro,Normal,49,47,2
+categorias,22,2R2P,retiro,Lento,23,23,0
+categorias,22,2R2P,retiro,Muy lento,34,32,2
+categorias,22,2R2P,pago,Rápido,6,6,0
+categorias,22,2R2P,pago,Normal,12,12,0
+categorias,22,2R2P,pago,Lento,14,14,0
+categorias,22,2R2P,pago,Muy lento,27,27,0
+categorias,22,3R1P,retiro,Rápido,22,21,1
+categorias,22,3R1P,retiro,Normal,49,48,1
+categorias,22,3R1P,retiro,Lento,23,23,0
+categorias,22,3R1P,retiro,Muy lento,34,32,2
+categorias,22,3R1P,pago,Rápido,6,6,0
+categorias,22,3R1P,pago,Normal,12,12,0
+categorias,22,3R1P,pago,Lento,14,14,0
+categorias,22,3R1P,pago,Muy lento,27,27,0
+categorias,23,3M,retiro,Rápido,31,31,0
+categorias,23,3M,retiro,Normal,70,70,0
+categorias,23,3M,retiro,Lento,21,21,0
+categorias,23,3M,retiro,Muy lento,31,31,0
+categorias,23,3M,pago,Rápido,8,8,0
+categorias,23,3M,pago,Normal,7,7,0
+categorias,23,3M,pago,Lento,16,16,0
+categorias,23,3M,pago,Muy lento,29,29,0
+categorias,23,1R2P,retiro,Rápido,31,31,0
+categorias,23,1R2P,retiro,Normal,70,70,0
+categorias,23,1R2P,retiro,Lento,21,21,0
+categorias,23,1R2P,retiro,Muy lento,31,31,0
+categorias,23,1R2P,pago,Rápido,8,8,0
+categorias,23,1R2P,pago,Normal,7,7,0
+categorias,23,1R2P,pago,Lento,16,16,0
+categorias,23,1R2P,pago,Muy lento,29,29,0
+categorias,23,2R1P,retiro,Rápido,31,31,0
+categorias,23,2R1P,retiro,Normal,70,70,0
+categorias,23,2R1P,retiro,Lento,21,21,0
+categorias,23,2R1P,retiro,Muy lento,31,31,0
+categorias,23,2R1P,pago,Rápido,8,8,0
+categorias,23,2R1P,pago,Normal,7,7,0
+categorias,23,2R1P,pago,Lento,16,16,0
+categorias,23,2R1P,pago,Muy lento,29,28,1
+categorias,23,4M,retiro,Rápido,31,31,0
+categorias,23,4M,retiro,Normal,70,70,0
+categorias,23,4M,retiro,Lento,21,21,0
+categorias,23,4M,retiro,Muy lento,31,31,0
+categorias,23,4M,pago,Rápido,8,8,0
+categorias,23,4M,pago,Normal,7,7,0
+categorias,23,4M,pago,Lento,16,16,0
+categorias,23,4M,pago,Muy lento,29,29,0
+categorias,23,1R3P,retiro,Rápido,31,31,0
+categorias,23,1R3P,retiro,Normal,70,70,0
+categorias,23,1R3P,retiro,Lento,21,21,0
+categorias,23,1R3P,retiro,Muy lento,31,31,0
+categorias,23,1R3P,pago,Rápido,8,8,0
+categorias,23,1R3P,pago,Normal,7,7,0
+categorias,23,1R3P,pago,Lento,16,16,0
+categorias,23,1R3P,pago,Muy lento,29,29,0
+categorias,23,2R2P,retiro,Rápido,31,31,0
+categorias,23,2R2P,retiro,Normal,70,70,0
+categorias,23,2R2P,retiro,Lento,21,21,0
+categorias,23,2R2P,retiro,Muy lento,31,31,0
+categorias,23,2R2P,pago,Rápido,8,8,0
+categorias,23,2R2P,pago,Normal,7,7,0
+categorias,23,2R2P,pago,Lento,16,16,0
+categorias,23,2R2P,pago,Muy lento,29,29,0
+categorias,23,3R1P,retiro,Rápido,31,31,0
+categorias,23,3R1P,retiro,Normal,70,70,0
+categorias,23,3R1P,retiro,Lento,21,21,0
+categorias,23,3R1P,retiro,Muy lento,31,31,0
+categorias,23,3R1P,pago,Rápido,8,8,0
+categorias,23,3R1P,pago,Normal,7,7,0
+categorias,23,3R1P,pago,Lento,16,16,0
+categorias,23,3R1P,pago,Muy lento,29,28,1
+categorias,24,3M,retiro,Rápido,46,46,0
+categorias,24,3M,retiro,Normal,36,36,0
+categorias,24,3M,retiro,Lento,20,20,0
+categorias,24,3M,retiro,Muy lento,26,26,0
+categorias,24,3M,pago,Rápido,6,5,1
+categorias,24,3M,pago,Normal,12,12,0
+categorias,24,3M,pago,Lento,22,22,0
+categorias,24,3M,pago,Muy lento,30,30,0
+categorias,24,1R2P,retiro,Rápido,46,46,0
+categorias,24,1R2P,retiro,Normal,36,36,0
+categorias,24,1R2P,retiro,Lento,20,20,0
+categorias,24,1R2P,retiro,Muy lento,26,26,0
+categorias,24,1R2P,pago,Rápido,6,5,1
+categorias,24,1R2P,pago,Normal,12,12,0
+categorias,24,1R2P,pago,Lento,22,22,0
+categorias,24,1R2P,pago,Muy lento,30,30,0
+categorias,24,2R1P,retiro,Rápido,46,46,0
+categorias,24,2R1P,retiro,Normal,36,36,0
+categorias,24,2R1P,retiro,Lento,20,20,0
+categorias,24,2R1P,retiro,Muy lento,26,26,0
+categorias,24,2R1P,pago,Rápido,6,5,1
+categorias,24,2R1P,pago,Normal,12,12,0
+categorias,24,2R1P,pago,Lento,22,22,0
+categorias,24,2R1P,pago,Muy lento,30,30,0
+categorias,24,4M,retiro,Rápido,46,46,0
+categorias,24,4M,retiro,Normal,36,36,0
+categorias,24,4M,retiro,Lento,20,20,0
+categorias,24,4M,retiro,Muy lento,26,26,0
+categorias,24,4M,pago,Rápido,6,5,1
+categorias,24,4M,pago,Normal,12,12,0
+categorias,24,4M,pago,Lento,22,22,0
+categorias,24,4M,pago,Muy lento,30,30,0
+categorias,24,1R3P,retiro,Rápido,46,46,0
+categorias,24,1R3P,retiro,Normal,36,36,0
+categorias,24,1R3P,retiro,Lento,20,20,0
+categorias,24,1R3P,retiro,Muy lento,26,26,0
+categorias,24,1R3P,pago,Rápido,6,5,1
+categorias,24,1R3P,pago,Normal,12,12,0
+categorias,24,1R3P,pago,Lento,22,22,0
+categorias,24,1R3P,pago,Muy lento,30,30,0
+categorias,24,2R2P,retiro,Rápido,46,46,0
+categorias,24,2R2P,retiro,Normal,36,36,0
+categorias,24,2R2P,retiro,Lento,20,20,0
+categorias,24,2R2P,retiro,Muy lento,26,26,0
+categorias,24,2R2P,pago,Rápido,6,5,1
+categorias,24,2R2P,pago,Normal,12,12,0
+categorias,24,2R2P,pago,Lento,22,22,0
+categorias,24,2R2P,pago,Muy lento,30,30,0
+categorias,24,3R1P,retiro,Rápido,46,46,0
+categorias,24,3R1P,retiro,Normal,36,36,0
+categorias,24,3R1P,retiro,Lento,20,20,0
+categorias,24,3R1P,retiro,Muy lento,26,26,0
+categorias,24,3R1P,pago,Rápido,6,5,1
+categorias,24,3R1P,pago,Normal,12,12,0
+categorias,24,3R1P,pago,Lento,22,22,0
+categorias,24,3R1P,pago,Muy lento,30,30,0
+categorias,25,3M,retiro,Rápido,40,40,0
+categorias,25,3M,retiro,Normal,59,59,0
+categorias,25,3M,retiro,Lento,24,24,0
+categorias,25,3M,retiro,Muy lento,37,37,0
+categorias,25,3M,pago,Rápido,4,4,0
+categorias,25,3M,pago,Normal,12,12,0
+categorias,25,3M,pago,Lento,15,15,0
+categorias,25,3M,pago,Muy lento,7,7,0
+categorias,25,1R2P,retiro,Rápido,40,40,0
+categorias,25,1R2P,retiro,Normal,59,59,0
+categorias,25,1R2P,retiro,Lento,24,24,0
+categorias,25,1R2P,retiro,Muy lento,37,37,0
+categorias,25,1R2P,pago,Rápido,4,4,0
+categorias,25,1R2P,pago,Normal,12,12,0
+categorias,25,1R2P,pago,Lento,15,15,0
+categorias,25,1R2P,pago,Muy lento,7,7,0
+categorias,25,2R1P,retiro,Rápido,40,40,0
+categorias,25,2R1P,retiro,Normal,59,59,0
+categorias,25,2R1P,retiro,Lento,24,24,0
+categorias,25,2R1P,retiro,Muy lento,37,37,0
+categorias,25,2R1P,pago,Rápido,4,4,0
+categorias,25,2R1P,pago,Normal,12,12,0
+categorias,25,2R1P,pago,Lento,15,15,0
+categorias,25,2R1P,pago,Muy lento,7,7,0
+categorias,25,4M,retiro,Rápido,40,40,0
+categorias,25,4M,retiro,Normal,59,59,0
+categorias,25,4M,retiro,Lento,24,24,0
+categorias,25,4M,retiro,Muy lento,37,37,0
+categorias,25,4M,pago,Rápido,4,4,0
+categorias,25,4M,pago,Normal,12,12,0
+categorias,25,4M,pago,Lento,15,15,0
+categorias,25,4M,pago,Muy lento,7,7,0
+categorias,25,1R3P,retiro,Rápido,40,40,0
+categorias,25,1R3P,retiro,Normal,59,59,0
+categorias,25,1R3P,retiro,Lento,24,24,0
+categorias,25,1R3P,retiro,Muy lento,37,37,0
+categorias,25,1R3P,pago,Rápido,4,4,0
+categorias,25,1R3P,pago,Normal,12,12,0
+categorias,25,1R3P,pago,Lento,15,15,0
+categorias,25,1R3P,pago,Muy lento,7,7,0
+categorias,25,2R2P,retiro,Rápido,40,40,0
+categorias,25,2R2P,retiro,Normal,59,59,0
+categorias,25,2R2P,retiro,Lento,24,24,0
+categorias,25,2R2P,retiro,Muy lento,37,37,0
+categorias,25,2R2P,pago,Rápido,4,4,0
+categorias,25,2R2P,pago,Normal,12,12,0
+categorias,25,2R2P,pago,Lento,15,15,0
+categorias,25,2R2P,pago,Muy lento,7,7,0
+categorias,25,3R1P,retiro,Rápido,40,40,0
+categorias,25,3R1P,retiro,Normal,59,59,0
+categorias,25,3R1P,retiro,Lento,24,24,0
+categorias,25,3R1P,retiro,Muy lento,37,37,0
+categorias,25,3R1P,pago,Rápido,4,4,0
+categorias,25,3R1P,pago,Normal,12,12,0
+categorias,25,3R1P,pago,Lento,15,15,0
+categorias,25,3R1P,pago,Muy lento,7,7,0
+categorias,26,3M,retiro,Rápido,31,31,0
+categorias,26,3M,retiro,Normal,52,51,1
+categorias,26,3M,retiro,Lento,23,23,0
+categorias,26,3M,retiro,Muy lento,33,32,1
+categorias,26,3M,pago,Rápido,7,7,0
+categorias,26,3M,pago,Normal,8,8,0
+categorias,26,3M,pago,Lento,17,16,1
+categorias,26,3M,pago,Muy lento,21,21,0
+categorias,26,1R2P,retiro,Rápido,31,30,1
+categorias,26,1R2P,retiro,Normal,52,51,1
+categorias,26,1R2P,retiro,Lento,23,23,0
+categorias,26,1R2P,retiro,Muy lento,33,32,1
+categorias,26,1R2P,pago,Rápido,7,7,0
+categorias,26,1R2P,pago,Normal,8,8,0
+categorias,26,1R2P,pago,Lento,17,16,1
+categorias,26,1R2P,pago,Muy lento,21,21,0
+categorias,26,2R1P,retiro,Rápido,31,31,0
+categorias,26,2R1P,retiro,Normal,52,52,0
+categorias,26,2R1P,retiro,Lento,23,23,0
+categorias,26,2R1P,retiro,Muy lento,33,32,1
+categorias,26,2R1P,pago,Rápido,7,7,0
+categorias,26,2R1P,pago,Normal,8,8,0
+categorias,26,2R1P,pago,Lento,17,16,1
+categorias,26,2R1P,pago,Muy lento,21,21,0
+categorias,26,4M,retiro,Rápido,31,31,0
+categorias,26,4M,retiro,Normal,52,52,0
+categorias,26,4M,retiro,Lento,23,23,0
+categorias,26,4M,retiro,Muy lento,33,32,1
+categorias,26,4M,pago,Rápido,7,7,0
+categorias,26,4M,pago,Normal,8,8,0
+categorias,26,4M,pago,Lento,17,16,1
+categorias,26,4M,pago,Muy lento,21,21,0
+categorias,26,1R3P,retiro,Rápido,31,30,1
+categorias,26,1R3P,retiro,Normal,52,51,1
+categorias,26,1R3P,retiro,Lento,23,23,0
+categorias,26,1R3P,retiro,Muy lento,33,32,1
+categorias,26,1R3P,pago,Rápido,7,7,0
+categorias,26,1R3P,pago,Normal,8,8,0
+categorias,26,1R3P,pago,Lento,17,16,1
+categorias,26,1R3P,pago,Muy lento,21,21,0
+categorias,26,2R2P,retiro,Rápido,31,31,0
+categorias,26,2R2P,retiro,Normal,52,52,0
+categorias,26,2R2P,retiro,Lento,23,23,0
+categorias,26,2R2P,retiro,Muy lento,33,32,1
+categorias,26,2R2P,pago,Rápido,7,7,0
+categorias,26,2R2P,pago,Normal,8,8,0
+categorias,26,2R2P,pago,Lento,17,16,1
+categorias,26,2R2P,pago,Muy lento,21,21,0
+categorias,26,3R1P,retiro,Rápido,31,31,0
+categorias,26,3R1P,retiro,Normal,52,51,1
+categorias,26,3R1P,retiro,Lento,23,23,0
+categorias,26,3R1P,retiro,Muy lento,33,32,1
+categorias,26,3R1P,pago,Rápido,7,7,0
+categorias,26,3R1P,pago,Normal,8,8,0
+categorias,26,3R1P,pago,Lento,17,16,1
+categorias,26,3R1P,pago,Muy lento,21,21,0
+categorias,27,3M,retiro,Rápido,27,27,0
+categorias,27,3M,retiro,Normal,49,48,1
+categorias,27,3M,retiro,Lento,19,18,1
+categorias,27,3M,retiro,Muy lento,23,23,0
+categorias,27,3M,pago,Rápido,8,8,0
+categorias,27,3M,pago,Normal,16,16,0
+categorias,27,3M,pago,Lento,17,17,0
+categorias,27,3M,pago,Muy lento,22,22,0
+categorias,27,1R2P,retiro,Rápido,27,27,0
+categorias,27,1R2P,retiro,Normal,49,48,1
+categorias,27,1R2P,retiro,Lento,19,18,1
+categorias,27,1R2P,retiro,Muy lento,23,23,0
+categorias,27,1R2P,pago,Rápido,8,8,0
+categorias,27,1R2P,pago,Normal,16,16,0
+categorias,27,1R2P,pago,Lento,17,17,0
+categorias,27,1R2P,pago,Muy lento,22,22,0
+categorias,27,2R1P,retiro,Rápido,27,27,0
+categorias,27,2R1P,retiro,Normal,49,48,1
+categorias,27,2R1P,retiro,Lento,19,18,1
+categorias,27,2R1P,retiro,Muy lento,23,23,0
+categorias,27,2R1P,pago,Rápido,8,8,0
+categorias,27,2R1P,pago,Normal,16,16,0
+categorias,27,2R1P,pago,Lento,17,17,0
+categorias,27,2R1P,pago,Muy lento,22,22,0
+categorias,27,4M,retiro,Rápido,27,27,0
+categorias,27,4M,retiro,Normal,49,48,1
+categorias,27,4M,retiro,Lento,19,18,1
+categorias,27,4M,retiro,Muy lento,23,23,0
+categorias,27,4M,pago,Rápido,8,8,0
+categorias,27,4M,pago,Normal,16,16,0
+categorias,27,4M,pago,Lento,17,17,0
+categorias,27,4M,pago,Muy lento,22,22,0
+categorias,27,1R3P,retiro,Rápido,27,27,0
+categorias,27,1R3P,retiro,Normal,49,48,1
+categorias,27,1R3P,retiro,Lento,19,18,1
+categorias,27,1R3P,retiro,Muy lento,23,23,0
+categorias,27,1R3P,pago,Rápido,8,8,0
+categorias,27,1R3P,pago,Normal,16,16,0
+categorias,27,1R3P,pago,Lento,17,17,0
+categorias,27,1R3P,pago,Muy lento,22,22,0
+categorias,27,2R2P,retiro,Rápido,27,27,0
+categorias,27,2R2P,retiro,Normal,49,48,1
+categorias,27,2R2P,retiro,Lento,19,18,1
+categorias,27,2R2P,retiro,Muy lento,23,23,0
+categorias,27,2R2P,pago,Rápido,8,8,0
+categorias,27,2R2P,pago,Normal,16,16,0
+categorias,27,2R2P,pago,Lento,17,17,0
+categorias,27,2R2P,pago,Muy lento,22,22,0
+categorias,27,3R1P,retiro,Rápido,27,27,0
+categorias,27,3R1P,retiro,Normal,49,48,1
+categorias,27,3R1P,retiro,Lento,19,18,1
+categorias,27,3R1P,retiro,Muy lento,23,23,0
+categorias,27,3R1P,pago,Rápido,8,8,0
+categorias,27,3R1P,pago,Normal,16,16,0
+categorias,27,3R1P,pago,Lento,17,17,0
+categorias,27,3R1P,pago,Muy lento,22,22,0
+categorias,28,3M,retiro,Rápido,25,25,0
+categorias,28,3M,retiro,Normal,50,50,0
+categorias,28,3M,retiro,Lento,26,26,0
+categorias,28,3M,retiro,Muy lento,19,19,0
+categorias,28,3M,pago,Rápido,6,6,0
+categorias,28,3M,pago,Normal,18,18,0
+categorias,28,3M,pago,Lento,15,15,0
+categorias,28,3M,pago,Muy lento,24,24,0
+categorias,28,1R2P,retiro,Rápido,25,25,0
+categorias,28,1R2P,retiro,Normal,50,50,0
+categorias,28,1R2P,retiro,Lento,26,26,0
+categorias,28,1R2P,retiro,Muy lento,19,19,0
+categorias,28,1R2P,pago,Rápido,6,6,0
+categorias,28,1R2P,pago,Normal,18,18,0
+categorias,28,1R2P,pago,Lento,15,15,0
+categorias,28,1R2P,pago,Muy lento,24,24,0
+categorias,28,2R1P,retiro,Rápido,25,25,0
+categorias,28,2R1P,retiro,Normal,50,50,0
+categorias,28,2R1P,retiro,Lento,26,26,0
+categorias,28,2R1P,retiro,Muy lento,19,19,0
+categorias,28,2R1P,pago,Rápido,6,6,0
+categorias,28,2R1P,pago,Normal,18,18,0
+categorias,28,2R1P,pago,Lento,15,15,0
+categorias,28,2R1P,pago,Muy lento,24,24,0
+categorias,28,4M,retiro,Rápido,25,25,0
+categorias,28,4M,retiro,Normal,50,50,0
+categorias,28,4M,retiro,Lento,26,26,0
+categorias,28,4M,retiro,Muy lento,19,19,0
+categorias,28,4M,pago,Rápido,6,6,0
+categorias,28,4M,pago,Normal,18,18,0
+categorias,28,4M,pago,Lento,15,15,0
+categorias,28,4M,pago,Muy lento,24,24,0
+categorias,28,1R3P,retiro,Rápido,25,25,0
+categorias,28,1R3P,retiro,Normal,50,50,0
+categorias,28,1R3P,retiro,Lento,26,26,0
+categorias,28,1R3P,retiro,Muy lento,19,19,0
+categorias,28,1R3P,pago,Rápido,6,6,0
+categorias,28,1R3P,pago,Normal,18,18,0
+categorias,28,1R3P,pago,Lento,15,15,0
+categorias,28,1R3P,pago,Muy lento,24,24,0
+categorias,28,2R2P,retiro,Rápido,25,25,0
+categorias,28,2R2P,retiro,Normal,50,50,0
+categorias,28,2R2P,retiro,Lento,26,26,0
+categorias,28,2R2P,retiro,Muy lento,19,19,0
+categorias,28,2R2P,pago,Rápido,6,6,0
+categorias,28,2R2P,pago,Normal,18,18,0
+categorias,28,2R2P,pago,Lento,15,15,0
+categorias,28,2R2P,pago,Muy lento,24,24,0
+categorias,28,3R1P,retiro,Rápido,25,25,0
+categorias,28,3R1P,retiro,Normal,50,50,0
+categorias,28,3R1P,retiro,Lento,26,26,0
+categorias,28,3R1P,retiro,Muy lento,19,19,0
+categorias,28,3R1P,pago,Rápido,6,6,0
+categorias,28,3R1P,pago,Normal,18,18,0
+categorias,28,3R1P,pago,Lento,15,15,0
+categorias,28,3R1P,pago,Muy lento,24,24,0
+categorias,29,3M,retiro,Rápido,31,31,0
+categorias,29,3M,retiro,Normal,56,56,0
+categorias,29,3M,retiro,Lento,34,34,0
+categorias,29,3M,retiro,Muy lento,29,29,0
+categorias,29,3M,pago,Rápido,8,8,0
+categorias,29,3M,pago,Normal,13,13,0
+categorias,29,3M,pago,Lento,16,16,0
+categorias,29,3M,pago,Muy lento,21,21,0
+categorias,29,1R2P,retiro,Rápido,31,31,0
+categorias,29,1R2P,retiro,Normal,56,56,0
+categorias,29,1R2P,retiro,Lento,34,34,0
+categorias,29,1R2P,retiro,Muy lento,29,29,0
+categorias,29,1R2P,pago,Rápido,8,8,0
+categorias,29,1R2P,pago,Normal,13,13,0
+categorias,29,1R2P,pago,Lento,16,16,0
+categorias,29,1R2P,pago,Muy lento,21,21,0
+categorias,29,2R1P,retiro,Rápido,31,31,0
+categorias,29,2R1P,retiro,Normal,56,56,0
+categorias,29,2R1P,retiro,Lento,34,34,0
+categorias,29,2R1P,retiro,Muy lento,29,29,0
+categorias,29,2R1P,pago,Rápido,8,8,0
+categorias,29,2R1P,pago,Normal,13,13,0
+categorias,29,2R1P,pago,Lento,16,16,0
+categorias,29,2R1P,pago,Muy lento,21,21,0
+categorias,29,4M,retiro,Rápido,31,31,0
+categorias,29,4M,retiro,Normal,56,56,0
+categorias,29,4M,retiro,Lento,34,34,0
+categorias,29,4M,retiro,Muy lento,29,29,0
+categorias,29,4M,pago,Rápido,8,8,0
+categorias,29,4M,pago,Normal,13,13,0
+categorias,29,4M,pago,Lento,16,16,0
+categorias,29,4M,pago,Muy lento,21,21,0
+categorias,29,1R3P,retiro,Rápido,31,31,0
+categorias,29,1R3P,retiro,Normal,56,56,0
+categorias,29,1R3P,retiro,Lento,34,34,0
+categorias,29,1R3P,retiro,Muy lento,29,29,0
+categorias,29,1R3P,pago,Rápido,8,8,0
+categorias,29,1R3P,pago,Normal,13,13,0
+categorias,29,1R3P,pago,Lento,16,16,0
+categorias,29,1R3P,pago,Muy lento,21,21,0
+categorias,29,2R2P,retiro,Rápido,31,31,0
+categorias,29,2R2P,retiro,Normal,56,56,0
+categorias,29,2R2P,retiro,Lento,34,34,0
+categorias,29,2R2P,retiro,Muy lento,29,29,0
+categorias,29,2R2P,pago,Rápido,8,8,0
+categorias,29,2R2P,pago,Normal,13,13,0
+categorias,29,2R2P,pago,Lento,16,16,0
+categorias,29,2R2P,pago,Muy lento,21,21,0
+categorias,29,3R1P,retiro,Rápido,31,31,0
+categorias,29,3R1P,retiro,Normal,56,56,0
+categorias,29,3R1P,retiro,Lento,34,34,0
+categorias,29,3R1P,retiro,Muy lento,29,29,0
+categorias,29,3R1P,pago,Rápido,8,8,0
+categorias,29,3R1P,pago,Normal,13,13,0
+categorias,29,3R1P,pago,Lento,16,16,0
+categorias,29,3R1P,pago,Muy lento,21,21,0
+categorias,30,3M,retiro,Rápido,32,30,2
+categorias,30,3M,retiro,Normal,53,51,2
+categorias,30,3M,retiro,Lento,28,28,0
+categorias,30,3M,retiro,Muy lento,29,27,2
+categorias,30,3M,pago,Rápido,3,3,0
+categorias,30,3M,pago,Normal,8,8,0
+categorias,30,3M,pago,Lento,15,15,0
+categorias,30,3M,pago,Muy lento,18,18,0
+categorias,30,1R2P,retiro,Rápido,32,31,1
+categorias,30,1R2P,retiro,Normal,53,51,2
+categorias,30,1R2P,retiro,Lento,28,28,0
+categorias,30,1R2P,retiro,Muy lento,29,28,1
+categorias,30,1R2P,pago,Rápido,3,3,0
+categorias,30,1R2P,pago,Normal,8,8,0
+categorias,30,1R2P,pago,Lento,15,15,0
+categorias,30,1R2P,pago,Muy lento,18,18,0
+categorias,30,2R1P,retiro,Rápido,32,31,1
+categorias,30,2R1P,retiro,Normal,53,51,2
+categorias,30,2R1P,retiro,Lento,28,28,0
+categorias,30,2R1P,retiro,Muy lento,29,29,0
+categorias,30,2R1P,pago,Rápido,3,3,0
+categorias,30,2R1P,pago,Normal,8,8,0
+categorias,30,2R1P,pago,Lento,15,15,0
+categorias,30,2R1P,pago,Muy lento,18,18,0
+categorias,30,4M,retiro,Rápido,32,30,2
+categorias,30,4M,retiro,Normal,53,51,2
+categorias,30,4M,retiro,Lento,28,28,0
+categorias,30,4M,retiro,Muy lento,29,28,1
+categorias,30,4M,pago,Rápido,3,3,0
+categorias,30,4M,pago,Normal,8,8,0
+categorias,30,4M,pago,Lento,15,15,0
+categorias,30,4M,pago,Muy lento,18,18,0
+categorias,30,1R3P,retiro,Rápido,32,31,1
+categorias,30,1R3P,retiro,Normal,53,51,2
+categorias,30,1R3P,retiro,Lento,28,28,0
+categorias,30,1R3P,retiro,Muy lento,29,28,1
+categorias,30,1R3P,pago,Rápido,3,3,0
+categorias,30,1R3P,pago,Normal,8,8,0
+categorias,30,1R3P,pago,Lento,15,15,0
+categorias,30,1R3P,pago,Muy lento,18,18,0
+categorias,30,2R2P,retiro,Rápido,32,31,1
+categorias,30,2R2P,retiro,Normal,53,51,2
+categorias,30,2R2P,retiro,Lento,28,28,0
+categorias,30,2R2P,retiro,Muy lento,29,29,0
+categorias,30,2R2P,pago,Rápido,3,3,0
+categorias,30,2R2P,pago,Normal,8,8,0
+categorias,30,2R2P,pago,Lento,15,15,0
+categorias,30,2R2P,pago,Muy lento,18,18,0
+categorias,30,3R1P,retiro,Rápido,32,31,1
+categorias,30,3R1P,retiro,Normal,53,51,2
+categorias,30,3R1P,retiro,Lento,28,28,0
+categorias,30,3R1P,retiro,Muy lento,29,28,1
+categorias,30,3R1P,pago,Rápido,3,3,0
+categorias,30,3R1P,pago,Normal,8,8,0
+categorias,30,3R1P,pago,Lento,15,15,0
+categorias,30,3R1P,pago,Muy lento,18,18,0
+mm1,1,3M,retiro,Rápido,42,42,0
+mm1,1,3M,retiro,Normal,68,68,0
+mm1,1,3M,retiro,Lento,17,17,0
+mm1,1,3M,retiro,Muy lento,23,23,0
+mm1,1,3M,pago,Rápido,3,3,0
+mm1,1,3M,pago,Normal,16,16,0
+mm1,1,3M,pago,Lento,14,14,0
+mm1,1,3M,pago,Muy lento,17,17,0
+mm1,1,1R2P,retiro,Rápido,42,42,0
+mm1,1,1R2P,retiro,Normal,68,68,0
+mm1,1,1R2P,retiro,Lento,17,17,0
+mm1,1,1R2P,retiro,Muy lento,23,23,0
+mm1,1,1R2P,pago,Rápido,3,3,0
+mm1,1,1R2P,pago,Normal,16,16,0
+mm1,1,1R2P,pago,Lento,14,14,0
+mm1,1,1R2P,pago,Muy lento,17,17,0
+mm1,1,2R1P,retiro,Rápido,42,42,0
+mm1,1,2R1P,retiro,Normal,68,68,0
+mm1,1,2R1P,retiro,Lento,17,17,0
+mm1,1,2R1P,retiro,Muy lento,23,23,0
+mm1,1,2R1P,pago,Rápido,3,3,0
+mm1,1,2R1P,pago,Normal,16,16,0
+mm1,1,2R1P,pago,Lento,14,14,0
+mm1,1,2R1P,pago,Muy lento,17,17,0
+mm1,1,4M,retiro,Rápido,42,42,0
+mm1,1,4M,retiro,Normal,68,68,0
+mm1,1,4M,retiro,Lento,17,17,0
+mm1,1,4M,retiro,Muy lento,23,23,0
+mm1,1,4M,pago,Rápido,3,3,0
+mm1,1,4M,pago,Normal,16,16,0
+mm1,1,4M,pago,Lento,14,14,0
+mm1,1,4M,pago,Muy lento,17,17,0
+mm1,1,1R3P,retiro,Rápido,42,42,0
+mm1,1,1R3P,retiro,Normal,68,68,0
+mm1,1,1R3P,retiro,Lento,17,17,0
+mm1,1,1R3P,retiro,Muy lento,23,23,0
+mm1,1,1R3P,pago,Rápido,3,3,0
+mm1,1,1R3P,pago,Normal,16,16,0
+mm1,1,1R3P,pago,Lento,14,14,0
+mm1,1,1R3P,pago,Muy lento,17,17,0
+mm1,1,2R2P,retiro,Rápido,42,42,0
+mm1,1,2R2P,retiro,Normal,68,68,0
+mm1,1,2R2P,retiro,Lento,17,17,0
+mm1,1,2R2P,retiro,Muy lento,23,23,0
+mm1,1,2R2P,pago,Rápido,3,3,0
+mm1,1,2R2P,pago,Normal,16,16,0
+mm1,1,2R2P,pago,Lento,14,14,0
+mm1,1,2R2P,pago,Muy lento,17,17,0
+mm1,1,3R1P,retiro,Rápido,42,42,0
+mm1,1,3R1P,retiro,Normal,68,68,0
+mm1,1,3R1P,retiro,Lento,17,17,0
+mm1,1,3R1P,retiro,Muy lento,23,23,0
+mm1,1,3R1P,pago,Rápido,3,3,0
+mm1,1,3R1P,pago,Normal,16,16,0
+mm1,1,3R1P,pago,Lento,14,14,0
+mm1,1,3R1P,pago,Muy lento,17,17,0
+mm1,2,3M,retiro,Rápido,25,25,0
+mm1,2,3M,retiro,Normal,45,45,0
+mm1,2,3M,retiro,Lento,23,23,0
+mm1,2,3M,retiro,Muy lento,20,20,0
+mm1,2,3M,pago,Rápido,4,4,0
+mm1,2,3M,pago,Normal,8,8,0
+mm1,2,3M,pago,Lento,18,17,1
+mm1,2,3M,pago,Muy lento,23,23,0
+mm1,2,1R2P,retiro,Rápido,25,25,0
+mm1,2,1R2P,retiro,Normal,45,45,0
+mm1,2,1R2P,retiro,Lento,23,23,0
+mm1,2,1R2P,retiro,Muy lento,20,20,0
+mm1,2,1R2P,pago,Rápido,4,4,0
+mm1,2,1R2P,pago,Normal,8,8,0
+mm1,2,1R2P,pago,Lento,18,16,2
+mm1,2,1R2P,pago,Muy lento,23,23,0
+mm1,2,2R1P,retiro,Rápido,25,25,0
+mm1,2,2R1P,retiro,Normal,45,45,0
+mm1,2,2R1P,retiro,Lento,23,23,0
+mm1,2,2R1P,retiro,Muy lento,20,20,0
+mm1,2,2R1P,pago,Rápido,4,4,0
+mm1,2,2R1P,pago,Normal,8,8,0
+mm1,2,2R1P,pago,Lento,18,15,3
+mm1,2,2R1P,pago,Muy lento,23,23,0
+mm1,2,4M,retiro,Rápido,25,25,0
+mm1,2,4M,retiro,Normal,45,45,0
+mm1,2,4M,retiro,Lento,23,23,0
+mm1,2,4M,retiro,Muy lento,20,20,0
+mm1,2,4M,pago,Rápido,4,4,0
+mm1,2,4M,pago,Normal,8,8,0
+mm1,2,4M,pago,Lento,18,17,1
+mm1,2,4M,pago,Muy lento,23,23,0
+mm1,2,1R3P,retiro,Rápido,25,25,0
+mm1,2,1R3P,retiro,Normal,45,45,0
+mm1,2,1R3P,retiro,Lento,23,23,0
+mm1,2,1R3P,retiro,Muy lento,20,20,0
+mm1,2,1R3P,pago,Rápido,4,4,0
+mm1,2,1R3P,pago,Normal,8,8,0
+mm1,2,1R3P,pago,Lento,18,16,2
+mm1,2,1R3P,pago,Muy lento,23,23,0
+mm1,2,2R2P,retiro,Rápido,25,25,0
+mm1,2,2R2P,retiro,Normal,45,45,0
+mm1,2,2R2P,retiro,Lento,23,23,0
+mm1,2,2R2P,retiro,Muy lento,20,20,0
+mm1,2,2R2P,pago,Rápido,4,4,0
+mm1,2,2R2P,pago,Normal,8,8,0
+mm1,2,2R2P,pago,Lento,18,16,2
+mm1,2,2R2P,pago,Muy lento,23,23,0
+mm1,2,3R1P,retiro,Rápido,25,25,0
+mm1,2,3R1P,retiro,Normal,45,45,0
+mm1,2,3R1P,retiro,Lento,23,23,0
+mm1,2,3R1P,retiro,Muy lento,20,20,0
+mm1,2,3R1P,pago,Rápido,4,4,0
+mm1,2,3R1P,pago,Normal,8,8,0
+mm1,2,3R1P,pago,Lento,18,15,3
+mm1,2,3R1P,pago,Muy lento,23,23,0
+mm1,3,3M,retiro,Rápido,33,31,2
+mm1,3,3M,retiro,Normal,62,59,3
+mm1,3,3M,retiro,Lento,19,18,1
+mm1,3,3M,retiro,Muy lento,21,21,0
+mm1,3,3M,pago,Rápido,10,10,0
+mm1,3,3M,pago,Normal,15,15,0
+mm1,3,3M,pago,Lento,17,17,0
+mm1,3,3M,pago,Muy lento,24,22,2
+mm1,3,1R2P,retiro,Rápido,33,31,2
+mm1,3,1R2P,retiro,Normal,62,59,3
+mm1,3,1R2P,retiro,Lento,19,19,0
+mm1,3,1R2P,retiro,Muy lento,21,21,0
+mm1,3,1R2P,pago,Rápido,10,10,0
+mm1,3,1R2P,pago,Normal,15,15,0
+mm1,3,1R2P,pago,Lento,17,17,0
+mm1,3,1R2P,pago,Muy lento,24,24,0
+mm1,3,2R1P,retiro,Rápido,33,32,1
+mm1,3,2R1P,retiro,Normal,62,59,3
+mm1,3,2R1P,retiro,Lento,19,19,0
+mm1,3,2R1P,retiro,Muy lento,21,21,0
+mm1,3,2R1P,pago,Rápido,10,10,0
+mm1,3,2R1P,pago,Normal,15,15,0
+mm1,3,2R1P,pago,Lento,17,17,0
+mm1,3,2R1P,pago,Muy lento,24,24,0
+mm1,3,4M,retiro,Rápido,33,33,0
+mm1,3,4M,retiro,Normal,62,61,1
+mm1,3,4M,retiro,Lento,19,19,0
+mm1,3,4M,retiro,Muy lento,21,21,0
+mm1,3,4M,pago,Rápido,10,10,0
+mm1,3,4M,pago,Normal,15,15,0
+mm1,3,4M,pago,Lento,17,17,0
+mm1,3,4M,pago,Muy lento,24,24,0
+mm1,3,1R3P,retiro,Rápido,33,31,2
+mm1,3,1R3P,retiro,Normal,62,59,3
+mm1,3,1R3P,retiro,Lento,19,19,0
+mm1,3,1R3P,retiro,Muy lento,21,21,0
+mm1,3,1R3P,pago,Rápido,10,10,0
+mm1,3,1R3P,pago,Normal,15,15,0
+mm1,3,1R3P,pago,Lento,17,17,0
+mm1,3,1R3P,pago,Muy lento,24,24,0
+mm1,3,2R2P,retiro,Rápido,33,32,1
+mm1,3,2R2P,retiro,Normal,62,59,3
+mm1,3,2R2P,retiro,Lento,19,19,0
+mm1,3,2R2P,retiro,Muy lento,21,21,0
+mm1,3,2R2P,pago,Rápido,10,10,0
+mm1,3,2R2P,pago,Normal,15,15,0
+mm1,3,2R2P,pago,Lento,17,17,0
+mm1,3,2R2P,pago,Muy lento,24,24,0
+mm1,3,3R1P,retiro,Rápido,33,33,0
+mm1,3,3R1P,retiro,Normal,62,61,1
+mm1,3,3R1P,retiro,Lento,19,19,0
+mm1,3,3R1P,retiro,Muy lento,21,21,0
+mm1,3,3R1P,pago,Rápido,10,10,0
+mm1,3,3R1P,pago,Normal,15,15,0
+mm1,3,3R1P,pago,Lento,17,17,0
+mm1,3,3R1P,pago,Muy lento,24,24,0
+mm1,4,3M,retiro,Rápido,35,35,0
+mm1,4,3M,retiro,Normal,60,60,0
+mm1,4,3M,retiro,Lento,25,25,0
+mm1,4,3M,retiro,Muy lento,31,31,0
+mm1,4,3M,pago,Rápido,5,5,0
+mm1,4,3M,pago,Normal,14,14,0
+mm1,4,3M,pago,Lento,20,20,0
+mm1,4,3M,pago,Muy lento,25,25,0
+mm1,4,1R2P,retiro,Rápido,35,35,0
+mm1,4,1R2P,retiro,Normal,60,60,0
+mm1,4,1R2P,retiro,Lento,25,25,0
+mm1,4,1R2P,retiro,Muy lento,31,31,0
+mm1,4,1R2P,pago,Rápido,5,5,0
+mm1,4,1R2P,pago,Normal,14,14,0
+mm1,4,1R2P,pago,Lento,20,20,0
+mm1,4,1R2P,pago,Muy lento,25,25,0
+mm1,4,2R1P,retiro,Rápido,35,35,0
+mm1,4,2R1P,retiro,Normal,60,60,0
+mm1,4,2R1P,retiro,Lento,25,25,0
+mm1,4,2R1P,retiro,Muy lento,31,31,0
+mm1,4,2R1P,pago,Rápido,5,4,1
+mm1,4,2R1P,pago,Normal,14,14,0
+mm1,4,2R1P,pago,Lento,20,19,1
+mm1,4,2R1P,pago,Muy lento,25,25,0
+mm1,4,4M,retiro,Rápido,35,35,0
+mm1,4,4M,retiro,Normal,60,60,0
+mm1,4,4M,retiro,Lento,25,25,0
+mm1,4,4M,retiro,Muy lento,31,31,0
+mm1,4,4M,pago,Rápido,5,5,0
+mm1,4,4M,pago,Normal,14,14,0
+mm1,4,4M,pago,Lento,20,20,0
+mm1,4,4M,pago,Muy lento,25,25,0
+mm1,4,1R3P,retiro,Rápido,35,35,0
+mm1,4,1R3P,retiro,Normal,60,60,0
+mm1,4,1R3P,retiro,Lento,25,25,0
+mm1,4,1R3P,retiro,Muy lento,31,31,0
+mm1,4,1R3P,pago,Rápido,5,5,0
+mm1,4,1R3P,pago,Normal,14,14,0
+mm1,4,1R3P,pago,Lento,20,20,0
+mm1,4,1R3P,pago,Muy lento,25,25,0
+mm1,4,2R2P,retiro,Rápido,35,35,0
+mm1,4,2R2P,retiro,Normal,60,60,0
+mm1,4,2R2P,retiro,Lento,25,25,0
+mm1,4,2R2P,retiro,Muy lento,31,31,0
+mm1,4,2R2P,pago,Rápido,5,5,0
+mm1,4,2R2P,pago,Normal,14,14,0
+mm1,4,2R2P,pago,Lento,20,20,0
+mm1,4,2R2P,pago,Muy lento,25,25,0
+mm1,4,3R1P,retiro,Rápido,35,35,0
+mm1,4,3R1P,retiro,Normal,60,60,0
+mm1,4,3R1P,retiro,Lento,25,25,0
+mm1,4,3R1P,retiro,Muy lento,31,31,0
+mm1,4,3R1P,pago,Rápido,5,4,1
+mm1,4,3R1P,pago,Normal,14,14,0
+mm1,4,3R1P,pago,Lento,20,19,1
+mm1,4,3R1P,pago,Muy lento,25,25,0
+mm1,5,3M,retiro,Rápido,29,28,1
+mm1,5,3M,retiro,Normal,67,66,1
+mm1,5,3M,retiro,Lento,27,27,0
+mm1,5,3M,retiro,Muy lento,37,37,0
+mm1,5,3M,pago,Rápido,5,5,0
+mm1,5,3M,pago,Normal,14,14,0
+mm1,5,3M,pago,Lento,23,23,0
+mm1,5,3M,pago,Muy lento,23,23,0
+mm1,5,1R2P,retiro,Rápido,29,25,4
+mm1,5,1R2P,retiro,Normal,67,62,5
+mm1,5,1R2P,retiro,Lento,27,26,1
+mm1,5,1R2P,retiro,Muy lento,37,34,3
+mm1,5,1R2P,pago,Rápido,5,5,0
+mm1,5,1R2P,pago,Normal,14,14,0
+mm1,5,1R2P,pago,Lento,23,23,0
+mm1,5,1R2P,pago,Muy lento,23,23,0
+mm1,5,2R1P,retiro,Rápido,29,29,0
+mm1,5,2R1P,retiro,Normal,67,66,1
+mm1,5,2R1P,retiro,Lento,27,27,0
+mm1,5,2R1P,retiro,Muy lento,37,37,0
+mm1,5,2R1P,pago,Rápido,5,5,0
+mm1,5,2R1P,pago,Normal,14,14,0
+mm1,5,2R1P,pago,Lento,23,23,0
+mm1,5,2R1P,pago,Muy lento,23,23,0
+mm1,5,4M,retiro,Rápido,29,28,1
+mm1,5,4M,retiro,Normal,67,66,1
+mm1,5,4M,retiro,Lento,27,27,0
+mm1,5,4M,retiro,Muy lento,37,37,0
+mm1,5,4M,pago,Rápido,5,5,0
+mm1,5,4M,pago,Normal,14,14,0
+mm1,5,4M,pago,Lento,23,23,0
+mm1,5,4M,pago,Muy lento,23,23,0
+mm1,5,1R3P,retiro,Rápido,29,25,4
+mm1,5,1R3P,retiro,Normal,67,62,5
+mm1,5,1R3P,retiro,Lento,27,26,1
+mm1,5,1R3P,retiro,Muy lento,37,34,3
+mm1,5,1R3P,pago,Rápido,5,5,0
+mm1,5,1R3P,pago,Normal,14,14,0
+mm1,5,1R3P,pago,Lento,23,23,0
+mm1,5,1R3P,pago,Muy lento,23,23,0
+mm1,5,2R2P,retiro,Rápido,29,29,0
+mm1,5,2R2P,retiro,Normal,67,66,1
+mm1,5,2R2P,retiro,Lento,27,27,0
+mm1,5,2R2P,retiro,Muy lento,37,37,0
+mm1,5,2R2P,pago,Rápido,5,5,0
+mm1,5,2R2P,pago,Normal,14,14,0
+mm1,5,2R2P,pago,Lento,23,23,0
+mm1,5,2R2P,pago,Muy lento,23,23,0
+mm1,5,3R1P,retiro,Rápido,29,29,0
+mm1,5,3R1P,retiro,Normal,67,66,1
+mm1,5,3R1P,retiro,Lento,27,27,0
+mm1,5,3R1P,retiro,Muy lento,37,37,0
+mm1,5,3R1P,pago,Rápido,5,5,0
+mm1,5,3R1P,pago,Normal,14,14,0
+mm1,5,3R1P,pago,Lento,23,23,0
+mm1,5,3R1P,pago,Muy lento,23,23,0
+mm1,6,3M,retiro,Rápido,27,27,0
+mm1,6,3M,retiro,Normal,50,50,0
+mm1,6,3M,retiro,Lento,29,29,0
+mm1,6,3M,retiro,Muy lento,21,21,0
+mm1,6,3M,pago,Rápido,6,6,0
+mm1,6,3M,pago,Normal,11,11,0
+mm1,6,3M,pago,Lento,29,29,0
+mm1,6,3M,pago,Muy lento,16,15,1
+mm1,6,1R2P,retiro,Rápido,27,27,0
+mm1,6,1R2P,retiro,Normal,50,50,0
+mm1,6,1R2P,retiro,Lento,29,29,0
+mm1,6,1R2P,retiro,Muy lento,21,21,0
+mm1,6,1R2P,pago,Rápido,6,6,0
+mm1,6,1R2P,pago,Normal,11,11,0
+mm1,6,1R2P,pago,Lento,29,29,0
+mm1,6,1R2P,pago,Muy lento,16,15,1
+mm1,6,2R1P,retiro,Rápido,27,27,0
+mm1,6,2R1P,retiro,Normal,50,50,0
+mm1,6,2R1P,retiro,Lento,29,29,0
+mm1,6,2R1P,retiro,Muy lento,21,21,0
+mm1,6,2R1P,pago,Rápido,6,6,0
+mm1,6,2R1P,pago,Normal,11,11,0
+mm1,6,2R1P,pago,Lento,29,29,0
+mm1,6,2R1P,pago,Muy lento,16,15,1
+mm1,6,4M,retiro,Rápido,27,27,0
+mm1,6,4M,retiro,Normal,50,50,0
+mm1,6,4M,retiro,Lento,29,29,0
+mm1,6,4M,retiro,Muy lento,21,21,0
+mm1,6,4M,pago,Rápido,6,6,0
+mm1,6,4M,pago,Normal,11,11,0
+mm1,6,4M,pago,Lento,29,29,0
+mm1,6,4M,pago,Muy lento,16,15,1
+mm1,6,1R3P,retiro,Rápido,27,27,0
+mm1,6,1R3P,retiro,Normal,50,50,0
+mm1,6,1R3P,retiro,Lento,29,29,0
+mm1,6,1R3P,retiro,Muy lento,21,21,0
+mm1,6,1R3P,pago,Rápido,6,6,0
+mm1,6,1R3P,pago,Normal,11,11,0
+mm1,6,1R3P,pago,Lento,29,29,0
+mm1,6,1R3P,pago,Muy lento,16,15,1
+mm1,6,2R2P,retiro,Rápido,27,27,0
+mm1,6,2R2P,retiro,Normal,50,50,0
+mm1,6,2R2P,retiro,Lento,29,29,0
+mm1,6,2R2P,retiro,Muy lento,21,21,0
+mm1,6,2R2P,pago,Rápido,6,6,0
+mm1,6,2R2P,pago,Normal,11,11,0
+mm1,6,2R2P,pago,Lento,29,29,0
+mm1,6,2R2P,pago,Muy lento,16,15,1
+mm1,6,3R1P,retiro,Rápido,27,27,0
+mm1,6,3R1P,retiro,Normal,50,50,0
+mm1,6,3R1P,retiro,Lento,29,29,0
+mm1,6,3R1P,retiro,Muy lento,21,21,0
+mm1,6,3R1P,pago,Rápido,6,6,0
+mm1,6,3R1P,pago,Normal,11,11,0
+mm1,6,3R1P,pago,Lento,29,29,0
+mm1,6,3R1P,pago,Muy lento,16,15,1
+mm1,7,3M,retiro,Rápido,30,30,0
+mm1,7,3M,retiro,Normal,54,53,1
+mm1,7,3M,retiro,Lento,26,26,0
+mm1,7,3M,retiro,Muy lento,32,32,0
+mm1,7,3M,pago,Rápido,9,8,1
+mm1,7,3M,pago,Normal,7,7,0
+mm1,7,3M,pago,Lento,21,20,1
+mm1,7,3M,pago,Muy lento,16,16,0
+mm1,7,1R2P,retiro,Rápido,30,30,0
+mm1,7,1R2P,retiro,Normal,54,53,1
+mm1,7,1R2P,retiro,Lento,26,26,0
+mm1,7,1R2P,retiro,Muy lento,32,32,0
+mm1,7,1R2P,pago,Rápido,9,8,1
+mm1,7,1R2P,pago,Normal,7,7,0
+mm1,7,1R2P,pago,Lento,21,20,1
+mm1,7,1R2P,pago,Muy lento,16,16,0
+mm1,7,2R1P,retiro,Rápido,30,30,0
+mm1,7,2R1P,retiro,Normal,54,53,1
+mm1,7,2R1P,retiro,Lento,26,26,0
+mm1,7,2R1P,retiro,Muy lento,32,32,0
+mm1,7,2R1P,pago,Rápido,9,8,1
+mm1,7,2R1P,pago,Normal,7,7,0
+mm1,7,2R1P,pago,Lento,21,20,1
+mm1,7,2R1P,pago,Muy lento,16,16,0
+mm1,7,4M,retiro,Rápido,30,30,0
+mm1,7,4M,retiro,Normal,54,53,1
+mm1,7,4M,retiro,Lento,26,26,0
+mm1,7,4M,retiro,Muy lento,32,32,0
+mm1,7,4M,pago,Rápido,9,8,1
+mm1,7,4M,pago,Normal,7,7,0
+mm1,7,4M,pago,Lento,21,20,1
+mm1,7,4M,pago,Muy lento,16,16,0
+mm1,7,1R3P,retiro,Rápido,30,30,0
+mm1,7,1R3P,retiro,Normal,54,53,1
+mm1,7,1R3P,retiro,Lento,26,26,0
+mm1,7,1R3P,retiro,Muy lento,32,32,0
+mm1,7,1R3P,pago,Rápido,9,8,1
+mm1,7,1R3P,pago,Normal,7,7,0
+mm1,7,1R3P,pago,Lento,21,21,0
+mm1,7,1R3P,pago,Muy lento,16,16,0
+mm1,7,2R2P,retiro,Rápido,30,30,0
+mm1,7,2R2P,retiro,Normal,54,53,1
+mm1,7,2R2P,retiro,Lento,26,26,0
+mm1,7,2R2P,retiro,Muy lento,32,32,0
+mm1,7,2R2P,pago,Rápido,9,8,1
+mm1,7,2R2P,pago,Normal,7,7,0
+mm1,7,2R2P,pago,Lento,21,20,1
+mm1,7,2R2P,pago,Muy lento,16,16,0
+mm1,7,3R1P,retiro,Rápido,30,30,0
+mm1,7,3R1P,retiro,Normal,54,53,1
+mm1,7,3R1P,retiro,Lento,26,26,0
+mm1,7,3R1P,retiro,Muy lento,32,32,0
+mm1,7,3R1P,pago,Rápido,9,8,1
+mm1,7,3R1P,pago,Normal,7,7,0
+mm1,7,3R1P,pago,Lento,21,20,1
+mm1,7,3R1P,pago,Muy lento,16,16,0
+mm1,8,3M,retiro,Rápido,30,30,0
+mm1,8,3M,retiro,Normal,57,57,0
+mm1,8,3M,retiro,Lento,22,21,1
+mm1,8,3M,retiro,Muy lento,34,34,0
+mm1,8,3M,pago,Rápido,5,5,0
+mm1,8,3M,pago,Normal,7,6,1
+mm1,8,3M,pago,Lento,18,18,0
+mm1,8,3M,pago,Muy lento,29,29,0
+mm1,8,1R2P,retiro,Rápido,30,30,0
+mm1,8,1R2P,retiro,Normal,57,56,1
+mm1,8,1R2P,retiro,Lento,22,22,0
+mm1,8,1R2P,retiro,Muy lento,34,33,1
+mm1,8,1R2P,pago,Rápido,5,5,0
+mm1,8,1R2P,pago,Normal,7,6,1
+mm1,8,1R2P,pago,Lento,18,18,0
+mm1,8,1R2P,pago,Muy lento,29,29,0
+mm1,8,2R1P,retiro,Rápido,30,30,0
+mm1,8,2R1P,retiro,Normal,57,57,0
+mm1,8,2R1P,retiro,Lento,22,22,0
+mm1,8,2R1P,retiro,Muy lento,34,34,0
+mm1,8,2R1P,pago,Rápido,5,5,0
+mm1,8,2R1P,pago,Normal,7,6,1
+mm1,8,2R1P,pago,Lento,18,18,0
+mm1,8,2R1P,pago,Muy lento,29,29,0
+mm1,8,4M,retiro,Rápido,30,30,0
+mm1,8,4M,retiro,Normal,57,57,0
+mm1,8,4M,retiro,Lento,22,21,1
+mm1,8,4M,retiro,Muy lento,34,33,1
+mm1,8,4M,pago,Rápido,5,5,0
+mm1,8,4M,pago,Normal,7,6,1
+mm1,8,4M,pago,Lento,18,18,0
+mm1,8,4M,pago,Muy lento,29,29,0
+mm1,8,1R3P,retiro,Rápido,30,30,0
+mm1,8,1R3P,retiro,Normal,57,56,1
+mm1,8,1R3P,retiro,Lento,22,22,0
+mm1,8,1R3P,retiro,Muy lento,34,33,1
+mm1,8,1R3P,pago,Rápido,5,5,0
+mm1,8,1R3P,pago,Normal,7,6,1
+mm1,8,1R3P,pago,Lento,18,18,0
+mm1,8,1R3P,pago,Muy lento,29,29,0
+mm1,8,2R2P,retiro,Rápido,30,30,0
+mm1,8,2R2P,retiro,Normal,57,57,0
+mm1,8,2R2P,retiro,Lento,22,22,0
+mm1,8,2R2P,retiro,Muy lento,34,34,0
+mm1,8,2R2P,pago,Rápido,5,5,0
+mm1,8,2R2P,pago,Normal,7,6,1
+mm1,8,2R2P,pago,Lento,18,18,0
+mm1,8,2R2P,pago,Muy lento,29,29,0
+mm1,8,3R1P,retiro,Rápido,30,30,0
+mm1,8,3R1P,retiro,Normal,57,57,0
+mm1,8,3R1P,retiro,Lento,22,22,0
+mm1,8,3R1P,retiro,Muy lento,34,34,0
+mm1,8,3R1P,pago,Rápido,5,5,0
+mm1,8,3R1P,pago,Normal,7,6,1
+mm1,8,3R1P,pago,Lento,18,18,0
+mm1,8,3R1P,pago,Muy lento,29,29,0
+mm1,9,3M,retiro,Rápido,34,32,2
+mm1,9,3M,retiro,Normal,51,47,4
+mm1,9,3M,retiro,Lento,25,25,0
+mm1,9,3M,retiro,Muy lento,35,35,0
+mm1,9,3M,pago,Rápido,6,6,0
+mm1,9,3M,pago,Normal,15,15,0
+mm1,9,3M,pago,Lento,22,22,0
+mm1,9,3M,pago,Muy lento,19,19,0
+mm1,9,1R2P,retiro,Rápido,34,32,2
+mm1,9,1R2P,retiro,Normal,51,47,4
+mm1,9,1R2P,retiro,Lento,25,25,0
+mm1,9,1R2P,retiro,Muy lento,35,35,0
+mm1,9,1R2P,pago,Rápido,6,6,0
+mm1,9,1R2P,pago,Normal,15,15,0
+mm1,9,1R2P,pago,Lento,22,21,1
+mm1,9,1R2P,pago,Muy lento,19,18,1
+mm1,9,2R1P,retiro,Rápido,34,33,1
+mm1,9,2R1P,retiro,Normal,51,48,3
+mm1,9,2R1P,retiro,Lento,25,25,0
+mm1,9,2R1P,retiro,Muy lento,35,35,0
+mm1,9,2R1P,pago,Rápido,6,5,1
+mm1,9,2R1P,pago,Normal,15,14,1
+mm1,9,2R1P,pago,Lento,22,20,2
+mm1,9,2R1P,pago,Muy lento,19,15,4
+mm1,9,4M,retiro,Rápido,34,33,1
+mm1,9,4M,retiro,Normal,51,48,3
+mm1,9,4M,retiro,Lento,25,25,0
+mm1,9,4M,retiro,Muy lento,35,35,0
+mm1,9,4M,pago,Rápido,6,6,0
+mm1,9,4M,pago,Normal,15,15,0
+mm1,9,4M,pago,Lento,22,22,0
+mm1,9,4M,pago,Muy lento,19,19,0
+mm1,9,1R3P,retiro,Rápido,34,32,2
+mm1,9,1R3P,retiro,Normal,51,47,4
+mm1,9,1R3P,retiro,Lento,25,25,0
+mm1,9,1R3P,retiro,Muy lento,35,35,0
+mm1,9,1R3P,pago,Rápido,6,6,0
+mm1,9,1R3P,pago,Normal,15,15,0
+mm1,9,1R3P,pago,Lento,22,21,1
+mm1,9,1R3P,pago,Muy lento,19,19,0
+mm1,9,2R2P,retiro,Rápido,34,33,1
+mm1,9,2R2P,retiro,Normal,51,48,3
+mm1,9,2R2P,retiro,Lento,25,25,0
+mm1,9,2R2P,retiro,Muy lento,35,35,0
+mm1,9,2R2P,pago,Rápido,6,6,0
+mm1,9,2R2P,pago,Normal,15,15,0
+mm1,9,2R2P,pago,Lento,22,21,1
+mm1,9,2R2P,pago,Muy lento,19,18,1
+mm1,9,3R1P,retiro,Rápido,34,32,2
+mm1,9,3R1P,retiro,Normal,51,47,4
+mm1,9,3R1P,retiro,Lento,25,25,0
+mm1,9,3R1P,retiro,Muy lento,35,35,0
+mm1,9,3R1P,pago,Rápido,6,5,1
+mm1,9,3R1P,pago,Normal,15,14,1
+mm1,9,3R1P,pago,Lento,22,20,2
+mm1,9,3R1P,pago,Muy lento,19,15,4
+mm1,10,3M,retiro,Rápido,28,28,0
+mm1,10,3M,retiro,Normal,62,61,1
+mm1,10,3M,retiro,Lento,20,20,0
+mm1,10,3M,retiro,Muy lento,34,34,0
+mm1,10,3M,pago,Rápido,8,8,0
+mm1,10,3M,pago,Normal,10,10,0
+mm1,10,3M,pago,Lento,19,18,1
+mm1,10,3M,pago,Muy lento,30,30,0
+mm1,10,1R2P,retiro,Rápido,28,28,0
+mm1,10,1R2P,retiro,Normal,62,61,1
+mm1,10,1R2P,retiro,Lento,20,20,0
+mm1,10,1R2P,retiro,Muy lento,34,34,0
+mm1,10,1R2P,pago,Rápido,8,8,0
+mm1,10,1R2P,pago,Normal,10,10,0
+mm1,10,1R2P,pago,Lento,19,18,1
+mm1,10,1R2P,pago,Muy lento,30,30,0
+mm1,10,2R1P,retiro,Rápido,28,28,0
+mm1,10,2R1P,retiro,Normal,62,61,1
+mm1,10,2R1P,retiro,Lento,20,20,0
+mm1,10,2R1P,retiro,Muy lento,34,34,0
+mm1,10,2R1P,pago,Rápido,8,8,0
+mm1,10,2R1P,pago,Normal,10,10,0
+mm1,10,2R1P,pago,Lento,19,18,1
+mm1,10,2R1P,pago,Muy lento,30,30,0
+mm1,10,4M,retiro,Rápido,28,28,0
+mm1,10,4M,retiro,Normal,62,61,1
+mm1,10,4M,retiro,Lento,20,20,0
+mm1,10,4M,retiro,Muy lento,34,34,0
+mm1,10,4M,pago,Rápido,8,8,0
+mm1,10,4M,pago,Normal,10,10,0
+mm1,10,4M,pago,Lento,19,18,1
+mm1,10,4M,pago,Muy lento,30,30,0
+mm1,10,1R3P,retiro,Rápido,28,28,0
+mm1,10,1R3P,retiro,Normal,62,61,1
+mm1,10,1R3P,retiro,Lento,20,20,0
+mm1,10,1R3P,retiro,Muy lento,34,34,0
+mm1,10,1R3P,pago,Rápido,8,8,0
+mm1,10,1R3P,pago,Normal,10,10,0
+mm1,10,1R3P,pago,Lento,19,18,1
+mm1,10,1R3P,pago,Muy lento,30,30,0
+mm1,10,2R2P,retiro,Rápido,28,28,0
+mm1,10,2R2P,retiro,Normal,62,61,1
+mm1,10,2R2P,retiro,Lento,20,20,0
+mm1,10,2R2P,retiro,Muy lento,34,34,0
+mm1,10,2R2P,pago,Rápido,8,8,0
+mm1,10,2R2P,pago,Normal,10,10,0
+mm1,10,2R2P,pago,Lento,19,18,1
+mm1,10,2R2P,pago,Muy lento,30,30,0
+mm1,10,3R1P,retiro,Rápido,28,28,0
+mm1,10,3R1P,retiro,Normal,62,61,1
+mm1,10,3R1P,retiro,Lento,20,20,0
+mm1,10,3R1P,retiro,Muy lento,34,34,0
+mm1,10,3R1P,pago,Rápido,8,8,0
+mm1,10,3R1P,pago,Normal,10,10,0
+mm1,10,3R1P,pago,Lento,19,18,1
+mm1,10,3R1P,pago,Muy lento,30,30,0
+mm1,11,3M,retiro,Rápido,34,34,0
+mm1,11,3M,retiro,Normal,50,50,0
+mm1,11,3M,retiro,Lento,17,17,0
+mm1,11,3M,retiro,Muy lento,23,23,0
+mm1,11,3M,pago,Rápido,7,7,0
+mm1,11,3M,pago,Normal,15,15,0
+mm1,11,3M,pago,Lento,33,33,0
+mm1,11,3M,pago,Muy lento,22,22,0
+mm1,11,1R2P,retiro,Rápido,34,34,0
+mm1,11,1R2P,retiro,Normal,50,50,0
+mm1,11,1R2P,retiro,Lento,17,17,0
+mm1,11,1R2P,retiro,Muy lento,23,23,0
+mm1,11,1R2P,pago,Rápido,7,7,0
+mm1,11,1R2P,pago,Normal,15,14,1
+mm1,11,1R2P,pago,Lento,33,32,1
+mm1,11,1R2P,pago,Muy lento,22,22,0
+mm1,11,2R1P,retiro,Rápido,34,34,0
+mm1,11,2R1P,retiro,Normal,50,50,0
+mm1,11,2R1P,retiro,Lento,17,17,0
+mm1,11,2R1P,retiro,Muy lento,23,23,0
+mm1,11,2R1P,pago,Rápido,7,7,0
+mm1,11,2R1P,pago,Normal,15,14,1
+mm1,11,2R1P,pago,Lento,33,32,1
+mm1,11,2R1P,pago,Muy lento,22,22,0
+mm1,11,4M,retiro,Rápido,34,34,0
+mm1,11,4M,retiro,Normal,50,50,0
+mm1,11,4M,retiro,Lento,17,17,0
+mm1,11,4M,retiro,Muy lento,23,23,0
+mm1,11,4M,pago,Rápido,7,7,0
+mm1,11,4M,pago,Normal,15,15,0
+mm1,11,4M,pago,Lento,33,33,0
+mm1,11,4M,pago,Muy lento,22,22,0
+mm1,11,1R3P,retiro,Rápido,34,34,0
+mm1,11,1R3P,retiro,Normal,50,50,0
+mm1,11,1R3P,retiro,Lento,17,17,0
+mm1,11,1R3P,retiro,Muy lento,23,23,0
+mm1,11,1R3P,pago,Rápido,7,7,0
+mm1,11,1R3P,pago,Normal,15,14,1
+mm1,11,1R3P,pago,Lento,33,32,1
+mm1,11,1R3P,pago,Muy lento,22,22,0
+mm1,11,2R2P,retiro,Rápido,34,34,0
+mm1,11,2R2P,retiro,Normal,50,50,0
+mm1,11,2R2P,retiro,Lento,17,17,0
+mm1,11,2R2P,retiro,Muy lento,23,23,0
+mm1,11,2R2P,pago,Rápido,7,7,0
+mm1,11,2R2P,pago,Normal,15,14,1
+mm1,11,2R2P,pago,Lento,33,32,1
+mm1,11,2R2P,pago,Muy lento,22,22,0
+mm1,11,3R1P,retiro,Rápido,34,34,0
+mm1,11,3R1P,retiro,Normal,50,50,0
+mm1,11,3R1P,retiro,Lento,17,17,0
+mm1,11,3R1P,retiro,Muy lento,23,23,0
+mm1,11,3R1P,pago,Rápido,7,7,0
+mm1,11,3R1P,pago,Normal,15,14,1
+mm1,11,3R1P,pago,Lento,33,32,1
+mm1,11,3R1P,pago,Muy lento,22,22,0
+mm1,12,3M,retiro,Rápido,29,29,0
+mm1,12,3M,retiro,Normal,47,46,1
+mm1,12,3M,retiro,Lento,24,24,0
+mm1,12,3M,retiro,Muy lento,29,29,0
+mm1,12,3M,pago,Rápido,7,7,0
+mm1,12,3M,pago,Normal,9,9,0
+mm1,12,3M,pago,Lento,16,16,0
+mm1,12,3M,pago,Muy lento,30,30,0
+mm1,12,1R2P,retiro,Rápido,29,29,0
+mm1,12,1R2P,retiro,Normal,47,46,1
+mm1,12,1R2P,retiro,Lento,24,24,0
+mm1,12,1R2P,retiro,Muy lento,29,29,0
+mm1,12,1R2P,pago,Rápido,7,7,0
+mm1,12,1R2P,pago,Normal,9,9,0
+mm1,12,1R2P,pago,Lento,16,16,0
+mm1,12,1R2P,pago,Muy lento,30,30,0
+mm1,12,2R1P,retiro,Rápido,29,29,0
+mm1,12,2R1P,retiro,Normal,47,46,1
+mm1,12,2R1P,retiro,Lento,24,24,0
+mm1,12,2R1P,retiro,Muy lento,29,29,0
+mm1,12,2R1P,pago,Rápido,7,7,0
+mm1,12,2R1P,pago,Normal,9,9,0
+mm1,12,2R1P,pago,Lento,16,14,2
+mm1,12,2R1P,pago,Muy lento,30,29,1
+mm1,12,4M,retiro,Rápido,29,29,0
+mm1,12,4M,retiro,Normal,47,46,1
+mm1,12,4M,retiro,Lento,24,24,0
+mm1,12,4M,retiro,Muy lento,29,29,0
+mm1,12,4M,pago,Rápido,7,7,0
+mm1,12,4M,pago,Normal,9,9,0
+mm1,12,4M,pago,Lento,16,16,0
+mm1,12,4M,pago,Muy lento,30,30,0
+mm1,12,1R3P,retiro,Rápido,29,29,0
+mm1,12,1R3P,retiro,Normal,47,46,1
+mm1,12,1R3P,retiro,Lento,24,24,0
+mm1,12,1R3P,retiro,Muy lento,29,29,0
+mm1,12,1R3P,pago,Rápido,7,7,0
+mm1,12,1R3P,pago,Normal,9,9,0
+mm1,12,1R3P,pago,Lento,16,16,0
+mm1,12,1R3P,pago,Muy lento,30,30,0
+mm1,12,2R2P,retiro,Rápido,29,29,0
+mm1,12,2R2P,retiro,Normal,47,46,1
+mm1,12,2R2P,retiro,Lento,24,24,0
+mm1,12,2R2P,retiro,Muy lento,29,29,0
+mm1,12,2R2P,pago,Rápido,7,7,0
+mm1,12,2R2P,pago,Normal,9,9,0
+mm1,12,2R2P,pago,Lento,16,16,0
+mm1,12,2R2P,pago,Muy lento,30,30,0
+mm1,12,3R1P,retiro,Rápido,29,29,0
+mm1,12,3R1P,retiro,Normal,47,47,0
+mm1,12,3R1P,retiro,Lento,24,24,0
+mm1,12,3R1P,retiro,Muy lento,29,29,0
+mm1,12,3R1P,pago,Rápido,7,7,0
+mm1,12,3R1P,pago,Normal,9,9,0
+mm1,12,3R1P,pago,Lento,16,14,2
+mm1,12,3R1P,pago,Muy lento,30,29,1
+mm1,13,3M,retiro,Rápido,26,26,0
+mm1,13,3M,retiro,Normal,62,62,0
+mm1,13,3M,retiro,Lento,24,24,0
+mm1,13,3M,retiro,Muy lento,34,34,0
+mm1,13,3M,pago,Rápido,11,11,0
+mm1,13,3M,pago,Normal,16,16,0
+mm1,13,3M,pago,Lento,19,19,0
+mm1,13,3M,pago,Muy lento,19,19,0
+mm1,13,1R2P,retiro,Rápido,26,26,0
+mm1,13,1R2P,retiro,Normal,62,62,0
+mm1,13,1R2P,retiro,Lento,24,23,1
+mm1,13,1R2P,retiro,Muy lento,34,33,1
+mm1,13,1R2P,pago,Rápido,11,11,0
+mm1,13,1R2P,pago,Normal,16,16,0
+mm1,13,1R2P,pago,Lento,19,19,0
+mm1,13,1R2P,pago,Muy lento,19,19,0
+mm1,13,2R1P,retiro,Rápido,26,26,0
+mm1,13,2R1P,retiro,Normal,62,62,0
+mm1,13,2R1P,retiro,Lento,24,24,0
+mm1,13,2R1P,retiro,Muy lento,34,34,0
+mm1,13,2R1P,pago,Rápido,11,11,0
+mm1,13,2R1P,pago,Normal,16,16,0
+mm1,13,2R1P,pago,Lento,19,19,0
+mm1,13,2R1P,pago,Muy lento,19,19,0
+mm1,13,4M,retiro,Rápido,26,26,0
+mm1,13,4M,retiro,Normal,62,62,0
+mm1,13,4M,retiro,Lento,24,24,0
+mm1,13,4M,retiro,Muy lento,34,34,0
+mm1,13,4M,pago,Rápido,11,11,0
+mm1,13,4M,pago,Normal,16,16,0
+mm1,13,4M,pago,Lento,19,19,0
+mm1,13,4M,pago,Muy lento,19,19,0
+mm1,13,1R3P,retiro,Rápido,26,26,0
+mm1,13,1R3P,retiro,Normal,62,62,0
+mm1,13,1R3P,retiro,Lento,24,23,1
+mm1,13,1R3P,retiro,Muy lento,34,33,1
+mm1,13,1R3P,pago,Rápido,11,11,0
+mm1,13,1R3P,pago,Normal,16,16,0
+mm1,13,1R3P,pago,Lento,19,19,0
+mm1,13,1R3P,pago,Muy lento,19,19,0
+mm1,13,2R2P,retiro,Rápido,26,26,0
+mm1,13,2R2P,retiro,Normal,62,62,0
+mm1,13,2R2P,retiro,Lento,24,24,0
+mm1,13,2R2P,retiro,Muy lento,34,34,0
+mm1,13,2R2P,pago,Rápido,11,11,0
+mm1,13,2R2P,pago,Normal,16,16,0
+mm1,13,2R2P,pago,Lento,19,19,0
+mm1,13,2R2P,pago,Muy lento,19,19,0
+mm1,13,3R1P,retiro,Rápido,26,26,0
+mm1,13,3R1P,retiro,Normal,62,62,0
+mm1,13,3R1P,retiro,Lento,24,24,0
+mm1,13,3R1P,retiro,Muy lento,34,34,0
+mm1,13,3R1P,pago,Rápido,11,11,0
+mm1,13,3R1P,pago,Normal,16,16,0
+mm1,13,3R1P,pago,Lento,19,19,0
+mm1,13,3R1P,pago,Muy lento,19,19,0
+mm1,14,3M,retiro,Rápido,37,37,0
+mm1,14,3M,retiro,Normal,60,57,3
+mm1,14,3M,retiro,Lento,24,24,0
+mm1,14,3M,retiro,Muy lento,28,28,0
+mm1,14,3M,pago,Rápido,6,6,0
+mm1,14,3M,pago,Normal,14,14,0
+mm1,14,3M,pago,Lento,19,18,1
+mm1,14,3M,pago,Muy lento,20,19,1
+mm1,14,1R2P,retiro,Rápido,37,36,1
+mm1,14,1R2P,retiro,Normal,60,56,4
+mm1,14,1R2P,retiro,Lento,24,24,0
+mm1,14,1R2P,retiro,Muy lento,28,27,1
+mm1,14,1R2P,pago,Rápido,6,6,0
+mm1,14,1R2P,pago,Normal,14,14,0
+mm1,14,1R2P,pago,Lento,19,18,1
+mm1,14,1R2P,pago,Muy lento,20,20,0
+mm1,14,2R1P,retiro,Rápido,37,36,1
+mm1,14,2R1P,retiro,Normal,60,58,2
+mm1,14,2R1P,retiro,Lento,24,24,0
+mm1,14,2R1P,retiro,Muy lento,28,28,0
+mm1,14,2R1P,pago,Rápido,6,6,0
+mm1,14,2R1P,pago,Normal,14,14,0
+mm1,14,2R1P,pago,Lento,19,18,1
+mm1,14,2R1P,pago,Muy lento,20,20,0
+mm1,14,4M,retiro,Rápido,37,37,0
+mm1,14,4M,retiro,Normal,60,57,3
+mm1,14,4M,retiro,Lento,24,24,0
+mm1,14,4M,retiro,Muy lento,28,28,0
+mm1,14,4M,pago,Rápido,6,6,0
+mm1,14,4M,pago,Normal,14,14,0
+mm1,14,4M,pago,Lento,19,18,1
+mm1,14,4M,pago,Muy lento,20,19,1
+mm1,14,1R3P,retiro,Rápido,37,36,1
+mm1,14,1R3P,retiro,Normal,60,56,4
+mm1,14,1R3P,retiro,Lento,24,24,0
+mm1,14,1R3P,retiro,Muy lento,28,27,1
+mm1,14,1R3P,pago,Rápido,6,6,0
+mm1,14,1R3P,pago,Normal,14,14,0
+mm1,14,1R3P,pago,Lento,19,18,1
+mm1,14,1R3P,pago,Muy lento,20,20,0
+mm1,14,2R2P,retiro,Rápido,37,36,1
+mm1,14,2R2P,retiro,Normal,60,58,2
+mm1,14,2R2P,retiro,Lento,24,24,0
+mm1,14,2R2P,retiro,Muy lento,28,28,0
+mm1,14,2R2P,pago,Rápido,6,6,0
+mm1,14,2R2P,pago,Normal,14,14,0
+mm1,14,2R2P,pago,Lento,19,18,1
+mm1,14,2R2P,pago,Muy lento,20,20,0
+mm1,14,3R1P,retiro,Rápido,37,37,0
+mm1,14,3R1P,retiro,Normal,60,58,2
+mm1,14,3R1P,retiro,Lento,24,24,0
+mm1,14,3R1P,retiro,Muy lento,28,28,0
+mm1,14,3R1P,pago,Rápido,6,6,0
+mm1,14,3R1P,pago,Normal,14,14,0
+mm1,14,3R1P,pago,Lento,19,18,1
+mm1,14,3R1P,pago,Muy lento,20,20,0
+mm1,15,3M,retiro,Rápido,27,27,0
+mm1,15,3M,retiro,Normal,60,59,1
+mm1,15,3M,retiro,Lento,33,33,0
+mm1,15,3M,retiro,Muy lento,17,16,1
+mm1,15,3M,pago,Rápido,4,4,0
+mm1,15,3M,pago,Normal,6,5,1
+mm1,15,3M,pago,Lento,14,13,1
+mm1,15,3M,pago,Muy lento,28,28,0
+mm1,15,1R2P,retiro,Rápido,27,27,0
+mm1,15,1R2P,retiro,Normal,60,60,0
+mm1,15,1R2P,retiro,Lento,33,33,0
+mm1,15,1R2P,retiro,Muy lento,17,16,1
+mm1,15,1R2P,pago,Rápido,4,4,0
+mm1,15,1R2P,pago,Normal,6,5,1
+mm1,15,1R2P,pago,Lento,14,13,1
+mm1,15,1R2P,pago,Muy lento,28,28,0
+mm1,15,2R1P,retiro,Rápido,27,27,0
+mm1,15,2R1P,retiro,Normal,60,60,0
+mm1,15,2R1P,retiro,Lento,33,33,0
+mm1,15,2R1P,retiro,Muy lento,17,16,1
+mm1,15,2R1P,pago,Rápido,4,4,0
+mm1,15,2R1P,pago,Normal,6,5,1
+mm1,15,2R1P,pago,Lento,14,13,1
+mm1,15,2R1P,pago,Muy lento,28,28,0
+mm1,15,4M,retiro,Rápido,27,27,0
+mm1,15,4M,retiro,Normal,60,59,1
+mm1,15,4M,retiro,Lento,33,33,0
+mm1,15,4M,retiro,Muy lento,17,16,1
+mm1,15,4M,pago,Rápido,4,4,0
+mm1,15,4M,pago,Normal,6,5,1
+mm1,15,4M,pago,Lento,14,13,1
+mm1,15,4M,pago,Muy lento,28,28,0
+mm1,15,1R3P,retiro,Rápido,27,27,0
+mm1,15,1R3P,retiro,Normal,60,60,0
+mm1,15,1R3P,retiro,Lento,33,33,0
+mm1,15,1R3P,retiro,Muy lento,17,16,1
+mm1,15,1R3P,pago,Rápido,4,4,0
+mm1,15,1R3P,pago,Normal,6,5,1
+mm1,15,1R3P,pago,Lento,14,13,1
+mm1,15,1R3P,pago,Muy lento,28,28,0
+mm1,15,2R2P,retiro,Rápido,27,27,0
+mm1,15,2R2P,retiro,Normal,60,60,0
+mm1,15,2R2P,retiro,Lento,33,33,0
+mm1,15,2R2P,retiro,Muy lento,17,16,1
+mm1,15,2R2P,pago,Rápido,4,4,0
+mm1,15,2R2P,pago,Normal,6,5,1
+mm1,15,2R2P,pago,Lento,14,13,1
+mm1,15,2R2P,pago,Muy lento,28,28,0
+mm1,15,3R1P,retiro,Rápido,27,27,0
+mm1,15,3R1P,retiro,Normal,60,60,0
+mm1,15,3R1P,retiro,Lento,33,33,0
+mm1,15,3R1P,retiro,Muy lento,17,16,1
+mm1,15,3R1P,pago,Rápido,4,4,0
+mm1,15,3R1P,pago,Normal,6,5,1
+mm1,15,3R1P,pago,Lento,14,13,1
+mm1,15,3R1P,pago,Muy lento,28,28,0
+mm1,16,3M,retiro,Rápido,32,32,0
+mm1,16,3M,retiro,Normal,51,50,1
+mm1,16,3M,retiro,Lento,27,26,1
+mm1,16,3M,retiro,Muy lento,34,34,0
+mm1,16,3M,pago,Rápido,4,4,0
+mm1,16,3M,pago,Normal,16,16,0
+mm1,16,3M,pago,Lento,14,14,0
+mm1,16,3M,pago,Muy lento,25,25,0
+mm1,16,1R2P,retiro,Rápido,32,32,0
+mm1,16,1R2P,retiro,Normal,51,49,2
+mm1,16,1R2P,retiro,Lento,27,26,1
+mm1,16,1R2P,retiro,Muy lento,34,34,0
+mm1,16,1R2P,pago,Rápido,4,4,0
+mm1,16,1R2P,pago,Normal,16,16,0
+mm1,16,1R2P,pago,Lento,14,14,0
+mm1,16,1R2P,pago,Muy lento,25,25,0
+mm1,16,2R1P,retiro,Rápido,32,32,0
+mm1,16,2R1P,retiro,Normal,51,50,1
+mm1,16,2R1P,retiro,Lento,27,26,1
+mm1,16,2R1P,retiro,Muy lento,34,34,0
+mm1,16,2R1P,pago,Rápido,4,4,0
+mm1,16,2R1P,pago,Normal,16,16,0
+mm1,16,2R1P,pago,Lento,14,14,0
+mm1,16,2R1P,pago,Muy lento,25,25,0
+mm1,16,4M,retiro,Rápido,32,32,0
+mm1,16,4M,retiro,Normal,51,50,1
+mm1,16,4M,retiro,Lento,27,26,1
+mm1,16,4M,retiro,Muy lento,34,34,0
+mm1,16,4M,pago,Rápido,4,4,0
+mm1,16,4M,pago,Normal,16,16,0
+mm1,16,4M,pago,Lento,14,14,0
+mm1,16,4M,pago,Muy lento,25,25,0
+mm1,16,1R3P,retiro,Rápido,32,32,0
+mm1,16,1R3P,retiro,Normal,51,49,2
+mm1,16,1R3P,retiro,Lento,27,26,1
+mm1,16,1R3P,retiro,Muy lento,34,34,0
+mm1,16,1R3P,pago,Rápido,4,4,0
+mm1,16,1R3P,pago,Normal,16,16,0
+mm1,16,1R3P,pago,Lento,14,14,0
+mm1,16,1R3P,pago,Muy lento,25,25,0
+mm1,16,2R2P,retiro,Rápido,32,32,0
+mm1,16,2R2P,retiro,Normal,51,50,1
+mm1,16,2R2P,retiro,Lento,27,26,1
+mm1,16,2R2P,retiro,Muy lento,34,34,0
+mm1,16,2R2P,pago,Rápido,4,4,0
+mm1,16,2R2P,pago,Normal,16,16,0
+mm1,16,2R2P,pago,Lento,14,14,0
+mm1,16,2R2P,pago,Muy lento,25,25,0
+mm1,16,3R1P,retiro,Rápido,32,32,0
+mm1,16,3R1P,retiro,Normal,51,51,0
+mm1,16,3R1P,retiro,Lento,27,26,1
+mm1,16,3R1P,retiro,Muy lento,34,34,0
+mm1,16,3R1P,pago,Rápido,4,4,0
+mm1,16,3R1P,pago,Normal,16,16,0
+mm1,16,3R1P,pago,Lento,14,14,0
+mm1,16,3R1P,pago,Muy lento,25,25,0
+mm1,17,3M,retiro,Rápido,27,27,0
+mm1,17,3M,retiro,Normal,51,51,0
+mm1,17,3M,retiro,Lento,30,30,0
+mm1,17,3M,retiro,Muy lento,29,29,0
+mm1,17,3M,pago,Rápido,2,2,0
+mm1,17,3M,pago,Normal,10,10,0
+mm1,17,3M,pago,Lento,10,10,0
+mm1,17,3M,pago,Muy lento,20,20,0
+mm1,17,1R2P,retiro,Rápido,27,27,0
+mm1,17,1R2P,retiro,Normal,51,51,0
+mm1,17,1R2P,retiro,Lento,30,30,0
+mm1,17,1R2P,retiro,Muy lento,29,29,0
+mm1,17,1R2P,pago,Rápido,2,2,0
+mm1,17,1R2P,pago,Normal,10,10,0
+mm1,17,1R2P,pago,Lento,10,10,0
+mm1,17,1R2P,pago,Muy lento,20,20,0
+mm1,17,2R1P,retiro,Rápido,27,27,0
+mm1,17,2R1P,retiro,Normal,51,51,0
+mm1,17,2R1P,retiro,Lento,30,30,0
+mm1,17,2R1P,retiro,Muy lento,29,29,0
+mm1,17,2R1P,pago,Rápido,2,2,0
+mm1,17,2R1P,pago,Normal,10,10,0
+mm1,17,2R1P,pago,Lento,10,10,0
+mm1,17,2R1P,pago,Muy lento,20,20,0
+mm1,17,4M,retiro,Rápido,27,27,0
+mm1,17,4M,retiro,Normal,51,51,0
+mm1,17,4M,retiro,Lento,30,30,0
+mm1,17,4M,retiro,Muy lento,29,29,0
+mm1,17,4M,pago,Rápido,2,2,0
+mm1,17,4M,pago,Normal,10,10,0
+mm1,17,4M,pago,Lento,10,10,0
+mm1,17,4M,pago,Muy lento,20,20,0
+mm1,17,1R3P,retiro,Rápido,27,27,0
+mm1,17,1R3P,retiro,Normal,51,51,0
+mm1,17,1R3P,retiro,Lento,30,30,0
+mm1,17,1R3P,retiro,Muy lento,29,29,0
+mm1,17,1R3P,pago,Rápido,2,2,0
+mm1,17,1R3P,pago,Normal,10,10,0
+mm1,17,1R3P,pago,Lento,10,10,0
+mm1,17,1R3P,pago,Muy lento,20,20,0
+mm1,17,2R2P,retiro,Rápido,27,27,0
+mm1,17,2R2P,retiro,Normal,51,51,0
+mm1,17,2R2P,retiro,Lento,30,30,0
+mm1,17,2R2P,retiro,Muy lento,29,29,0
+mm1,17,2R2P,pago,Rápido,2,2,0
+mm1,17,2R2P,pago,Normal,10,10,0
+mm1,17,2R2P,pago,Lento,10,10,0
+mm1,17,2R2P,pago,Muy lento,20,20,0
+mm1,17,3R1P,retiro,Rápido,27,27,0
+mm1,17,3R1P,retiro,Normal,51,51,0
+mm1,17,3R1P,retiro,Lento,30,30,0
+mm1,17,3R1P,retiro,Muy lento,29,29,0
+mm1,17,3R1P,pago,Rápido,2,2,0
+mm1,17,3R1P,pago,Normal,10,10,0
+mm1,17,3R1P,pago,Lento,10,10,0
+mm1,17,3R1P,pago,Muy lento,20,20,0
+mm1,18,3M,retiro,Rápido,43,43,0
+mm1,18,3M,retiro,Normal,48,48,0
+mm1,18,3M,retiro,Lento,24,24,0
+mm1,18,3M,retiro,Muy lento,24,24,0
+mm1,18,3M,pago,Rápido,4,4,0
+mm1,18,3M,pago,Normal,21,21,0
+mm1,18,3M,pago,Lento,20,20,0
+mm1,18,3M,pago,Muy lento,22,22,0
+mm1,18,1R2P,retiro,Rápido,43,43,0
+mm1,18,1R2P,retiro,Normal,48,48,0
+mm1,18,1R2P,retiro,Lento,24,24,0
+mm1,18,1R2P,retiro,Muy lento,24,24,0
+mm1,18,1R2P,pago,Rápido,4,4,0
+mm1,18,1R2P,pago,Normal,21,21,0
+mm1,18,1R2P,pago,Lento,20,20,0
+mm1,18,1R2P,pago,Muy lento,22,22,0
+mm1,18,2R1P,retiro,Rápido,43,43,0
+mm1,18,2R1P,retiro,Normal,48,48,0
+mm1,18,2R1P,retiro,Lento,24,24,0
+mm1,18,2R1P,retiro,Muy lento,24,24,0
+mm1,18,2R1P,pago,Rápido,4,4,0
+mm1,18,2R1P,pago,Normal,21,21,0
+mm1,18,2R1P,pago,Lento,20,20,0
+mm1,18,2R1P,pago,Muy lento,22,22,0
+mm1,18,4M,retiro,Rápido,43,43,0
+mm1,18,4M,retiro,Normal,48,48,0
+mm1,18,4M,retiro,Lento,24,24,0
+mm1,18,4M,retiro,Muy lento,24,24,0
+mm1,18,4M,pago,Rápido,4,4,0
+mm1,18,4M,pago,Normal,21,21,0
+mm1,18,4M,pago,Lento,20,20,0
+mm1,18,4M,pago,Muy lento,22,22,0
+mm1,18,1R3P,retiro,Rápido,43,43,0
+mm1,18,1R3P,retiro,Normal,48,48,0
+mm1,18,1R3P,retiro,Lento,24,24,0
+mm1,18,1R3P,retiro,Muy lento,24,24,0
+mm1,18,1R3P,pago,Rápido,4,4,0
+mm1,18,1R3P,pago,Normal,21,21,0
+mm1,18,1R3P,pago,Lento,20,20,0
+mm1,18,1R3P,pago,Muy lento,22,22,0
+mm1,18,2R2P,retiro,Rápido,43,43,0
+mm1,18,2R2P,retiro,Normal,48,48,0
+mm1,18,2R2P,retiro,Lento,24,24,0
+mm1,18,2R2P,retiro,Muy lento,24,24,0
+mm1,18,2R2P,pago,Rápido,4,4,0
+mm1,18,2R2P,pago,Normal,21,21,0
+mm1,18,2R2P,pago,Lento,20,20,0
+mm1,18,2R2P,pago,Muy lento,22,22,0
+mm1,18,3R1P,retiro,Rápido,43,43,0
+mm1,18,3R1P,retiro,Normal,48,48,0
+mm1,18,3R1P,retiro,Lento,24,24,0
+mm1,18,3R1P,retiro,Muy lento,24,24,0
+mm1,18,3R1P,pago,Rápido,4,4,0
+mm1,18,3R1P,pago,Normal,21,21,0
+mm1,18,3R1P,pago,Lento,20,20,0
+mm1,18,3R1P,pago,Muy lento,22,22,0
+mm1,19,3M,retiro,Rápido,33,33,0
+mm1,19,3M,retiro,Normal,56,56,0
+mm1,19,3M,retiro,Lento,25,24,1
+mm1,19,3M,retiro,Muy lento,27,27,0
+mm1,19,3M,pago,Rápido,6,6,0
+mm1,19,3M,pago,Normal,11,11,0
+mm1,19,3M,pago,Lento,30,30,0
+mm1,19,3M,pago,Muy lento,13,13,0
+mm1,19,1R2P,retiro,Rápido,33,33,0
+mm1,19,1R2P,retiro,Normal,56,56,0
+mm1,19,1R2P,retiro,Lento,25,25,0
+mm1,19,1R2P,retiro,Muy lento,27,27,0
+mm1,19,1R2P,pago,Rápido,6,6,0
+mm1,19,1R2P,pago,Normal,11,11,0
+mm1,19,1R2P,pago,Lento,30,28,2
+mm1,19,1R2P,pago,Muy lento,13,13,0
+mm1,19,2R1P,retiro,Rápido,33,33,0
+mm1,19,2R1P,retiro,Normal,56,56,0
+mm1,19,2R1P,retiro,Lento,25,25,0
+mm1,19,2R1P,retiro,Muy lento,27,27,0
+mm1,19,2R1P,pago,Rápido,6,6,0
+mm1,19,2R1P,pago,Normal,11,11,0
+mm1,19,2R1P,pago,Lento,30,28,2
+mm1,19,2R1P,pago,Muy lento,13,13,0
+mm1,19,4M,retiro,Rápido,33,33,0
+mm1,19,4M,retiro,Normal,56,56,0
+mm1,19,4M,retiro,Lento,25,24,1
+mm1,19,4M,retiro,Muy lento,27,27,0
+mm1,19,4M,pago,Rápido,6,6,0
+mm1,19,4M,pago,Normal,11,11,0
+mm1,19,4M,pago,Lento,30,30,0
+mm1,19,4M,pago,Muy lento,13,13,0
+mm1,19,1R3P,retiro,Rápido,33,33,0
+mm1,19,1R3P,retiro,Normal,56,56,0
+mm1,19,1R3P,retiro,Lento,25,25,0
+mm1,19,1R3P,retiro,Muy lento,27,27,0
+mm1,19,1R3P,pago,Rápido,6,6,0
+mm1,19,1R3P,pago,Normal,11,11,0
+mm1,19,1R3P,pago,Lento,30,30,0
+mm1,19,1R3P,pago,Muy lento,13,13,0
+mm1,19,2R2P,retiro,Rápido,33,33,0
+mm1,19,2R2P,retiro,Normal,56,56,0
+mm1,19,2R2P,retiro,Lento,25,25,0
+mm1,19,2R2P,retiro,Muy lento,27,27,0
+mm1,19,2R2P,pago,Rápido,6,6,0
+mm1,19,2R2P,pago,Normal,11,11,0
+mm1,19,2R2P,pago,Lento,30,28,2
+mm1,19,2R2P,pago,Muy lento,13,13,0
+mm1,19,3R1P,retiro,Rápido,33,33,0
+mm1,19,3R1P,retiro,Normal,56,56,0
+mm1,19,3R1P,retiro,Lento,25,25,0
+mm1,19,3R1P,retiro,Muy lento,27,27,0
+mm1,19,3R1P,pago,Rápido,6,6,0
+mm1,19,3R1P,pago,Normal,11,11,0
+mm1,19,3R1P,pago,Lento,30,28,2
+mm1,19,3R1P,pago,Muy lento,13,13,0
+mm1,20,3M,retiro,Rápido,35,33,2
+mm1,20,3M,retiro,Normal,55,55,0
+mm1,20,3M,retiro,Lento,26,25,1
+mm1,20,3M,retiro,Muy lento,33,32,1
+mm1,20,3M,pago,Rápido,5,5,0
+mm1,20,3M,pago,Normal,8,8,0
+mm1,20,3M,pago,Lento,14,14,0
+mm1,20,3M,pago,Muy lento,19,19,0
+mm1,20,1R2P,retiro,Rápido,35,33,2
+mm1,20,1R2P,retiro,Normal,55,55,0
+mm1,20,1R2P,retiro,Lento,26,25,1
+mm1,20,1R2P,retiro,Muy lento,33,32,1
+mm1,20,1R2P,pago,Rápido,5,5,0
+mm1,20,1R2P,pago,Normal,8,8,0
+mm1,20,1R2P,pago,Lento,14,14,0
+mm1,20,1R2P,pago,Muy lento,19,19,0
+mm1,20,2R1P,retiro,Rápido,35,33,2
+mm1,20,2R1P,retiro,Normal,55,55,0
+mm1,20,2R1P,retiro,Lento,26,25,1
+mm1,20,2R1P,retiro,Muy lento,33,32,1
+mm1,20,2R1P,pago,Rápido,5,5,0
+mm1,20,2R1P,pago,Normal,8,8,0
+mm1,20,2R1P,pago,Lento,14,14,0
+mm1,20,2R1P,pago,Muy lento,19,19,0
+mm1,20,4M,retiro,Rápido,35,33,2
+mm1,20,4M,retiro,Normal,55,55,0
+mm1,20,4M,retiro,Lento,26,26,0
+mm1,20,4M,retiro,Muy lento,33,32,1
+mm1,20,4M,pago,Rápido,5,5,0
+mm1,20,4M,pago,Normal,8,8,0
+mm1,20,4M,pago,Lento,14,14,0
+mm1,20,4M,pago,Muy lento,19,19,0
+mm1,20,1R3P,retiro,Rápido,35,33,2
+mm1,20,1R3P,retiro,Normal,55,55,0
+mm1,20,1R3P,retiro,Lento,26,25,1
+mm1,20,1R3P,retiro,Muy lento,33,32,1
+mm1,20,1R3P,pago,Rápido,5,5,0
+mm1,20,1R3P,pago,Normal,8,8,0
+mm1,20,1R3P,pago,Lento,14,14,0
+mm1,20,1R3P,pago,Muy lento,19,19,0
+mm1,20,2R2P,retiro,Rápido,35,33,2
+mm1,20,2R2P,retiro,Normal,55,55,0
+mm1,20,2R2P,retiro,Lento,26,25,1
+mm1,20,2R2P,retiro,Muy lento,33,32,1
+mm1,20,2R2P,pago,Rápido,5,5,0
+mm1,20,2R2P,pago,Normal,8,8,0
+mm1,20,2R2P,pago,Lento,14,14,0
+mm1,20,2R2P,pago,Muy lento,19,19,0
+mm1,20,3R1P,retiro,Rápido,35,33,2
+mm1,20,3R1P,retiro,Normal,55,55,0
+mm1,20,3R1P,retiro,Lento,26,25,1
+mm1,20,3R1P,retiro,Muy lento,33,32,1
+mm1,20,3R1P,pago,Rápido,5,5,0
+mm1,20,3R1P,pago,Normal,8,8,0
+mm1,20,3R1P,pago,Lento,14,14,0
+mm1,20,3R1P,pago,Muy lento,19,19,0
+mm1,21,3M,retiro,Rápido,33,32,1
+mm1,21,3M,retiro,Normal,49,48,1
+mm1,21,3M,retiro,Lento,19,19,0
+mm1,21,3M,retiro,Muy lento,22,22,0
+mm1,21,3M,pago,Rápido,4,4,0
+mm1,21,3M,pago,Normal,11,11,0
+mm1,21,3M,pago,Lento,16,16,0
+mm1,21,3M,pago,Muy lento,30,30,0
+mm1,21,1R2P,retiro,Rápido,33,32,1
+mm1,21,1R2P,retiro,Normal,49,46,3
+mm1,21,1R2P,retiro,Lento,19,19,0
+mm1,21,1R2P,retiro,Muy lento,22,21,1
+mm1,21,1R2P,pago,Rápido,4,4,0
+mm1,21,1R2P,pago,Normal,11,11,0
+mm1,21,1R2P,pago,Lento,16,16,0
+mm1,21,1R2P,pago,Muy lento,30,30,0
+mm1,21,2R1P,retiro,Rápido,33,32,1
+mm1,21,2R1P,retiro,Normal,49,48,1
+mm1,21,2R1P,retiro,Lento,19,19,0
+mm1,21,2R1P,retiro,Muy lento,22,22,0
+mm1,21,2R1P,pago,Rápido,4,4,0
+mm1,21,2R1P,pago,Normal,11,11,0
+mm1,21,2R1P,pago,Lento,16,15,1
+mm1,21,2R1P,pago,Muy lento,30,25,5
+mm1,21,4M,retiro,Rápido,33,32,1
+mm1,21,4M,retiro,Normal,49,48,1
+mm1,21,4M,retiro,Lento,19,19,0
+mm1,21,4M,retiro,Muy lento,22,22,0
+mm1,21,4M,pago,Rápido,4,4,0
+mm1,21,4M,pago,Normal,11,11,0
+mm1,21,4M,pago,Lento,16,16,0
+mm1,21,4M,pago,Muy lento,30,30,0
+mm1,21,1R3P,retiro,Rápido,33,32,1
+mm1,21,1R3P,retiro,Normal,49,46,3
+mm1,21,1R3P,retiro,Lento,19,19,0
+mm1,21,1R3P,retiro,Muy lento,22,21,1
+mm1,21,1R3P,pago,Rápido,4,4,0
+mm1,21,1R3P,pago,Normal,11,11,0
+mm1,21,1R3P,pago,Lento,16,16,0
+mm1,21,1R3P,pago,Muy lento,30,29,1
+mm1,21,2R2P,retiro,Rápido,33,32,1
+mm1,21,2R2P,retiro,Normal,49,48,1
+mm1,21,2R2P,retiro,Lento,19,19,0
+mm1,21,2R2P,retiro,Muy lento,22,22,0
+mm1,21,2R2P,pago,Rápido,4,4,0
+mm1,21,2R2P,pago,Normal,11,11,0
+mm1,21,2R2P,pago,Lento,16,16,0
+mm1,21,2R2P,pago,Muy lento,30,30,0
+mm1,21,3R1P,retiro,Rápido,33,32,1
+mm1,21,3R1P,retiro,Normal,49,48,1
+mm1,21,3R1P,retiro,Lento,19,19,0
+mm1,21,3R1P,retiro,Muy lento,22,22,0
+mm1,21,3R1P,pago,Rápido,4,4,0
+mm1,21,3R1P,pago,Normal,11,11,0
+mm1,21,3R1P,pago,Lento,16,15,1
+mm1,21,3R1P,pago,Muy lento,30,25,5
+mm1,22,3M,retiro,Rápido,23,23,0
+mm1,22,3M,retiro,Normal,53,53,0
+mm1,22,3M,retiro,Lento,25,24,1
+mm1,22,3M,retiro,Muy lento,35,34,1
+mm1,22,3M,pago,Rápido,7,6,1
+mm1,22,3M,pago,Normal,12,12,0
+mm1,22,3M,pago,Lento,15,15,0
+mm1,22,3M,pago,Muy lento,29,28,1
+mm1,22,1R2P,retiro,Rápido,23,23,0
+mm1,22,1R2P,retiro,Normal,53,53,0
+mm1,22,1R2P,retiro,Lento,25,24,1
+mm1,22,1R2P,retiro,Muy lento,35,35,0
+mm1,22,1R2P,pago,Rápido,7,6,1
+mm1,22,1R2P,pago,Normal,12,12,0
+mm1,22,1R2P,pago,Lento,15,14,1
+mm1,22,1R2P,pago,Muy lento,29,28,1
+mm1,22,2R1P,retiro,Rápido,23,23,0
+mm1,22,2R1P,retiro,Normal,53,53,0
+mm1,22,2R1P,retiro,Lento,25,24,1
+mm1,22,2R1P,retiro,Muy lento,35,35,0
+mm1,22,2R1P,pago,Rápido,7,6,1
+mm1,22,2R1P,pago,Normal,12,12,0
+mm1,22,2R1P,pago,Lento,15,14,1
+mm1,22,2R1P,pago,Muy lento,29,28,1
+mm1,22,4M,retiro,Rápido,23,23,0
+mm1,22,4M,retiro,Normal,53,53,0
+mm1,22,4M,retiro,Lento,25,24,1
+mm1,22,4M,retiro,Muy lento,35,35,0
+mm1,22,4M,pago,Rápido,7,6,1
+mm1,22,4M,pago,Normal,12,12,0
+mm1,22,4M,pago,Lento,15,15,0
+mm1,22,4M,pago,Muy lento,29,28,1
+mm1,22,1R3P,retiro,Rápido,23,23,0
+mm1,22,1R3P,retiro,Normal,53,53,0
+mm1,22,1R3P,retiro,Lento,25,24,1
+mm1,22,1R3P,retiro,Muy lento,35,35,0
+mm1,22,1R3P,pago,Rápido,7,6,1
+mm1,22,1R3P,pago,Normal,12,12,0
+mm1,22,1R3P,pago,Lento,15,15,0
+mm1,22,1R3P,pago,Muy lento,29,28,1
+mm1,22,2R2P,retiro,Rápido,23,23,0
+mm1,22,2R2P,retiro,Normal,53,53,0
+mm1,22,2R2P,retiro,Lento,25,24,1
+mm1,22,2R2P,retiro,Muy lento,35,35,0
+mm1,22,2R2P,pago,Rápido,7,6,1
+mm1,22,2R2P,pago,Normal,12,12,0
+mm1,22,2R2P,pago,Lento,15,14,1
+mm1,22,2R2P,pago,Muy lento,29,28,1
+mm1,22,3R1P,retiro,Rápido,23,23,0
+mm1,22,3R1P,retiro,Normal,53,53,0
+mm1,22,3R1P,retiro,Lento,25,24,1
+mm1,22,3R1P,retiro,Muy lento,35,35,0
+mm1,22,3R1P,pago,Rápido,7,6,1
+mm1,22,3R1P,pago,Normal,12,12,0
+mm1,22,3R1P,pago,Lento,15,14,1
+mm1,22,3R1P,pago,Muy lento,29,28,1
+mm1,23,3M,retiro,Rápido,31,31,0
+mm1,23,3M,retiro,Normal,70,70,0
+mm1,23,3M,retiro,Lento,21,21,0
+mm1,23,3M,retiro,Muy lento,31,31,0
+mm1,23,3M,pago,Rápido,8,8,0
+mm1,23,3M,pago,Normal,7,7,0
+mm1,23,3M,pago,Lento,16,16,0
+mm1,23,3M,pago,Muy lento,29,29,0
+mm1,23,1R2P,retiro,Rápido,31,31,0
+mm1,23,1R2P,retiro,Normal,70,70,0
+mm1,23,1R2P,retiro,Lento,21,21,0
+mm1,23,1R2P,retiro,Muy lento,31,31,0
+mm1,23,1R2P,pago,Rápido,8,8,0
+mm1,23,1R2P,pago,Normal,7,7,0
+mm1,23,1R2P,pago,Lento,16,16,0
+mm1,23,1R2P,pago,Muy lento,29,29,0
+mm1,23,2R1P,retiro,Rápido,31,31,0
+mm1,23,2R1P,retiro,Normal,70,70,0
+mm1,23,2R1P,retiro,Lento,21,21,0
+mm1,23,2R1P,retiro,Muy lento,31,31,0
+mm1,23,2R1P,pago,Rápido,8,8,0
+mm1,23,2R1P,pago,Normal,7,7,0
+mm1,23,2R1P,pago,Lento,16,16,0
+mm1,23,2R1P,pago,Muy lento,29,29,0
+mm1,23,4M,retiro,Rápido,31,31,0
+mm1,23,4M,retiro,Normal,70,70,0
+mm1,23,4M,retiro,Lento,21,21,0
+mm1,23,4M,retiro,Muy lento,31,31,0
+mm1,23,4M,pago,Rápido,8,8,0
+mm1,23,4M,pago,Normal,7,7,0
+mm1,23,4M,pago,Lento,16,16,0
+mm1,23,4M,pago,Muy lento,29,29,0
+mm1,23,1R3P,retiro,Rápido,31,31,0
+mm1,23,1R3P,retiro,Normal,70,70,0
+mm1,23,1R3P,retiro,Lento,21,21,0
+mm1,23,1R3P,retiro,Muy lento,31,31,0
+mm1,23,1R3P,pago,Rápido,8,8,0
+mm1,23,1R3P,pago,Normal,7,7,0
+mm1,23,1R3P,pago,Lento,16,16,0
+mm1,23,1R3P,pago,Muy lento,29,29,0
+mm1,23,2R2P,retiro,Rápido,31,31,0
+mm1,23,2R2P,retiro,Normal,70,70,0
+mm1,23,2R2P,retiro,Lento,21,21,0
+mm1,23,2R2P,retiro,Muy lento,31,31,0
+mm1,23,2R2P,pago,Rápido,8,8,0
+mm1,23,2R2P,pago,Normal,7,7,0
+mm1,23,2R2P,pago,Lento,16,16,0
+mm1,23,2R2P,pago,Muy lento,29,29,0
+mm1,23,3R1P,retiro,Rápido,31,31,0
+mm1,23,3R1P,retiro,Normal,70,70,0
+mm1,23,3R1P,retiro,Lento,21,21,0
+mm1,23,3R1P,retiro,Muy lento,31,31,0
+mm1,23,3R1P,pago,Rápido,8,8,0
+mm1,23,3R1P,pago,Normal,7,7,0
+mm1,23,3R1P,pago,Lento,16,16,0
+mm1,23,3R1P,pago,Muy lento,29,29,0
+mm1,24,3M,retiro,Rápido,46,46,0
+mm1,24,3M,retiro,Normal,37,36,1
+mm1,24,3M,retiro,Lento,20,20,0
+mm1,24,3M,retiro,Muy lento,26,26,0
+mm1,24,3M,pago,Rápido,6,6,0
+mm1,24,3M,pago,Normal,12,12,0
+mm1,24,3M,pago,Lento,23,22,1
+mm1,24,3M,pago,Muy lento,30,30,0
+mm1,24,1R2P,retiro,Rápido,46,46,0
+mm1,24,1R2P,retiro,Normal,37,36,1
+mm1,24,1R2P,retiro,Lento,20,20,0
+mm1,24,1R2P,retiro,Muy lento,26,26,0
+mm1,24,1R2P,pago,Rápido,6,5,1
+mm1,24,1R2P,pago,Normal,12,12,0
+mm1,24,1R2P,pago,Lento,23,22,1
+mm1,24,1R2P,pago,Muy lento,30,30,0
+mm1,24,2R1P,retiro,Rápido,46,46,0
+mm1,24,2R1P,retiro,Normal,37,36,1
+mm1,24,2R1P,retiro,Lento,20,20,0
+mm1,24,2R1P,retiro,Muy lento,26,26,0
+mm1,24,2R1P,pago,Rápido,6,5,1
+mm1,24,2R1P,pago,Normal,12,12,0
+mm1,24,2R1P,pago,Lento,23,22,1
+mm1,24,2R1P,pago,Muy lento,30,30,0
+mm1,24,4M,retiro,Rápido,46,46,0
+mm1,24,4M,retiro,Normal,37,36,1
+mm1,24,4M,retiro,Lento,20,20,0
+mm1,24,4M,retiro,Muy lento,26,26,0
+mm1,24,4M,pago,Rápido,6,6,0
+mm1,24,4M,pago,Normal,12,12,0
+mm1,24,4M,pago,Lento,23,22,1
+mm1,24,4M,pago,Muy lento,30,30,0
+mm1,24,1R3P,retiro,Rápido,46,46,0
+mm1,24,1R3P,retiro,Normal,37,36,1
+mm1,24,1R3P,retiro,Lento,20,20,0
+mm1,24,1R3P,retiro,Muy lento,26,26,0
+mm1,24,1R3P,pago,Rápido,6,5,1
+mm1,24,1R3P,pago,Normal,12,12,0
+mm1,24,1R3P,pago,Lento,23,22,1
+mm1,24,1R3P,pago,Muy lento,30,30,0
+mm1,24,2R2P,retiro,Rápido,46,46,0
+mm1,24,2R2P,retiro,Normal,37,36,1
+mm1,24,2R2P,retiro,Lento,20,20,0
+mm1,24,2R2P,retiro,Muy lento,26,26,0
+mm1,24,2R2P,pago,Rápido,6,5,1
+mm1,24,2R2P,pago,Normal,12,12,0
+mm1,24,2R2P,pago,Lento,23,22,1
+mm1,24,2R2P,pago,Muy lento,30,30,0
+mm1,24,3R1P,retiro,Rápido,46,46,0
+mm1,24,3R1P,retiro,Normal,37,36,1
+mm1,24,3R1P,retiro,Lento,20,20,0
+mm1,24,3R1P,retiro,Muy lento,26,26,0
+mm1,24,3R1P,pago,Rápido,6,5,1
+mm1,24,3R1P,pago,Normal,12,12,0
+mm1,24,3R1P,pago,Lento,23,22,1
+mm1,24,3R1P,pago,Muy lento,30,30,0
+mm1,25,3M,retiro,Rápido,40,40,0
+mm1,25,3M,retiro,Normal,57,56,1
+mm1,25,3M,retiro,Lento,24,24,0
+mm1,25,3M,retiro,Muy lento,37,37,0
+mm1,25,3M,pago,Rápido,4,4,0
+mm1,25,3M,pago,Normal,11,11,0
+mm1,25,3M,pago,Lento,15,15,0
+mm1,25,3M,pago,Muy lento,6,6,0
+mm1,25,1R2P,retiro,Rápido,40,40,0
+mm1,25,1R2P,retiro,Normal,57,56,1
+mm1,25,1R2P,retiro,Lento,24,24,0
+mm1,25,1R2P,retiro,Muy lento,37,37,0
+mm1,25,1R2P,pago,Rápido,4,4,0
+mm1,25,1R2P,pago,Normal,11,11,0
+mm1,25,1R2P,pago,Lento,15,15,0
+mm1,25,1R2P,pago,Muy lento,6,6,0
+mm1,25,2R1P,retiro,Rápido,40,40,0
+mm1,25,2R1P,retiro,Normal,57,57,0
+mm1,25,2R1P,retiro,Lento,24,24,0
+mm1,25,2R1P,retiro,Muy lento,37,37,0
+mm1,25,2R1P,pago,Rápido,4,4,0
+mm1,25,2R1P,pago,Normal,11,11,0
+mm1,25,2R1P,pago,Lento,15,15,0
+mm1,25,2R1P,pago,Muy lento,6,6,0
+mm1,25,4M,retiro,Rápido,40,40,0
+mm1,25,4M,retiro,Normal,57,56,1
+mm1,25,4M,retiro,Lento,24,24,0
+mm1,25,4M,retiro,Muy lento,37,37,0
+mm1,25,4M,pago,Rápido,4,4,0
+mm1,25,4M,pago,Normal,11,11,0
+mm1,25,4M,pago,Lento,15,15,0
+mm1,25,4M,pago,Muy lento,6,6,0
+mm1,25,1R3P,retiro,Rápido,40,40,0
+mm1,25,1R3P,retiro,Normal,57,56,1
+mm1,25,1R3P,retiro,Lento,24,24,0
+mm1,25,1R3P,retiro,Muy lento,37,37,0
+mm1,25,1R3P,pago,Rápido,4,4,0
+mm1,25,1R3P,pago,Normal,11,11,0
+mm1,25,1R3P,pago,Lento,15,15,0
+mm1,25,1R3P,pago,Muy lento,6,6,0
+mm1,25,2R2P,retiro,Rápido,40,40,0
+mm1,25,2R2P,retiro,Normal,57,57,0
+mm1,25,2R2P,retiro,Lento,24,24,0
+mm1,25,2R2P,retiro,Muy lento,37,37,0
+mm1,25,2R2P,pago,Rápido,4,4,0
+mm1,25,2R2P,pago,Normal,11,11,0
+mm1,25,2R2P,pago,Lento,15,15,0
+mm1,25,2R2P,pago,Muy lento,6,6,0
+mm1,25,3R1P,retiro,Rápido,40,40,0
+mm1,25,3R1P,retiro,Normal,57,57,0
+mm1,25,3R1P,retiro,Lento,24,24,0
+mm1,25,3R1P,retiro,Muy lento,37,37,0
+mm1,25,3R1P,pago,Rápido,4,4,0
+mm1,25,3R1P,pago,Normal,11,11,0
+mm1,25,3R1P,pago,Lento,15,15,0
+mm1,25,3R1P,pago,Muy lento,6,6,0
+mm1,26,3M,retiro,Rápido,31,31,0
+mm1,26,3M,retiro,Normal,52,52,0
+mm1,26,3M,retiro,Lento,24,24,0
+mm1,26,3M,retiro,Muy lento,33,33,0
+mm1,26,3M,pago,Rápido,7,7,0
+mm1,26,3M,pago,Normal,8,8,0
+mm1,26,3M,pago,Lento,17,17,0
+mm1,26,3M,pago,Muy lento,22,21,1
+mm1,26,1R2P,retiro,Rápido,31,31,0
+mm1,26,1R2P,retiro,Normal,52,52,0
+mm1,26,1R2P,retiro,Lento,24,24,0
+mm1,26,1R2P,retiro,Muy lento,33,33,0
+mm1,26,1R2P,pago,Rápido,7,7,0
+mm1,26,1R2P,pago,Normal,8,8,0
+mm1,26,1R2P,pago,Lento,17,17,0
+mm1,26,1R2P,pago,Muy lento,22,21,1
+mm1,26,2R1P,retiro,Rápido,31,31,0
+mm1,26,2R1P,retiro,Normal,52,52,0
+mm1,26,2R1P,retiro,Lento,24,24,0
+mm1,26,2R1P,retiro,Muy lento,33,33,0
+mm1,26,2R1P,pago,Rápido,7,7,0
+mm1,26,2R1P,pago,Normal,8,8,0
+mm1,26,2R1P,pago,Lento,17,17,0
+mm1,26,2R1P,pago,Muy lento,22,21,1
+mm1,26,4M,retiro,Rápido,31,31,0
+mm1,26,4M,retiro,Normal,52,52,0
+mm1,26,4M,retiro,Lento,24,24,0
+mm1,26,4M,retiro,Muy lento,33,33,0
+mm1,26,4M,pago,Rápido,7,7,0
+mm1,26,4M,pago,Normal,8,8,0
+mm1,26,4M,pago,Lento,17,17,0
+mm1,26,4M,pago,Muy lento,22,21,1
+mm1,26,1R3P,retiro,Rápido,31,31,0
+mm1,26,1R3P,retiro,Normal,52,52,0
+mm1,26,1R3P,retiro,Lento,24,24,0
+mm1,26,1R3P,retiro,Muy lento,33,33,0
+mm1,26,1R3P,pago,Rápido,7,7,0
+mm1,26,1R3P,pago,Normal,8,8,0
+mm1,26,1R3P,pago,Lento,17,17,0
+mm1,26,1R3P,pago,Muy lento,22,21,1
+mm1,26,2R2P,retiro,Rápido,31,31,0
+mm1,26,2R2P,retiro,Normal,52,52,0
+mm1,26,2R2P,retiro,Lento,24,24,0
+mm1,26,2R2P,retiro,Muy lento,33,33,0
+mm1,26,2R2P,pago,Rápido,7,7,0
+mm1,26,2R2P,pago,Normal,8,8,0
+mm1,26,2R2P,pago,Lento,17,17,0
+mm1,26,2R2P,pago,Muy lento,22,21,1
+mm1,26,3R1P,retiro,Rápido,31,31,0
+mm1,26,3R1P,retiro,Normal,52,52,0
+mm1,26,3R1P,retiro,Lento,24,24,0
+mm1,26,3R1P,retiro,Muy lento,33,33,0
+mm1,26,3R1P,pago,Rápido,7,7,0
+mm1,26,3R1P,pago,Normal,8,8,0
+mm1,26,3R1P,pago,Lento,17,17,0
+mm1,26,3R1P,pago,Muy lento,22,21,1
+mm1,27,3M,retiro,Rápido,27,27,0
+mm1,27,3M,retiro,Normal,48,46,2
+mm1,27,3M,retiro,Lento,18,17,1
+mm1,27,3M,retiro,Muy lento,23,23,0
+mm1,27,3M,pago,Rápido,8,8,0
+mm1,27,3M,pago,Normal,15,15,0
+mm1,27,3M,pago,Lento,17,17,0
+mm1,27,3M,pago,Muy lento,22,22,0
+mm1,27,1R2P,retiro,Rápido,27,27,0
+mm1,27,1R2P,retiro,Normal,48,46,2
+mm1,27,1R2P,retiro,Lento,18,17,1
+mm1,27,1R2P,retiro,Muy lento,23,23,0
+mm1,27,1R2P,pago,Rápido,8,7,1
+mm1,27,1R2P,pago,Normal,15,15,0
+mm1,27,1R2P,pago,Lento,17,17,0
+mm1,27,1R2P,pago,Muy lento,22,22,0
+mm1,27,2R1P,retiro,Rápido,27,27,0
+mm1,27,2R1P,retiro,Normal,48,48,0
+mm1,27,2R1P,retiro,Lento,18,18,0
+mm1,27,2R1P,retiro,Muy lento,23,23,0
+mm1,27,2R1P,pago,Rápido,8,7,1
+mm1,27,2R1P,pago,Normal,15,15,0
+mm1,27,2R1P,pago,Lento,17,16,1
+mm1,27,2R1P,pago,Muy lento,22,22,0
+mm1,27,4M,retiro,Rápido,27,27,0
+mm1,27,4M,retiro,Normal,48,47,1
+mm1,27,4M,retiro,Lento,18,17,1
+mm1,27,4M,retiro,Muy lento,23,23,0
+mm1,27,4M,pago,Rápido,8,8,0
+mm1,27,4M,pago,Normal,15,15,0
+mm1,27,4M,pago,Lento,17,16,1
+mm1,27,4M,pago,Muy lento,22,22,0
+mm1,27,1R3P,retiro,Rápido,27,27,0
+mm1,27,1R3P,retiro,Normal,48,46,2
+mm1,27,1R3P,retiro,Lento,18,17,1
+mm1,27,1R3P,retiro,Muy lento,23,23,0
+mm1,27,1R3P,pago,Rápido,8,7,1
+mm1,27,1R3P,pago,Normal,15,15,0
+mm1,27,1R3P,pago,Lento,17,17,0
+mm1,27,1R3P,pago,Muy lento,22,22,0
+mm1,27,2R2P,retiro,Rápido,27,27,0
+mm1,27,2R2P,retiro,Normal,48,48,0
+mm1,27,2R2P,retiro,Lento,18,18,0
+mm1,27,2R2P,retiro,Muy lento,23,23,0
+mm1,27,2R2P,pago,Rápido,8,7,1
+mm1,27,2R2P,pago,Normal,15,15,0
+mm1,27,2R2P,pago,Lento,17,17,0
+mm1,27,2R2P,pago,Muy lento,22,22,0
+mm1,27,3R1P,retiro,Rápido,27,27,0
+mm1,27,3R1P,retiro,Normal,48,48,0
+mm1,27,3R1P,retiro,Lento,18,18,0
+mm1,27,3R1P,retiro,Muy lento,23,23,0
+mm1,27,3R1P,pago,Rápido,8,7,1
+mm1,27,3R1P,pago,Normal,15,15,0
+mm1,27,3R1P,pago,Lento,17,16,1
+mm1,27,3R1P,pago,Muy lento,22,22,0
+mm1,28,3M,retiro,Rápido,26,26,0
+mm1,28,3M,retiro,Normal,51,51,0
+mm1,28,3M,retiro,Lento,26,26,0
+mm1,28,3M,retiro,Muy lento,20,20,0
+mm1,28,3M,pago,Rápido,6,6,0
+mm1,28,3M,pago,Normal,18,18,0
+mm1,28,3M,pago,Lento,15,15,0
+mm1,28,3M,pago,Muy lento,26,26,0
+mm1,28,1R2P,retiro,Rápido,26,26,0
+mm1,28,1R2P,retiro,Normal,51,51,0
+mm1,28,1R2P,retiro,Lento,26,26,0
+mm1,28,1R2P,retiro,Muy lento,20,20,0
+mm1,28,1R2P,pago,Rápido,6,6,0
+mm1,28,1R2P,pago,Normal,18,18,0
+mm1,28,1R2P,pago,Lento,15,15,0
+mm1,28,1R2P,pago,Muy lento,26,26,0
+mm1,28,2R1P,retiro,Rápido,26,26,0
+mm1,28,2R1P,retiro,Normal,51,51,0
+mm1,28,2R1P,retiro,Lento,26,26,0
+mm1,28,2R1P,retiro,Muy lento,20,20,0
+mm1,28,2R1P,pago,Rápido,6,6,0
+mm1,28,2R1P,pago,Normal,18,18,0
+mm1,28,2R1P,pago,Lento,15,15,0
+mm1,28,2R1P,pago,Muy lento,26,26,0
+mm1,28,4M,retiro,Rápido,26,26,0
+mm1,28,4M,retiro,Normal,51,51,0
+mm1,28,4M,retiro,Lento,26,26,0
+mm1,28,4M,retiro,Muy lento,20,20,0
+mm1,28,4M,pago,Rápido,6,6,0
+mm1,28,4M,pago,Normal,18,18,0
+mm1,28,4M,pago,Lento,15,15,0
+mm1,28,4M,pago,Muy lento,26,26,0
+mm1,28,1R3P,retiro,Rápido,26,26,0
+mm1,28,1R3P,retiro,Normal,51,51,0
+mm1,28,1R3P,retiro,Lento,26,26,0
+mm1,28,1R3P,retiro,Muy lento,20,20,0
+mm1,28,1R3P,pago,Rápido,6,6,0
+mm1,28,1R3P,pago,Normal,18,18,0
+mm1,28,1R3P,pago,Lento,15,15,0
+mm1,28,1R3P,pago,Muy lento,26,26,0
+mm1,28,2R2P,retiro,Rápido,26,26,0
+mm1,28,2R2P,retiro,Normal,51,51,0
+mm1,28,2R2P,retiro,Lento,26,26,0
+mm1,28,2R2P,retiro,Muy lento,20,20,0
+mm1,28,2R2P,pago,Rápido,6,6,0
+mm1,28,2R2P,pago,Normal,18,18,0
+mm1,28,2R2P,pago,Lento,15,15,0
+mm1,28,2R2P,pago,Muy lento,26,26,0
+mm1,28,3R1P,retiro,Rápido,26,26,0
+mm1,28,3R1P,retiro,Normal,51,51,0
+mm1,28,3R1P,retiro,Lento,26,26,0
+mm1,28,3R1P,retiro,Muy lento,20,20,0
+mm1,28,3R1P,pago,Rápido,6,6,0
+mm1,28,3R1P,pago,Normal,18,18,0
+mm1,28,3R1P,pago,Lento,15,15,0
+mm1,28,3R1P,pago,Muy lento,26,26,0
+mm1,29,3M,retiro,Rápido,31,31,0
+mm1,29,3M,retiro,Normal,56,56,0
+mm1,29,3M,retiro,Lento,34,34,0
+mm1,29,3M,retiro,Muy lento,31,31,0
+mm1,29,3M,pago,Rápido,8,8,0
+mm1,29,3M,pago,Normal,13,13,0
+mm1,29,3M,pago,Lento,17,17,0
+mm1,29,3M,pago,Muy lento,21,21,0
+mm1,29,1R2P,retiro,Rápido,31,31,0
+mm1,29,1R2P,retiro,Normal,56,56,0
+mm1,29,1R2P,retiro,Lento,34,34,0
+mm1,29,1R2P,retiro,Muy lento,31,31,0
+mm1,29,1R2P,pago,Rápido,8,8,0
+mm1,29,1R2P,pago,Normal,13,13,0
+mm1,29,1R2P,pago,Lento,17,17,0
+mm1,29,1R2P,pago,Muy lento,21,21,0
+mm1,29,2R1P,retiro,Rápido,31,31,0
+mm1,29,2R1P,retiro,Normal,56,56,0
+mm1,29,2R1P,retiro,Lento,34,34,0
+mm1,29,2R1P,retiro,Muy lento,31,31,0
+mm1,29,2R1P,pago,Rápido,8,8,0
+mm1,29,2R1P,pago,Normal,13,13,0
+mm1,29,2R1P,pago,Lento,17,17,0
+mm1,29,2R1P,pago,Muy lento,21,21,0
+mm1,29,4M,retiro,Rápido,31,31,0
+mm1,29,4M,retiro,Normal,56,56,0
+mm1,29,4M,retiro,Lento,34,34,0
+mm1,29,4M,retiro,Muy lento,31,31,0
+mm1,29,4M,pago,Rápido,8,8,0
+mm1,29,4M,pago,Normal,13,13,0
+mm1,29,4M,pago,Lento,17,17,0
+mm1,29,4M,pago,Muy lento,21,21,0
+mm1,29,1R3P,retiro,Rápido,31,31,0
+mm1,29,1R3P,retiro,Normal,56,56,0
+mm1,29,1R3P,retiro,Lento,34,34,0
+mm1,29,1R3P,retiro,Muy lento,31,31,0
+mm1,29,1R3P,pago,Rápido,8,8,0
+mm1,29,1R3P,pago,Normal,13,13,0
+mm1,29,1R3P,pago,Lento,17,17,0
+mm1,29,1R3P,pago,Muy lento,21,21,0
+mm1,29,2R2P,retiro,Rápido,31,31,0
+mm1,29,2R2P,retiro,Normal,56,56,0
+mm1,29,2R2P,retiro,Lento,34,34,0
+mm1,29,2R2P,retiro,Muy lento,31,31,0
+mm1,29,2R2P,pago,Rápido,8,8,0
+mm1,29,2R2P,pago,Normal,13,13,0
+mm1,29,2R2P,pago,Lento,17,17,0
+mm1,29,2R2P,pago,Muy lento,21,21,0
+mm1,29,3R1P,retiro,Rápido,31,31,0
+mm1,29,3R1P,retiro,Normal,56,56,0
+mm1,29,3R1P,retiro,Lento,34,34,0
+mm1,29,3R1P,retiro,Muy lento,31,31,0
+mm1,29,3R1P,pago,Rápido,8,8,0
+mm1,29,3R1P,pago,Normal,13,13,0
+mm1,29,3R1P,pago,Lento,17,17,0
+mm1,29,3R1P,pago,Muy lento,21,21,0
+mm1,30,3M,retiro,Rápido,32,31,1
+mm1,30,3M,retiro,Normal,53,52,1
+mm1,30,3M,retiro,Lento,28,28,0
+mm1,30,3M,retiro,Muy lento,30,30,0
+mm1,30,3M,pago,Rápido,3,3,0
+mm1,30,3M,pago,Normal,8,8,0
+mm1,30,3M,pago,Lento,15,15,0
+mm1,30,3M,pago,Muy lento,18,18,0
+mm1,30,1R2P,retiro,Rápido,32,31,1
+mm1,30,1R2P,retiro,Normal,53,52,1
+mm1,30,1R2P,retiro,Lento,28,28,0
+mm1,30,1R2P,retiro,Muy lento,30,29,1
+mm1,30,1R2P,pago,Rápido,3,3,0
+mm1,30,1R2P,pago,Normal,8,8,0
+mm1,30,1R2P,pago,Lento,15,15,0
+mm1,30,1R2P,pago,Muy lento,18,18,0
+mm1,30,2R1P,retiro,Rápido,32,31,1
+mm1,30,2R1P,retiro,Normal,53,52,1
+mm1,30,2R1P,retiro,Lento,28,28,0
+mm1,30,2R1P,retiro,Muy lento,30,30,0
+mm1,30,2R1P,pago,Rápido,3,3,0
+mm1,30,2R1P,pago,Normal,8,8,0
+mm1,30,2R1P,pago,Lento,15,15,0
+mm1,30,2R1P,pago,Muy lento,18,18,0
+mm1,30,4M,retiro,Rápido,32,31,1
+mm1,30,4M,retiro,Normal,53,52,1
+mm1,30,4M,retiro,Lento,28,28,0
+mm1,30,4M,retiro,Muy lento,30,30,0
+mm1,30,4M,pago,Rápido,3,3,0
+mm1,30,4M,pago,Normal,8,8,0
+mm1,30,4M,pago,Lento,15,15,0
+mm1,30,4M,pago,Muy lento,18,18,0
+mm1,30,1R3P,retiro,Rápido,32,31,1
+mm1,30,1R3P,retiro,Normal,53,52,1
+mm1,30,1R3P,retiro,Lento,28,28,0
+mm1,30,1R3P,retiro,Muy lento,30,29,1
+mm1,30,1R3P,pago,Rápido,3,3,0
+mm1,30,1R3P,pago,Normal,8,8,0
+mm1,30,1R3P,pago,Lento,15,15,0
+mm1,30,1R3P,pago,Muy lento,18,18,0
+mm1,30,2R2P,retiro,Rápido,32,31,1
+mm1,30,2R2P,retiro,Normal,53,52,1
+mm1,30,2R2P,retiro,Lento,28,28,0
+mm1,30,2R2P,retiro,Muy lento,30,30,0
+mm1,30,2R2P,pago,Rápido,3,3,0
+mm1,30,2R2P,pago,Normal,8,8,0
+mm1,30,2R2P,pago,Lento,15,15,0
+mm1,30,2R2P,pago,Muy lento,18,18,0
+mm1,30,3R1P,retiro,Rápido,32,31,1
+mm1,30,3R1P,retiro,Normal,53,52,1
+mm1,30,3R1P,retiro,Lento,28,28,0
+mm1,30,3R1P,retiro,Muy lento,30,30,0
+mm1,30,3R1P,pago,Rápido,3,3,0
+mm1,30,3R1P,pago,Normal,8,8,0
+mm1,30,3R1P,pago,Lento,15,15,0
+mm1,30,3R1P,pago,Muy lento,18,18,0

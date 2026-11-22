@@ -1,0 +1,1 @@
+Controles en todas las réplicas: conservación de clientes, utilización en [0,1], L=Lq+cU.

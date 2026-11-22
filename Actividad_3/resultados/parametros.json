@@ -1,0 +1,98 @@
+{
+  "seed": 20261122,
+  "replicas": 30,
+  "horizon": 480,
+  "mean_interarrival": 2.398,
+  "mean_service": {
+    "retiro": 2.34,
+    "pago": 5.2,
+    "mixto": 3.198
+  },
+  "configs": {
+    "3M": [
+      "mixto",
+      "mixto",
+      "mixto"
+    ],
+    "1R2P": [
+      "retiro",
+      "pago",
+      "pago"
+    ],
+    "2R1P": [
+      "retiro",
+      "retiro",
+      "pago"
+    ],
+    "4M": [
+      "mixto",
+      "mixto",
+      "mixto",
+      "mixto"
+    ],
+    "1R3P": [
+      "retiro",
+      "pago",
+      "pago",
+      "pago"
+    ],
+    "2R2P": [
+      "retiro",
+      "retiro",
+      "pago",
+      "pago"
+    ],
+    "3R1P": [
+      "retiro",
+      "retiro",
+      "retiro",
+      "pago"
+    ]
+  },
+  "probabilities": {
+    "retiro": [
+      0.23,
+      0.4,
+      0.17,
+      0.2
+    ],
+    "pago": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ]
+  },
+  "arrival_means": {
+    "retiro": [
+      1,
+      2,
+      3,
+      3
+    ],
+    "pago": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "service_means": {
+    "retiro": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "pago": [
+      3,
+      3,
+      5,
+      7
+    ]
+  },
+  "python": "3.13.3",
+  "numpy": "2.3.3",
+  "pandas": "2.3.3",
+  "definition": "Medias e IC entre días; espera de todos los llegados con vaciado; ocupación y Lq solo hasta 480 min."
+}
