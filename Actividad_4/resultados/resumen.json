@@ -1,0 +1,284 @@
+{
+  "2": {
+    "espera_media": {
+      "media": 2.8673218899889577,
+      "semiancho95": 0.04179746448917431
+    },
+    "espera_p90": {
+      "media": 9.943582585050509,
+      "semiancho95": 0.15950684658292563
+    },
+    "espera_mayor_5": {
+      "media": 0.1884819047619048,
+      "semiancho95": 0.0022028434068197757
+    },
+    "servicio_medio": {
+      "media": 3.597611568363169,
+      "semiancho95": 0.012345231233604231
+    },
+    "sistema_medio": {
+      "media": 6.464933458352124,
+      "semiancho95": 0.050741757065963226
+    },
+    "rho_teorico": 0.3870967741935484,
+    "cola_media_por_cajero": {
+      "media": 0.30831418171924274,
+      "semiancho95": 0.004494351020341323
+    }
+  },
+  "3": {
+    "espera_media": {
+      "media": 1.5825521088473957,
+      "semiancho95": 0.0223002928700332
+    },
+    "espera_p90": {
+      "media": 5.5847207465349875,
+      "semiancho95": 0.09413051322079842
+    },
+    "espera_mayor_5": {
+      "media": 0.10935619047619048,
+      "semiancho95": 0.0015520576502703104
+    },
+    "servicio_medio": {
+      "media": 3.597611568363169,
+      "semiancho95": 0.012345231233604231
+    },
+    "sistema_medio": {
+      "media": 5.1801636772105635,
+      "semiancho95": 0.03261982716610189
+    },
+    "rho_teorico": 0.25806451612903225,
+    "cola_media_por_cajero": {
+      "media": 0.11344459561630076,
+      "semiancho95": 0.0015985873025113403
+    }
+  },
+  "4": {
+    "espera_media": {
+      "media": 1.0879247879956322,
+      "semiancho95": 0.015490394201009039
+    },
+    "espera_p90": {
+      "media": 3.431909044196547,
+      "semiancho95": 0.05826250492113055
+    },
+    "espera_mayor_5": {
+      "media": 0.07632190476190476,
+      "semiancho95": 0.001071770819917216
+    },
+    "servicio_medio": {
+      "media": 3.597611568363169,
+      "semiancho95": 0.012345231233604231
+    },
+    "sistema_medio": {
+      "media": 4.6855363563588,
+      "semiancho95": 0.025685754903580233
+    },
+    "rho_teorico": 0.1935483870967742,
+    "cola_media_por_cajero": {
+      "media": 0.05849057999976517,
+      "semiancho95": 0.0008328168925273676
+    }
+  },
+  "comparacion_espera_2_menos_3": {
+    "media": 1.2847697811415613,
+    "semiancho95": 0.026628299647543655
+  },
+  "comparacion_espera_3_menos_4": {
+    "media": 0.4946273208517634,
+    "semiancho95": 0.012552403910355715
+  },
+  "cajeros_3": {
+    "1": {
+      "usuarios": {
+        "media": 5850.7,
+        "semiancho95": 23.231651077752833
+      },
+      "servicio_medio": {
+        "media": 3.594518514032781,
+        "semiancho95": 0.016699101611026793
+      },
+      "servicio_desviacion": {
+        "media": 4.420304226782402,
+        "semiancho95": 0.034803371304362216
+      },
+      "espera_media": {
+        "media": 1.5700953259155068,
+        "semiancho95": 0.035150252173989094
+      },
+      "sistema_medio": {
+        "media": 5.164613839948288,
+        "semiancho95": 0.043382102102736214
+      },
+      "servicio_minimo": 1.1945498899472439e-05,
+      "servicio_maximo": 64.2444129661683
+    },
+    "2": {
+      "usuarios": {
+        "media": 5804.266666666666,
+        "semiancho95": 23.35895131236016
+      },
+      "servicio_medio": {
+        "media": 3.6001125601324726,
+        "semiancho95": 0.020252559278904597
+      },
+      "servicio_desviacion": {
+        "media": 4.44739285762849,
+        "semiancho95": 0.04170905679723948
+      },
+      "espera_media": {
+        "media": 1.5933484102319144,
+        "semiancho95": 0.03916956964325727
+      },
+      "sistema_medio": {
+        "media": 5.193460970364387,
+        "semiancho95": 0.05710978406721505
+      },
+      "servicio_minimo": 1.0984336466170869e-05,
+      "servicio_maximo": 66.96394283442021
+    },
+    "3": {
+      "usuarios": {
+        "media": 5845.033333333334,
+        "semiancho95": 23.15356519886064
+      },
+      "servicio_medio": {
+        "media": 3.5985307448634,
+        "semiancho95": 0.020445216218223213
+      },
+      "servicio_desviacion": {
+        "media": 4.446444259176165,
+        "semiancho95": 0.03563230796628368
+      },
+      "espera_media": {
+        "media": 1.5841068793287392,
+        "semiancho95": 0.037747295188431944
+      },
+      "sistema_medio": {
+        "media": 5.182637624192139,
+        "semiancho95": 0.05388267575501867
+      },
+      "servicio_minimo": 1.1167116815309706e-06,
+      "servicio_maximo": 63.479699263276785
+    }
+  },
+  "tipos_3": {
+    "Rapido": {
+      "usuarios": {
+        "media": 4365.8,
+        "semiancho95": 22.3877089565204
+      },
+      "usuarios_por_cajero": {
+        "media": 1455.2666666666669,
+        "semiancho95": 7.462569652173465
+      },
+      "fraccion": {
+        "media": 0.24947428571428573,
+        "semiancho95": 0.001279297654658311
+      },
+      "servicio_medio": {
+        "media": 0.9973332382791077,
+        "semiancho95": 0.005286989383028604
+      },
+      "espera_media": {
+        "media": 1.6041417187285612,
+        "semiancho95": 0.02890779097128115
+      }
+    },
+    "Normal": {
+      "usuarios": {
+        "media": 3512.6,
+        "semiancho95": 21.294335269026174
+      },
+      "usuarios_por_cajero": {
+        "media": 1170.8666666666666,
+        "semiancho95": 7.098111756342057
+      },
+      "fraccion": {
+        "media": 0.20071999999999998,
+        "semiancho95": 0.0012168191582300671
+      },
+      "servicio_medio": {
+        "media": 3.0046493267171375,
+        "semiancho95": 0.019899258117355642
+      },
+      "espera_media": {
+        "media": 1.5880155830482108,
+        "semiancho95": 0.031982219434957465
+      }
+    },
+    "Lento": {
+      "usuarios": {
+        "media": 4810.3,
+        "semiancho95": 23.209495874392548
+      },
+      "usuarios_por_cajero": {
+        "media": 1603.4333333333336,
+        "semiancho95": 7.736498624797522
+      },
+      "fraccion": {
+        "media": 0.27487428571428574,
+        "semiancho95": 0.001326256907108147
+      },
+      "servicio_medio": {
+        "media": 4.009917114118775,
+        "semiancho95": 0.02372651677638267
+      },
+      "espera_media": {
+        "media": 1.5708703009789757,
+        "semiancho95": 0.033524215605317306
+      }
+    },
+    "Muy lento": {
+      "usuarios": {
+        "media": 4811.3,
+        "semiancho95": 26.046876704267067
+      },
+      "usuarios_por_cajero": {
+        "media": 1603.7666666666667,
+        "semiancho95": 8.682292234755696
+      },
+      "fraccion": {
+        "media": 0.27493142857142855,
+        "semiancho95": 0.0014883929545295468
+      },
+      "servicio_medio": {
+        "media": 5.978061269246272,
+        "semiancho95": 0.037799645344433246
+      },
+      "espera_media": {
+        "media": 1.570852510243269,
+        "semiancho95": 0.029062716493133675
+      }
+    }
+  },
+  "parametros": {
+    "semilla": 20261129,
+    "llegadas_por_replica": 20000,
+    "replicas_piloto": 12,
+    "replicas_elegidas": 30,
+    "descarte": 2500,
+    "estabilidad_piloto": 1000,
+    "media_entre_llegadas": 4.65,
+    "lambda_total": 0.2150537634408602,
+    "media_servicio": 3.6000000000000005,
+    "porcentajes": [
+      0.25,
+      0.2,
+      0.275,
+      0.275
+    ],
+    "medias_llegada_referencia": [
+      3.0,
+      3.0,
+      5.0,
+      7.0
+    ],
+    "medias_servicio": [
+      1.0,
+      3.0,
+      4.0,
+      6.0
+    ]
+  }
+}
